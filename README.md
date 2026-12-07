@@ -1,6 +1,6 @@
 # 海克斯大乱斗助手
 
-基于 **Vue 3 + Vite + TypeScript + Tailwind CSS 4** 的本地工具，提供英雄/海克斯推荐查询、截图 OCR 识别、出装加点推荐与网页内数据更新。样式直接写在模板的 Tailwind class 中，没有独立的全局样式文件，也没有自定义 Tailwind 配置。
+基于 **Vue 3 + Vite + TypeScript + Tailwind CSS 4** 的海克斯大乱斗助手，提供英雄/海克斯推荐查询、截图 OCR 识别、出装加点推荐。线上静态部署在 Vercel，数据由 GitHub Actions 每晚自动更新。样式直接写在模板的 Tailwind class 中，没有独立的全局样式文件，也没有自定义 Tailwind 配置。
 
 ## 启动
 
@@ -35,14 +35,13 @@ npm run preview
 - 英雄模糊搜索，展示强度、胜率、选取率与排名；
 - 三个海克斯选择，展示英雄维度推荐排名；
 - 上传或 `Ctrl+V` 粘贴三选一截图，自动识别并填入海克斯；
-- 海克斯推荐榜、推荐组合、装备配置、召唤师技能、技能加点；
-- 网页内「更新数据」按钮，实时显示抓取与校验日志，完成后自动刷新页面数据。
+- 海克斯推荐榜、推荐组合、装备配置、召唤师技能、技能加点。
 
 ## 数据更新
 
-不再需要双击 `.bat` 脚本。在页面左侧点击 **更新数据** 即可。
+数据由 GitHub Actions 每晚（北京时间凌晨 3 点）自动抓取并提交，Vercel 检测到提交后自动重新部署，页面打开即最新数据，无需手动操作。
 
-按钮通过本地 Vite 中间件调用 `tools/update_all.mjs`（Node.js，无需安装 Python），内部串联：
+更新脚本在 `tools/update_all.mjs`（Node.js，无需安装 Python），内部串联：
 
 1. `scrape.mjs`
 2. `patch_augments.mjs`
@@ -51,7 +50,7 @@ npm run preview
 5. `scrape_sources.mjs`
 6. `verify_details.mjs`
 
-公共逻辑（HTTP 重试、并发池、JSON 读写）在 `tools/common.mjs`，HTML 解析用 `cheerio`。整条更新链路不依赖 Python。
+公共逻辑（HTTP 重试、并发池、JSON 读写）在 `tools/common.mjs`，HTML 解析用 `cheerio`。整条更新链路不依赖 Python，也可在任意环境手动执行 `node tools/update_all.mjs`。
 
 Vue 页面直接读取 `public/data/*.json`，因此不再需要生成旧的 `data/*.js`。
 
@@ -77,7 +76,9 @@ OCR 资源位于 `public/` 下：
 ## 目录说明
 
 - `src/`：Vue 3 + TypeScript 源码，按组件、composable、工具分层；样式直接写在模板 class 中
-- `vite.config.ts`：Vite / Vue / Tailwind 插件与本地数据更新接口；Tailwind 4 通过官方 Vite 插件接入，无 `tailwind.config.js` / `postcss.config.js`
+- `vite.config.ts`：Vite / Vue / Tailwind 插件配置；Tailwind 4 通过官方 Vite 插件接入，无 `tailwind.config.js` / `postcss.config.js`
+- `vercel.json`：Vercel 静态站点构建配置
+- `.github/workflows/update-data.yml`：每晚定时更新数据并触发部署
 - `public/data/`：页面直接读取的 JSON 数据
 - `public/icons/augments/`：海克斯图标
 - `public/tess/`、`public/tessdata/`、`public/vendor/`：OCR 引擎、中文语言包与浏览器端库

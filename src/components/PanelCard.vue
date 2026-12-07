@@ -1,7 +1,7 @@
 <script setup lang="ts">
 withDefaults(defineProps<{
   title?: string
-  icon?: 'swords' | 'sparkles' | 'layers' | 'zap' | 'route' | 'database' | 'upload' | 'shield'
+  icon?: 'swords' | 'sparkles' | 'layers' | 'zap' | 'route' | 'upload' | 'shield'
   subtitle?: string
 }>(), {
   title: '',

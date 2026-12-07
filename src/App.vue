@@ -4,7 +4,6 @@ import AugmentPicker from '@/components/AugmentPicker.vue'
 import AugmentRanking from '@/components/AugmentRanking.vue'
 import BuildList from '@/components/BuildList.vue'
 import ComboList from '@/components/ComboList.vue'
-import DataUpdatePanel from '@/components/DataUpdatePanel.vue'
 import HeroSelector from '@/components/HeroSelector.vue'
 import PickedRanking from '@/components/PickedRanking.vue'
 import SkillList from '@/components/SkillList.vue'
@@ -54,13 +53,11 @@ const sourceLine = computed(() => {
   return `ARAMGG · Hexdata · ARAMKit（${patch}）`
 })
 
-async function loadData(cacheBust = 0, showLoading = true): Promise<void> {
-  // 更新数据后的刷新不进入 loading 态，避免 v-if 卸载整页导致 DataUpdatePanel
-  // 的日志/成功状态丢失，也避免页面闪一下
-  if (showLoading) loading.value = true
+async function loadData(): Promise<void> {
+  loading.value = true
   loadError.value = ''
   try {
-    const result = await loadSiteData(cacheBust)
+    const result = await loadSiteData()
     champions.value = result.champions
     augMap.value = result.augMap
 
@@ -76,7 +73,7 @@ async function loadData(cacheBust = 0, showLoading = true): Promise<void> {
   } catch (err) {
     loadError.value = err instanceof Error ? err.message : String(err)
   } finally {
-    if (showLoading) loading.value = false
+    loading.value = false
   }
 }
 
@@ -127,11 +124,6 @@ function onPaste(event: ClipboardEvent): void {
     }
     break
   }
-}
-
-async function onDataUpdated(): Promise<void> {
-  await loadData(Date.now(), false)
-  ocrMsg.value = '数据已更新，推荐内容已刷新。'
 }
 
 onMounted(() => {
@@ -188,9 +180,6 @@ onUnmounted(() => {
           @update:picked="onPickedChange"
           @recognize="recognize"
         />
-        <div class="hidden lg:block">
-          <DataUpdatePanel @updated="onDataUpdated" />
-        </div>
       </aside>
 
       <section class="order-2 flex min-w-0 flex-1 flex-col gap-4">
@@ -220,10 +209,6 @@ onUnmounted(() => {
           <p class="my-[6px] text-xs text-muted">也可以上传或粘贴三选一截图，自动识别海克斯。</p>
         </div>
       </section>
-
-      <div class="order-3 w-full lg:hidden">
-        <DataUpdatePanel @updated="onDataUpdated" />
-      </div>
     </main>
   </div>
 </template>

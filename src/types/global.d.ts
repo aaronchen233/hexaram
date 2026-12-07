@@ -1,7 +1,4 @@
 declare global {
-  /** 构建时注入：Vercel 等静态托管环境下没有本地更新接口 */
-  const __STATIC_DEPLOY__: boolean
-
   interface TesseractWorker {
     recognize(
       image: unknown,

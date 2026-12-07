@@ -1,6 +1,6 @@
 ' Hextech ARAM Helper - launcher
 ' Starts the local Vite dev server and opens the page.
-' Screenshot OCR and the in-page update button both need this local server.
+' Screenshot OCR needs this local server.
 Set sh = CreateObject("WScript.Shell")
 Set fso = CreateObject("Scripting.FileSystemObject")
 dir = fso.GetParentFolderName(WScript.ScriptFullName)
@@ -8,7 +8,7 @@ dir = fso.GetParentFolderName(WScript.ScriptFullName)
 Function IsHelperServer(port)
     On Error Resume Next
     Set http = CreateObject("MSXML2.XMLHTTP")
-    http.Open "GET", "http://127.0.0.1:" & port & "/api/update-data/status", False
+    http.Open "GET", "http://127.0.0.1:" & port & "/", False
     http.Send
     IsHelperServer = (http.Status = 200)
     On Error GoTo 0
