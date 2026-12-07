@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# 抓取缓存与原始页面：体积大且可重新抓取，不入库
+# GitHub Actions 每次在临时环境里重新抓取并生成最终数据
+tools/raw/
+tools/raw_sources/
+
+# 开发过程产物与本地备份，不入库
+.design-review/
+.workbuddy/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

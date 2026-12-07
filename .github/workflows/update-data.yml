@@ -1,0 +1,61 @@
+name: 每晚更新游戏数据
+
+on:
+  # GitHub Actions 使用 UTC；'0 19 * * *' = 北京时间次日 03:00
+  schedule:
+    - cron: '0 19 * * *'
+  # 允许在 Actions 页面手动触发，方便立刻验证
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: 安装依赖
+        run: npm ci
+
+      # 抓取缓存体积大（约 100MB）不入库，用 Actions Cache 在每次运行之间共享。
+      # 缓存命中只为失败回退；正常情况脚本仍会联网抓取最新数据。
+      - name: 恢复抓取缓存
+        uses: actions/cache@v4
+        with:
+          path: |
+            tools/raw
+            tools/raw_sources
+          key: scrape-cache-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            scrape-cache-${{ runner.os }}-
+
+      - name: 运行数据更新
+        run: node tools/update_all.mjs
+
+      - name: 提交数据变更
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/data public/icons tools/augments.json tools/champions.json tools/champ_links.json
+          if git diff --cached --quiet; then
+            echo "本次更新没有数据变化，跳过提交。"
+          else
+            git commit -m "chore: 自动更新游戏数据 $(date -u +%Y-%m-%d)"
+            git push
+            echo "数据已提交，Vercel 将自动重新部署。"
+          fi
