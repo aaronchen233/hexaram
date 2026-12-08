@@ -12,6 +12,7 @@ import {
   detectCards,
   loadImageFromFile,
   ocrErrorMessage,
+  preloadOcr,
   recognizeAugments,
 } from '@/composables/useScreenshotOcr'
 import {
@@ -75,6 +76,8 @@ async function loadData(): Promise<void> {
   } finally {
     loading.value = false
   }
+  // 首屏数据加载完、界面渲染后，后台预热 OCR 引擎；不阻塞首屏，也不等待用户粘贴。
+  preloadOcr()
 }
 
 function releasePreview(): void {

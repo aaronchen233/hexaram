@@ -252,6 +252,13 @@ async function getWorker(onProgress?: (msg: string) => void): Promise<TesseractW
   return workerPromise
 }
 
+/** 首屏数据加载完成后预热 OCR 引擎，让首次粘贴识别无需等待 wasm 下载。 */
+export function preloadOcr(): void {
+  void getWorker().catch(() => {
+    // 预热失败不影响后续粘贴时按需重试
+  })
+}
+
 /** TSV 词级结果：整图 OCR 会把三张卡名字连成一行，必须按词坐标分卡。 */
 function parseWords(tsv: unknown): OcrWord[] {
   const words: OcrWord[] = []
