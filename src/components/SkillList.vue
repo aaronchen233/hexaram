@@ -14,7 +14,7 @@ const rows = computed(() => byPickRate(props.champion.skillOrders ?? []))
       <div v-for="(skill, i) in rows" :key="skill.order" class="flex min-h-[38px] items-center gap-x-[9px] border-b border-line/60 py-[7px] last:border-b-0">
         <span class="w-[22px] flex-none font-mono text-[11px] text-muted">#{{ i + 1 }}</span>
         <span class="min-w-0 flex-1 truncate text-[12px] font-semibold">{{ skill.order }}</span>
-        <span class="flex-none whitespace-nowrap text-right text-[10.5px] tabular-nums text-muted">选 {{ pct(skill.pickRate) }} · 胜 {{ pct(skill.winRate) }}</span>
+        <span v-if="skill.pickRate != null || skill.winRate != null" class="flex-none whitespace-nowrap text-right text-[10.5px] tabular-nums text-muted">选 {{ pct(skill.pickRate) }} · 胜 {{ pct(skill.winRate) }}</span>
       </div>
     </div>
   </PanelCard>

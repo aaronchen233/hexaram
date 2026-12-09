@@ -17,7 +17,7 @@ const rows = computed(() => byPickRate(props.champion.summonerSpells ?? []))
           <img v-for="(icon, j) in spell.icons" :key="icon" class="h-[26px] w-[26px] rounded-chip border border-line object-cover" :src="icon" :alt="spell.spells[j] || ''" :title="spell.spells[j] || ''" width="26" height="26">
         </div>
         <span class="min-w-0 flex-1 overflow-hidden text-ellipsis whitespace-nowrap text-[12px]">{{ spell.spells.join(' + ') }}</span>
-        <span class="flex-none whitespace-nowrap text-right text-[10.5px] tabular-nums text-muted">选 {{ pct(spell.pickRate) }} · 胜 {{ pct(spell.winRate) }}</span>
+        <span v-if="spell.pickRate != null || spell.winRate != null" class="flex-none whitespace-nowrap text-right text-[10.5px] tabular-nums text-muted">选 {{ pct(spell.pickRate) }} · 胜 {{ pct(spell.winRate) }}</span>
       </div>
     </div>
   </PanelCard>
