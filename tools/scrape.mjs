@@ -9,9 +9,11 @@ const BASE = 'https://aramgg.com'
 function parseStatsLine(text) {
   const out = {}
   if (!text) return out
-  let m = text.match(/选取率[:：]\s*([\d.]+%)/)
+  // 源站 2026-12 改版：旧版是“胜率: 52.3% 选取率: 15.3%”，
+  // 新版是分栏的“胜率 55.4% 选取率 93.3%”（无冒号），两种都要兼容。
+  let m = text.match(/选取率[:：]?\s*([\d.]+%)/)
   if (m) out.pickRate = pct(m[1])
-  m = text.match(/胜率[:：]\s*([\d.]+%)/)
+  m = text.match(/胜率[:：]?\s*([\d.]+%)/)
   if (m) out.winRate = pct(m[1])
   m = text.match(/场次[:：]\s*([\d,]+)/)
   if (m) out.games = parseInt(m[1].replace(/,/g, ''), 10)
@@ -48,7 +50,10 @@ function parseBuildPanel($, panel, tags, winRate) {
       })
     } else if (t.includes('情境装备')) {
       container.find('img').each((_, im) => {
-        build.situational.push({ name: $(im).attr('alt'), icon: $(im).attr('src') })
+        // 新版 alt 会把统计文字也塞进去（“荆棘之甲 · 胜率 45.6% · 选取率 17.5%”），
+        // 名称只取分隔符前的部分，否则图上 title 会变成一长串。
+        const name = String($(im).attr('alt') || '').split(/\s*·\s*/)[0].trim()
+        build.situational.push({ name, icon: $(im).attr('src') })
       })
     } else if (t.includes('出门装')) {
       container.find('div').filter((_, el) => $(el).hasClass('rounded-lg')).each((_, row) => {

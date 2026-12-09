@@ -31,6 +31,32 @@ function checkDescriptions() {
   }
 }
 
+// 源站 HTML 改版时，装备统计会全部变成 null（2026-12-09 线上事故）。
+// 这里显式自检，避免静默发布一份胜率/选取率全空的数据。
+function checkBuildStats() {
+  try {
+    const champs = readJson(path.join(PUB_DATA, 'champions.json'))
+    const arr = Array.isArray(champs) ? champs : Object.values(champs)
+    let total = 0
+    let missing = 0
+    for (const c of arr) {
+      for (const b of c.builds || []) {
+        for (const r of b.core || []) {
+          total++
+          if (r.winRate == null || r.pickRate == null) missing++
+        }
+      }
+    }
+    if (missing) {
+      log(`[WARN] ${missing}/${total} 条核心装备缺少胜率/选取率，源站结构可能又改版了`)
+    } else {
+      log(`[OK] 核心装备数值完整性检查: ${total} 条全部有胜率/选取率`)
+    }
+  } catch (e) {
+    log(`[WARN] 核心装备数值检查跳过: ${e.message}`)
+  }
+}
+
 function runScript(script) {
   return new Promise((resolve, reject) => {
     const child = spawn(process.execPath, [path.join(TOOLS, script)], {
@@ -59,6 +85,7 @@ async function main() {
       await runScript(script)
     }
     checkDescriptions()
+    checkBuildStats()
     log('[7/7] 完成。Vue 页面将自动重新读取 public/data 中的新数据。')
   } catch (e) {
     log('')
