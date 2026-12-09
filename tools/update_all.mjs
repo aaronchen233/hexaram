@@ -4,12 +4,13 @@ import path from 'node:path'
 import { TOOLS, PUB_DATA, readJson } from './common.mjs'
 
 const STEPS = [
-  ['1/7', 'scrape.mjs', '抓取 ARAMGG 英雄与海克斯数据'],
-  ['2/7', 'patch_augments.mjs', '修补海克斯图标'],
-  ['3/7', 'patch_desc.mjs', '修补海克斯描述'],
-  ['4/7', 'prepare_data.mjs', '整理站点数据并下载缺失图标'],
-  ['5/7', 'scrape_sources.mjs', '构建跨数据源校验资料'],
-  ['6/7', 'verify_details.mjs', '校验英雄逐项详情'],
+  ['1/8', 'scrape.mjs', '抓取 ARAMGG 英雄与海克斯数据'],
+  ['2/8', 'scrape_ark_builds.mjs', '抓取 ARAMKit 核心三件套'],
+  ['3/8', 'patch_augments.mjs', '修补海克斯图标'],
+  ['4/8', 'patch_desc.mjs', '修补海克斯描述'],
+  ['5/8', 'prepare_data.mjs', '整理站点数据并下载缺失图标'],
+  ['6/8', 'scrape_sources.mjs', '构建跨数据源校验资料'],
+  ['7/8', 'verify_details.mjs', '校验英雄逐项详情'],
 ]
 
 function log(msg) { console.log(msg) }
@@ -43,14 +44,14 @@ function checkBuildStats() {
       for (const b of c.builds || []) {
         for (const r of b.core || []) {
           total++
-          if (r.winRate == null || r.pickRate == null) missing++
+          if (r.winRate == null || r.pickRate == null || (r.items?.length || 0) !== 3) missing++
         }
       }
     }
     if (missing) {
-      log(`[WARN] ${missing}/${total} 条核心装备缺少胜率/选取率，源站结构可能又改版了`)
-    } else {
-      log(`[OK] 核心装备数值完整性检查: ${total} 条全部有胜率/选取率`)
+    log(`[WARN] ${missing}/${total} 条核心三件套缺少胜率/选取率或不是 3 件，源站结构可能又改版了`)
+  } else {
+    log(`[OK] 核心三件套完整性检查: ${total} 条均为 3 件且有胜率/选取率`)
     }
   } catch (e) {
     log(`[WARN] 核心装备数值检查跳过: ${e.message}`)
@@ -86,7 +87,7 @@ async function main() {
     }
     checkDescriptions()
     checkBuildStats()
-    log('[7/7] 完成。Vue 页面将自动重新读取 public/data 中的新数据。')
+    log('[8/8] 完成。Vue 页面将自动重新读取 public/data 中的新数据。')
   } catch (e) {
     log('')
     log(`[ERROR] 更新失败: ${e.message}`)

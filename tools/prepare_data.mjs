@@ -31,17 +31,42 @@ async function main() {
   console.log('图鉴:', Object.keys(catalog).length)
 
   // ---------- 英雄数据 ----------
+  // ARAMGG 2026-12 改版后装备区只有单件统计，三件套组合改用 ARAMKit 的数据。
   const champs = readJson(path.join(TOOLS, 'champions.json'))
-  const outChamps = champs.map((c) => ({
-    id: c.id, name: c.name, icon: c.icon,
-    tier: c.tier, winRate: c.winRate, pickRate: c.pickRate, rank: c.rank, version: c.version,
-    augments: c.augments, combos: c.combos, summonerSpells: c.summonerSpells,
-    skillOrders: c.skillOrders,
-    builds: (c.builds || []).map((b) => ({
-      ...b,
-      tags: (b.tags || []).filter((t) => !/^\d+\.\d+$/.test(t)),
-    })),
-  }))
+  const arkBuilds = fs.existsSync(path.join(TOOLS, 'ark_builds.json'))
+    ? readJson(path.join(TOOLS, 'ark_builds.json')) : {}
+  let arkUsed = 0
+  const outChamps = champs.map((c) => {
+    const ark = arkBuilds[String(c.id)]
+    // 保留 ARAMGG 的情境装备（ARAMKit 单件榜混有金铲铲等噪声），
+    // 核心三件套与出门装用 ARAMKit 的组合数据。
+    const sourceBuilds = c.builds?.length ? c.builds : [{ tags: [], core: [], situational: [], starters: [] }]
+    const builds = sourceBuilds.map((b, i) => {
+      const base = {
+        ...b,
+        tags: (b.tags || []).filter((t) => !/^\d+\.\d+$/.test(t)),
+      }
+      if (!ark) return base
+      if (i === 0) {
+        arkUsed++
+        return {
+          ...base,
+          core: ark.core,
+          situational: b.situational?.length ? b.situational : ark.situational,
+          starters: ark.starters,
+        }
+      }
+      return { ...base, core: ark.core, starters: ark.starters }
+    })
+    return {
+      id: c.id, name: c.name, icon: c.icon,
+      tier: c.tier, winRate: c.winRate, pickRate: c.pickRate, rank: c.rank, version: c.version,
+      augments: c.augments, combos: c.combos, summonerSpells: c.summonerSpells,
+      skillOrders: c.skillOrders,
+      builds,
+    }
+  })
+  console.log('ARAMKit 三件套覆盖英雄:', arkUsed)
 
   writeJson(path.join(PUB_DATA, 'champions.json'), outChamps)
   writeJson(path.join(PUB_DATA, 'augments.json'), catalog)
