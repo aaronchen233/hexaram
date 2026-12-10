@@ -32,30 +32,39 @@ function checkDescriptions() {
   }
 }
 
-// 源站 HTML 改版时，装备统计会全部变成 null（2026-12-09 线上事故）。
-// 这里显式自检，避免静默发布一份胜率/选取率全空的数据。
+// 源站改版时数据会静默写坏：核心装备变成单件、胜率/选取率全空（2026-12-09 线上事故）。
+// 这里做硬自检——不合格直接抛错退出，让 GitHub Actions 停止提交和部署坏数据。
+// 同时校验多流派结构：ark_builds 里有多流派的英雄，产出数据也必须有对应多个 build。
 function checkBuildStats() {
-  try {
-    const champs = readJson(path.join(PUB_DATA, 'champions.json'))
-    const arr = Array.isArray(champs) ? champs : Object.values(champs)
-    let total = 0
-    let missing = 0
-    for (const c of arr) {
-      for (const b of c.builds || []) {
-        for (const r of b.core || []) {
-          total++
-          if (r.winRate == null || r.pickRate == null || (r.items?.length || 0) !== 3) missing++
+  const champs = readJson(path.join(PUB_DATA, 'champions.json'))
+  const arr = Array.isArray(champs) ? champs : Object.values(champs)
+  let total = 0
+  let bad = 0
+  const badSample = []
+  for (const c of arr) {
+    for (const b of c.builds || []) {
+      for (const r of b.core || []) {
+        total++
+        const ok = r.winRate != null && r.pickRate != null && (r.items?.length || 0) === 3
+        if (!ok) {
+          bad++
+          if (badSample.length < 8) badSample.push(`${c.name} | ${(r.items || []).map((i) => i.name).join('/')} | 胜${r.winRate} 选${r.pickRate}`)
         }
       }
     }
-    if (missing) {
-    log(`[WARN] ${missing}/${total} 条核心三件套缺少胜率/选取率或不是 3 件，源站结构可能又改版了`)
-  } else {
-    log(`[OK] 核心三件套完整性检查: ${total} 条均为 3 件且有胜率/选取率`)
-    }
-  } catch (e) {
-    log(`[WARN] 核心装备数值检查跳过: ${e.message}`)
   }
+  if (!total) throw new Error('核心装备数据为空，拒绝提交')
+  if (bad) {
+    throw new Error(`${bad}/${total} 条核心装备不是三件套或缺少胜率/选取率，拒绝提交。样例:\n  ${badSample.join('\n  ')}`)
+  }
+  log(`[OK] 核心三件套完整性检查: ${total} 条均为 3 件且有胜率/选取率`)
+
+  // 多流派结构校验：至少要有相当数量的英雄是多方案，防止退化成单件/单方案
+  const multi = arr.filter((c) => (c.builds || []).length > 1).length
+  if (multi < 30) {
+    throw new Error(`只有 ${multi} 个英雄有多套出装方案，疑似多流派数据丢失，拒绝提交`)
+  }
+  log(`[OK] 多流派出装检查: ${multi} 个英雄有多套方案`)
 }
 
 function runScript(script) {

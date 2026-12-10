@@ -47,6 +47,27 @@ jobs:
       - name: 运行数据更新
         run: node tools/update_all.mjs
 
+      # 提交前独立复核产出数据：防止源站改版把核心装备写成单件或空数值时误发布。
+      # 任何一项不满足就非零退出，workflow 中止，不会提交/部署坏数据。
+      - name: 复核出装数据
+        run: |
+          node -e '
+            const fs = require("fs");
+            const champs = JSON.parse(fs.readFileSync("public/data/champions.json", "utf8"));
+            const arr = Array.isArray(champs) ? champs : Object.values(champs);
+            let total = 0, bad = 0;
+            for (const c of arr) for (const b of c.builds || []) for (const r of b.core || []) {
+              total++;
+              if (r.winRate == null || r.pickRate == null || (r.items || []).length !== 3) bad++;
+            }
+            const multi = arr.filter(c => (c.builds || []).length > 1).length;
+            console.log(`core rows=${total}, bad=${bad}, multi-archetype heroes=${multi}`);
+            if (!total || bad || multi < 30) {
+              console.error("出装数据校验失败：核心装备非三件套/数值缺失，或多流派数据退化。中止发布。");
+              process.exit(1);
+            }
+          '
+
       - name: 提交数据变更
         run: |
           git config user.name 'github-actions[bot]'
