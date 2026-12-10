@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-09T14:06:01Z",
+  "updatedAt": "2026-12-10T08:01:24Z",
   "patch": "16.22 / 26.22",
   "sources": [
    {
@@ -42,7 +42,7 @@
    "hexdata": {
     "name": "黑暗之女（安妮）",
     "winRate": 49.9,
-    "games": 1814453
+    "games": 2007047
    },
    "aramkit": {
     "name": "Annie",
@@ -69,19 +69,19 @@
    "hexdata": {
     "name": "狂战士（奥拉夫）",
     "winRate": 47.9,
-    "games": 1443729
+    "games": 1594767
    },
    "aramkit": {
     "name": "Olaf",
-    "winRate": 47.7,
-    "pickRate": 1.9,
+    "winRate": 47.6,
+    "pickRate": 1.8,
     "tier": "C"
    },
    "consensus": {
     "winRate": 47.9,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.37
+    "spread": 0.47
    }
   },
   "3": {
@@ -95,8 +95,8 @@
    },
    "hexdata": {
     "name": "正义巨像（加里奥）",
-    "winRate": 52.8,
-    "games": 4495044
+    "winRate": 52.9,
+    "games": 4980838
    },
    "aramkit": {
     "name": "Galio",
@@ -105,7 +105,7 @@
     "tier": "A"
    },
    "consensus": {
-    "winRate": 52.8,
+    "winRate": 52.9,
     "tierLevel": 2,
     "sources": 3,
     "spread": 0.34
@@ -123,7 +123,7 @@
    "hexdata": {
     "name": "卡牌大师（崔斯特）",
     "winRate": 57,
-    "games": 10176483
+    "games": 11193509
    },
    "aramkit": {
     "name": "Twisted Fate",
@@ -149,8 +149,8 @@
    },
    "hexdata": {
     "name": "德邦总管（赵信）",
-    "winRate": 55.4,
-    "games": 7958077
+    "winRate": 55.3,
+    "games": 8807017
    },
    "aramkit": {
     "name": "Xin Zhao",
@@ -159,10 +159,10 @@
     "tier": "S"
    },
    "consensus": {
-    "winRate": 55.34,
+    "winRate": 55.3,
     "tierLevel": 4,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.14
    }
   },
   "6": {
@@ -177,7 +177,7 @@
    "hexdata": {
     "name": "无畏战车（厄加特）",
     "winRate": 46.1,
-    "games": 2501241
+    "games": 2746948
    },
    "aramkit": {
     "name": "Urgot",
@@ -204,7 +204,7 @@
    "hexdata": {
     "name": "诡术妖姬（乐芙兰）",
     "winRate": 43.7,
-    "games": 2527428
+    "games": 2794489
    },
    "aramkit": {
     "name": "LeBlanc",
@@ -231,12 +231,12 @@
    "hexdata": {
     "name": "猩红收割者（弗拉基米尔）",
     "winRate": 48.6,
-    "games": 5740715
+    "games": 6364166
    },
    "aramkit": {
     "name": "Vladimir",
     "winRate": 48.3,
-    "pickRate": 7,
+    "pickRate": 7.1,
     "tier": "B"
    },
    "consensus": {
@@ -258,11 +258,11 @@
    "hexdata": {
     "name": "远古恐惧（费德提克）",
     "winRate": 47.2,
-    "games": 2917149
+    "games": 3221577
    },
    "aramkit": {
     "name": "Fiddlesticks",
-    "winRate": 47.2,
+    "winRate": 47.1,
     "pickRate": 3.7,
     "tier": "C"
    },
@@ -270,7 +270,7 @@
     "winRate": 47.2,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.13
+    "spread": 0.23
    }
   },
   "10": {
@@ -285,7 +285,7 @@
    "hexdata": {
     "name": "正义天使（凯尔）",
     "winRate": 55.4,
-    "games": 5206837
+    "games": 5761533
    },
    "aramkit": {
     "name": "Kayle",
@@ -312,12 +312,12 @@
    "hexdata": {
     "name": "无极剑圣（易）",
     "winRate": 54.2,
-    "games": 9287703
+    "games": 10232146
    },
    "aramkit": {
     "name": "Master Yi",
     "winRate": 53.6,
-    "pickRate": 10.9,
+    "pickRate": 11,
     "tier": "S"
    },
    "consensus": {
@@ -339,7 +339,7 @@
    "hexdata": {
     "name": "牛头酋长（阿利斯塔）",
     "winRate": 52.4,
-    "games": 4431835
+    "games": 4909495
    },
    "aramkit": {
     "name": "Alistar",
@@ -366,7 +366,7 @@
    "hexdata": {
     "name": "符文法师（瑞兹）",
     "winRate": 52.3,
-    "games": 8397563
+    "games": 9242808
    },
    "aramkit": {
     "name": "Ryze",
@@ -393,19 +393,19 @@
    "hexdata": {
     "name": "亡灵战神（赛恩）",
     "winRate": 50.2,
-    "games": 3879493
+    "games": 4294109
    },
    "aramkit": {
     "name": "Sion",
-    "winRate": 50.2,
+    "winRate": 50.1,
     "pickRate": 4.8,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.2,
+    "winRate": 50.11,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.09
+    "spread": 0.1
    }
   },
   "15": {
@@ -420,19 +420,19 @@
    "hexdata": {
     "name": "战争女神（希维尔）",
     "winRate": 48.1,
-    "games": 4111228
+    "games": 4596878
    },
    "aramkit": {
     "name": "Sivir",
-    "winRate": 48.3,
-    "pickRate": 5.2,
+    "winRate": 48.2,
+    "pickRate": 5.3,
     "tier": "B"
    },
    "consensus": {
     "winRate": 48.17,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "16": {
@@ -447,7 +447,7 @@
    "hexdata": {
     "name": "众星之子（索拉卡）",
     "winRate": 51.1,
-    "games": 2849485
+    "games": 3167212
    },
    "aramkit": {
     "name": "Soraka",
@@ -473,8 +473,8 @@
    },
    "hexdata": {
     "name": "迅捷斥候（提莫）",
-    "winRate": 53.8,
-    "games": 11797211
+    "winRate": 53.7,
+    "games": 12983168
    },
    "aramkit": {
     "name": "Teemo",
@@ -483,7 +483,7 @@
     "tier": "S"
    },
    "consensus": {
-    "winRate": 53.8,
+    "winRate": 53.7,
     "tierLevel": 4,
     "sources": 3,
     "spread": 0.18
@@ -501,7 +501,7 @@
    "hexdata": {
     "name": "麦林炮手（崔丝塔娜）",
     "winRate": 47.2,
-    "games": 5541779
+    "games": 6115783
    },
    "aramkit": {
     "name": "Tristana",
@@ -527,20 +527,20 @@
    },
    "hexdata": {
     "name": "祖安怒兽（沃里克）",
-    "winRate": 48.9,
-    "games": 1845832
+    "winRate": 48.8,
+    "games": 2077058
    },
    "aramkit": {
     "name": "Warwick",
-    "winRate": 48.6,
+    "winRate": 48.5,
     "pickRate": 2.4,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.9,
+    "winRate": 48.8,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.48
+    "spread": 0.58
    }
   },
   "20": {
@@ -555,12 +555,12 @@
    "hexdata": {
     "name": "雪原双子（努努和威朗普）",
     "winRate": 45.8,
-    "games": 1891831
+    "games": 2103573
    },
    "aramkit": {
     "name": "Nunu & Willump",
     "winRate": 45.7,
-    "pickRate": 2.4,
+    "pickRate": 2.5,
     "tier": "C"
    },
    "consensus": {
@@ -582,7 +582,7 @@
    "hexdata": {
     "name": "赏金猎人（厄运小姐）",
     "winRate": 50.3,
-    "games": 11721253
+    "games": 12919202
    },
    "aramkit": {
     "name": "Miss Fortune",
@@ -608,8 +608,8 @@
    },
    "hexdata": {
     "name": "寒冰射手（艾希）",
-    "winRate": 44.5,
-    "games": 12551935
+    "winRate": 44.4,
+    "games": 13810513
    },
    "aramkit": {
     "name": "Ashe",
@@ -618,7 +618,7 @@
     "tier": "D"
    },
    "consensus": {
-    "winRate": 44.5,
+    "winRate": 44.4,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.96
@@ -636,12 +636,12 @@
    "hexdata": {
     "name": "蛮族之王（泰达米尔）",
     "winRate": 50.9,
-    "games": 6151632
+    "games": 6766103
    },
    "aramkit": {
     "name": "Tryndamere",
     "winRate": 51,
-    "pickRate": 7.5,
+    "pickRate": 7.4,
     "tier": "A"
    },
    "consensus": {
@@ -662,20 +662,20 @@
    },
    "hexdata": {
     "name": "武器大师（贾克斯）",
-    "winRate": 50,
-    "games": 4762010
+    "winRate": 49.9,
+    "games": 5242850
    },
    "aramkit": {
     "name": "Jax",
-    "winRate": 49.8,
+    "winRate": 49.7,
     "pickRate": 5.8,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50,
+    "winRate": 49.9,
     "tierLevel": 1,
     "sources": 3,
-    "spread": 0.25
+    "spread": 0.35
    }
   },
   "25": {
@@ -690,11 +690,11 @@
    "hexdata": {
     "name": "堕落天使（莫甘娜）",
     "winRate": 54,
-    "games": 8480091
+    "games": 9313085
    },
    "aramkit": {
     "name": "Morgana",
-    "winRate": 54.2,
+    "winRate": 54.3,
     "pickRate": 10,
     "tier": "S"
    },
@@ -702,7 +702,7 @@
     "winRate": 54,
     "tierLevel": 4,
     "sources": 3,
-    "spread": 0.42
+    "spread": 0.52
    }
   },
   "26": {
@@ -717,7 +717,7 @@
    "hexdata": {
     "name": "时光守护者（基兰）",
     "winRate": 52.9,
-    "games": 3708939
+    "games": 4097782
    },
    "aramkit": {
     "name": "Zilean",
@@ -744,7 +744,7 @@
    "hexdata": {
     "name": "炼金术士（辛吉德）",
     "winRate": 50.3,
-    "games": 5130420
+    "games": 5676415
    },
    "aramkit": {
     "name": "Singed",
@@ -770,8 +770,8 @@
    },
    "hexdata": {
     "name": "痛苦之拥（伊芙琳）",
-    "winRate": 46.8,
-    "games": 808079
+    "winRate": 46.9,
+    "games": 888603
    },
    "aramkit": {
     "name": "Evelynn",
@@ -780,7 +780,7 @@
     "tier": "C"
    },
    "consensus": {
-    "winRate": 46.8,
+    "winRate": 46.9,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.54
@@ -798,7 +798,7 @@
    "hexdata": {
     "name": "瘟疫之源（图奇）",
     "winRate": 47.4,
-    "games": 6707240
+    "games": 7434265
    },
    "aramkit": {
     "name": "Twitch",
@@ -825,19 +825,19 @@
    "hexdata": {
     "name": "死亡颂唱者（卡尔萨斯）",
     "winRate": 46.1,
-    "games": 10067371
+    "games": 11162919
    },
    "aramkit": {
     "name": "Karthus",
-    "winRate": 45.9,
-    "pickRate": 11.9,
+    "winRate": 45.8,
+    "pickRate": 12,
     "tier": "C"
    },
    "consensus": {
     "winRate": 46.1,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.63
+    "spread": 0.73
    }
   },
   "31": {
@@ -852,12 +852,12 @@
    "hexdata": {
     "name": "虚空恐惧（科加斯）",
     "winRate": 47.2,
-    "games": 6017315
+    "games": 6684211
    },
    "aramkit": {
     "name": "Cho'Gath",
     "winRate": 47.3,
-    "pickRate": 7.3,
+    "pickRate": 7.4,
     "tier": "C"
    },
    "consensus": {
@@ -879,19 +879,19 @@
    "hexdata": {
     "name": "殇之木乃伊（阿木木）",
     "winRate": 48.1,
-    "games": 3260438
+    "games": 3582303
    },
    "aramkit": {
     "name": "Amumu",
-    "winRate": 48.1,
+    "winRate": 48.2,
     "pickRate": 4,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.1,
+    "winRate": 48.11,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.01
+    "spread": 0.1
    }
   },
   "33": {
@@ -906,11 +906,11 @@
    "hexdata": {
     "name": "披甲龙龟（拉莫斯）",
     "winRate": 46.2,
-    "games": 1342864
+    "games": 1486106
    },
    "aramkit": {
     "name": "Rammus",
-    "winRate": 46.3,
+    "winRate": 46.2,
     "pickRate": 1.7,
     "tier": "C"
    },
@@ -918,7 +918,7 @@
     "winRate": 46.2,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "34": {
@@ -933,7 +933,7 @@
    "hexdata": {
     "name": "冰晶凤凰（艾尼维亚）",
     "winRate": 44.8,
-    "games": 1736783
+    "games": 1927428
    },
    "aramkit": {
     "name": "Anivia",
@@ -960,7 +960,7 @@
    "hexdata": {
     "name": "恶魔小丑（萨科）",
     "winRate": 48.3,
-    "games": 8427583
+    "games": 9303460
    },
    "aramkit": {
     "name": "Shaco",
@@ -986,20 +986,20 @@
    },
    "hexdata": {
     "name": "祖安狂人（蒙多医生）",
-    "winRate": 51.9,
-    "games": 7169128
+    "winRate": 51.8,
+    "games": 7915581
    },
    "aramkit": {
     "name": "Dr. Mundo",
     "winRate": 51.7,
-    "pickRate": 8.5,
+    "pickRate": 8.6,
     "tier": "A"
    },
    "consensus": {
     "winRate": 51.8,
     "tierLevel": 3,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "37": {
@@ -1014,7 +1014,7 @@
    "hexdata": {
     "name": "琴瑟仙女（娑娜）",
     "winRate": 54.2,
-    "games": 3693560
+    "games": 4103689
    },
    "aramkit": {
     "name": "Sona",
@@ -1041,7 +1041,7 @@
    "hexdata": {
     "name": "虚空行者（卡萨丁）",
     "winRate": 50.6,
-    "games": 2551745
+    "games": 2830727
    },
    "aramkit": {
     "name": "Kassadin",
@@ -1068,7 +1068,7 @@
    "hexdata": {
     "name": "刀锋舞者（艾瑞莉娅）",
     "winRate": 50,
-    "games": 2996124
+    "games": 3308441
    },
    "aramkit": {
     "name": "Irelia",
@@ -1094,20 +1094,20 @@
    },
    "hexdata": {
     "name": "风暴之怒（迦娜）",
-    "winRate": 53.9,
-    "games": 1667554
+    "winRate": 54,
+    "games": 1857823
    },
    "aramkit": {
     "name": "Janna",
-    "winRate": 54.1,
+    "winRate": 54.2,
     "pickRate": 2.2,
     "tier": "S"
    },
    "consensus": {
-    "winRate": 53.9,
+    "winRate": 54,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 1.4
+    "spread": 1.5
    }
   },
   "41": {
@@ -1121,17 +1121,17 @@
    },
    "hexdata": {
     "name": "海洋之灾（普朗克）",
-    "winRate": 49,
-    "games": 9082228
+    "winRate": 48.9,
+    "games": 10036341
    },
    "aramkit": {
     "name": "Gangplank",
     "winRate": 48.6,
-    "pickRate": 10.8,
+    "pickRate": 10.9,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49,
+    "winRate": 48.9,
     "tierLevel": 2,
     "sources": 3,
     "spread": 0.72
@@ -1149,12 +1149,12 @@
    "hexdata": {
     "name": "英勇投弹手（库奇）",
     "winRate": 52.2,
-    "games": 7136056
+    "games": 7913015
    },
    "aramkit": {
     "name": "Corki",
     "winRate": 52.2,
-    "pickRate": 8.8,
+    "pickRate": 8.9,
     "tier": "A"
    },
    "consensus": {
@@ -1176,7 +1176,7 @@
    "hexdata": {
     "name": "天启者（卡尔玛）",
     "winRate": 49.2,
-    "games": 2783179
+    "games": 3081703
    },
    "aramkit": {
     "name": "Karma",
@@ -1203,7 +1203,7 @@
    "hexdata": {
     "name": "瓦洛兰之盾（塔里克）",
     "winRate": 52.8,
-    "games": 832291
+    "games": 926341
    },
    "aramkit": {
     "name": "Taric",
@@ -1229,8 +1229,8 @@
    },
    "hexdata": {
     "name": "邪恶小法师（维迦）",
-    "winRate": 49.7,
-    "games": 5610545
+    "winRate": 49.8,
+    "games": 6208217
    },
    "aramkit": {
     "name": "Veigar",
@@ -1242,7 +1242,7 @@
     "winRate": 49.8,
     "tierLevel": 1,
     "sources": 3,
-    "spread": 0.13
+    "spread": 0.03
    }
   },
   "48": {
@@ -1257,19 +1257,19 @@
    "hexdata": {
     "name": "巨魔之王（特朗德尔）",
     "winRate": 50.8,
-    "games": 7999174
+    "games": 8909064
    },
    "aramkit": {
     "name": "Trundle",
-    "winRate": 51.1,
-    "pickRate": 9.8,
+    "winRate": 51,
+    "pickRate": 9.9,
     "tier": "A"
    },
    "consensus": {
     "winRate": 50.8,
     "tierLevel": 3,
     "sources": 3,
-    "spread": 0.49
+    "spread": 0.39
    }
   },
   "50": {
@@ -1284,7 +1284,7 @@
    "hexdata": {
     "name": "诺克萨斯统领（斯维因）",
     "winRate": 49.3,
-    "games": 7816842
+    "games": 8637307
    },
    "aramkit": {
     "name": "Swain",
@@ -1311,12 +1311,12 @@
    "hexdata": {
     "name": "皮城女警（凯特琳）",
     "winRate": 50,
-    "games": 11677116
+    "games": 12857662
    },
    "aramkit": {
     "name": "Caitlyn",
     "winRate": 49.7,
-    "pickRate": 13.6,
+    "pickRate": 13.7,
     "tier": "B"
    },
    "consensus": {
@@ -1338,11 +1338,11 @@
    "hexdata": {
     "name": "蒸汽机器人（布里茨）",
     "winRate": 47,
-    "games": 5827778
+    "games": 6440225
    },
    "aramkit": {
     "name": "Blitzcrank",
-    "winRate": 46.9,
+    "winRate": 46.8,
     "pickRate": 7.2,
     "tier": "C"
    },
@@ -1350,7 +1350,7 @@
     "winRate": 47,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.35
+    "spread": 0.45
    }
   },
   "54": {
@@ -1365,7 +1365,7 @@
    "hexdata": {
     "name": "熔岩巨兽（墨菲特）",
     "winRate": 48,
-    "games": 8596007
+    "games": 9479686
    },
    "aramkit": {
     "name": "Malphite",
@@ -1392,7 +1392,7 @@
    "hexdata": {
     "name": "不祥之刃（卡特琳娜）",
     "winRate": 49.8,
-    "games": 6426141
+    "games": 7112823
    },
    "aramkit": {
     "name": "Katarina",
@@ -1419,12 +1419,12 @@
    "hexdata": {
     "name": "永恒梦魇（魔腾）",
     "winRate": 48.9,
-    "games": 2948923
+    "games": 3306135
    },
    "aramkit": {
     "name": "Nocturne",
     "winRate": 48.7,
-    "pickRate": 3.8,
+    "pickRate": 3.9,
     "tier": "B"
    },
    "consensus": {
@@ -1446,7 +1446,7 @@
    "hexdata": {
     "name": "扭曲树精（茂凯）",
     "winRate": 49.7,
-    "games": 6330875
+    "games": 7053310
    },
    "aramkit": {
     "name": "Maokai",
@@ -1473,7 +1473,7 @@
    "hexdata": {
     "name": "荒漠屠夫（雷克顿）",
     "winRate": 45.8,
-    "games": 3175304
+    "games": 3525277
    },
    "aramkit": {
     "name": "Renekton",
@@ -1500,7 +1500,7 @@
    "hexdata": {
     "name": "德玛西亚皇子（嘉文四世）",
     "winRate": 46.1,
-    "games": 7304026
+    "games": 8052370
    },
    "aramkit": {
     "name": "Jarvan IV",
@@ -1527,7 +1527,7 @@
    "hexdata": {
     "name": "蜘蛛女皇（伊莉丝）",
     "winRate": 47.6,
-    "games": 941860
+    "games": 1040620
    },
    "aramkit": {
     "name": "Elise",
@@ -1554,12 +1554,12 @@
    "hexdata": {
     "name": "发条魔灵（奥莉安娜）",
     "winRate": 48.7,
-    "games": 2922834
+    "games": 3220519
    },
    "aramkit": {
     "name": "Orianna",
     "winRate": 48.9,
-    "pickRate": 3.8,
+    "pickRate": 3.7,
     "tier": "B"
    },
    "consensus": {
@@ -1581,11 +1581,11 @@
    "hexdata": {
     "name": "齐天大圣（孙悟空）",
     "winRate": 49.8,
-    "games": 4587168
+    "games": 5070165
    },
    "aramkit": {
     "name": "Wukong",
-    "winRate": 49.8,
+    "winRate": 49.7,
     "pickRate": 5.7,
     "tier": "B"
    },
@@ -1593,7 +1593,7 @@
     "winRate": 49.8,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.08
+    "spread": 0.18
    }
   },
   "63": {
@@ -1608,19 +1608,19 @@
    "hexdata": {
     "name": "复仇焰魂（布兰德）",
     "winRate": 49.6,
-    "games": 9460608
+    "games": 10411384
    },
    "aramkit": {
     "name": "Brand",
-    "winRate": 49.6,
+    "winRate": 49.7,
     "pickRate": 11.1,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.6,
+    "winRate": 49.62,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.02
+    "spread": 0.1
    }
   },
   "64": {
@@ -1635,7 +1635,7 @@
    "hexdata": {
     "name": "盲僧（李青）",
     "winRate": 45.5,
-    "games": 6005748
+    "games": 6646934
    },
    "aramkit": {
     "name": "Lee Sin",
@@ -1662,11 +1662,11 @@
    "hexdata": {
     "name": "暗夜猎手（薇恩）",
     "winRate": 50.8,
-    "games": 7910547
+    "games": 8717728
    },
    "aramkit": {
     "name": "Vayne",
-    "winRate": 50.8,
+    "winRate": 50.9,
     "pickRate": 9.6,
     "tier": "A"
    },
@@ -1674,7 +1674,7 @@
     "winRate": 50.8,
     "tierLevel": 3,
     "sources": 3,
-    "spread": 0.11
+    "spread": 0.21
    }
   },
   "68": {
@@ -1689,7 +1689,7 @@
    "hexdata": {
     "name": "机械公敌（兰博）",
     "winRate": 49.3,
-    "games": 4619498
+    "games": 5101892
    },
    "aramkit": {
     "name": "Rumble",
@@ -1716,7 +1716,7 @@
    "hexdata": {
     "name": "魔蛇之拥（卡西奥佩娅）",
     "winRate": 45.8,
-    "games": 1628934
+    "games": 1794746
    },
    "aramkit": {
     "name": "Cassiopeia",
@@ -1743,7 +1743,7 @@
    "hexdata": {
     "name": "上古领主（斯卡纳）",
     "winRate": 47.4,
-    "games": 1867561
+    "games": 2088223
    },
    "aramkit": {
     "name": "Skarner",
@@ -1769,20 +1769,20 @@
    },
    "hexdata": {
     "name": "大发明家（黑默丁格）",
-    "winRate": 50.1,
-    "games": 2585412
+    "winRate": 50.2,
+    "games": 2860611
    },
    "aramkit": {
     "name": "Heimerdinger",
-    "winRate": 50.3,
+    "winRate": 50.4,
     "pickRate": 3.2,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.1,
+    "winRate": 50.2,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.3
+    "spread": 0.4
    }
   },
   "75": {
@@ -1797,7 +1797,7 @@
    "hexdata": {
     "name": "沙漠死神（内瑟斯）",
     "winRate": 49.7,
-    "games": 4108499
+    "games": 4549398
    },
    "aramkit": {
     "name": "Nasus",
@@ -1824,7 +1824,7 @@
    "hexdata": {
     "name": "狂野女猎手（奈德丽）",
     "winRate": 47.4,
-    "games": 6025602
+    "games": 6662043
    },
    "aramkit": {
     "name": "Nidalee",
@@ -1851,7 +1851,7 @@
    "hexdata": {
     "name": "兽灵行者（乌迪尔）",
     "winRate": 47.6,
-    "games": 3831746
+    "games": 4230986
    },
    "aramkit": {
     "name": "Udyr",
@@ -1878,7 +1878,7 @@
    "hexdata": {
     "name": "圣锤之毅（波比）",
     "winRate": 53.9,
-    "games": 2695235
+    "games": 3005252
    },
    "aramkit": {
     "name": "Poppy",
@@ -1904,20 +1904,20 @@
    },
    "hexdata": {
     "name": "酒桶（古拉加斯）",
-    "winRate": 48.6,
-    "games": 4257628
+    "winRate": 48.7,
+    "games": 4685984
    },
    "aramkit": {
     "name": "Gragas",
-    "winRate": 48.8,
-    "pickRate": 5.4,
+    "winRate": 48.9,
+    "pickRate": 5.3,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.6,
+    "winRate": 48.7,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.22
+    "spread": 0.32
    }
   },
   "80": {
@@ -1932,7 +1932,7 @@
    "hexdata": {
     "name": "不屈之枪（潘森）",
     "winRate": 51,
-    "games": 5131458
+    "games": 5683526
    },
    "aramkit": {
     "name": "Pantheon",
@@ -1958,8 +1958,8 @@
    },
    "hexdata": {
     "name": "探险家（伊泽瑞尔）",
-    "winRate": 47.4,
-    "games": 11724319
+    "winRate": 47.3,
+    "games": 12933295
    },
    "aramkit": {
     "name": "Ezreal",
@@ -1968,7 +1968,7 @@
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.4,
+    "winRate": 47.3,
     "tierLevel": 1,
     "sources": 3,
     "spread": 0.97
@@ -1986,12 +1986,12 @@
    "hexdata": {
     "name": "铁铠冥魂（莫德凯撒）",
     "winRate": 45.7,
-    "games": 5488436
+    "games": 6009365
    },
    "aramkit": {
     "name": "Mordekaiser",
     "winRate": 45.7,
-    "pickRate": 6.6,
+    "pickRate": 6.5,
     "tier": "C"
    },
    "consensus": {
@@ -2013,7 +2013,7 @@
    "hexdata": {
     "name": "牧魂人（约里克）",
     "winRate": 45.4,
-    "games": 546754
+    "games": 606179
    },
    "aramkit": {
     "name": "Yorick",
@@ -2040,12 +2040,12 @@
    "hexdata": {
     "name": "离群之刺（阿卡丽）",
     "winRate": 43.9,
-    "games": 2797795
+    "games": 3070463
    },
    "aramkit": {
     "name": "Akali",
     "winRate": 43.9,
-    "pickRate": 3.6,
+    "pickRate": 3.5,
     "tier": "D"
    },
    "consensus": {
@@ -2067,7 +2067,7 @@
    "hexdata": {
     "name": "狂暴之心（凯南）",
     "winRate": 45,
-    "games": 1699790
+    "games": 1876600
    },
    "aramkit": {
     "name": "Kennen",
@@ -2094,11 +2094,11 @@
    "hexdata": {
     "name": "德玛西亚之力（盖伦）",
     "winRate": 45.4,
-    "games": 5207405
+    "games": 5758126
    },
    "aramkit": {
     "name": "Garen",
-    "winRate": 45.4,
+    "winRate": 45.3,
     "pickRate": 6.3,
     "tier": "C"
    },
@@ -2106,7 +2106,7 @@
     "winRate": 45.4,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.12
+    "spread": 0.22
    }
   },
   "89": {
@@ -2120,20 +2120,20 @@
    },
    "hexdata": {
     "name": "曙光女神（蕾欧娜）",
-    "winRate": 50.7,
-    "games": 3705924
+    "winRate": 50.6,
+    "games": 4139998
    },
    "aramkit": {
     "name": "Leona",
-    "winRate": 50.9,
-    "pickRate": 4.6,
+    "winRate": 50.8,
+    "pickRate": 4.7,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 50.7,
+    "winRate": 50.6,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.32
+    "spread": 0.22
    }
   },
   "90": {
@@ -2148,7 +2148,7 @@
    "hexdata": {
     "name": "虚空先知（玛尔扎哈）",
     "winRate": 51.2,
-    "games": 4625564
+    "games": 5103536
    },
    "aramkit": {
     "name": "Malzahar",
@@ -2175,7 +2175,7 @@
    "hexdata": {
     "name": "刀锋之影（泰隆）",
     "winRate": 49.3,
-    "games": 3986638
+    "games": 4422784
    },
    "aramkit": {
     "name": "Talon",
@@ -2202,19 +2202,19 @@
    "hexdata": {
     "name": "放逐之刃（锐雯）",
     "winRate": 48.5,
-    "games": 2416269
+    "games": 2715077
    },
    "aramkit": {
     "name": "Riven",
-    "winRate": 48.5,
-    "pickRate": 3.1,
+    "winRate": 48.4,
+    "pickRate": 3.2,
     "tier": "B"
    },
    "consensus": {
     "winRate": 48.5,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.17
+    "spread": 0.27
    }
   },
   "96": {
@@ -2229,11 +2229,11 @@
    "hexdata": {
     "name": "深渊巨口（克格莫）",
     "winRate": 48.1,
-    "games": 3431189
+    "games": 3794826
    },
    "aramkit": {
     "name": "Kog'Maw",
-    "winRate": 48.2,
+    "winRate": 48.1,
     "pickRate": 4.3,
     "tier": "B"
    },
@@ -2241,7 +2241,7 @@
     "winRate": 48.1,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.26
+    "spread": 0.16
    }
   },
   "98": {
@@ -2256,7 +2256,7 @@
    "hexdata": {
     "name": "暮光之眼（慎）",
     "winRate": 51.4,
-    "games": 3338534
+    "games": 3675520
    },
    "aramkit": {
     "name": "Shen",
@@ -2282,8 +2282,8 @@
    },
    "hexdata": {
     "name": "光辉女郎（拉克丝）",
-    "winRate": 48.7,
-    "games": 5242019
+    "winRate": 48.8,
+    "games": 5764638
    },
    "aramkit": {
     "name": "Lux",
@@ -2292,7 +2292,7 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.7,
+    "winRate": 48.8,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.22
@@ -2310,7 +2310,7 @@
    "hexdata": {
     "name": "远古巫灵（泽拉斯）",
     "winRate": 49.3,
-    "games": 5593982
+    "games": 6176695
    },
    "aramkit": {
     "name": "Xerath",
@@ -2337,12 +2337,12 @@
    "hexdata": {
     "name": "龙血武姬（希瓦娜）",
     "winRate": 52.6,
-    "games": 3054428
+    "games": 3351169
    },
    "aramkit": {
     "name": "Shyvana",
     "winRate": 52.7,
-    "pickRate": 3.8,
+    "pickRate": 3.7,
     "tier": "A"
    },
    "consensus": {
@@ -2363,8 +2363,8 @@
    },
    "hexdata": {
     "name": "九尾妖狐（阿狸）",
-    "winRate": 52.1,
-    "games": 4750837
+    "winRate": 52,
+    "games": 5292300
    },
    "aramkit": {
     "name": "Ahri",
@@ -2373,7 +2373,7 @@
     "tier": "A"
    },
    "consensus": {
-    "winRate": 52.1,
+    "winRate": 52,
     "tierLevel": 2,
     "sources": 3,
     "spread": 0.42
@@ -2391,7 +2391,7 @@
    "hexdata": {
     "name": "法外狂徒（格雷福斯）",
     "winRate": 51.5,
-    "games": 9807953
+    "games": 10809577
    },
    "aramkit": {
     "name": "Graves",
@@ -2418,11 +2418,11 @@
    "hexdata": {
     "name": "潮汐海灵（菲兹）",
     "winRate": 49.7,
-    "games": 6832297
+    "games": 7568638
    },
    "aramkit": {
     "name": "Fizz",
-    "winRate": 49.7,
+    "winRate": 49.6,
     "pickRate": 8.5,
     "tier": "B"
    },
@@ -2430,7 +2430,7 @@
     "winRate": 49.7,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0.2
    }
   },
   "106": {
@@ -2445,12 +2445,12 @@
    "hexdata": {
     "name": "不灭狂雷（沃利贝尔）",
     "winRate": 51.7,
-    "games": 5647137
+    "games": 6273766
    },
    "aramkit": {
     "name": "Volibear",
     "winRate": 51.7,
-    "pickRate": 7,
+    "pickRate": 7.1,
     "tier": "A"
    },
    "consensus": {
@@ -2471,8 +2471,8 @@
    },
    "hexdata": {
     "name": "傲之追猎者（雷恩加尔）",
-    "winRate": 50.4,
-    "games": 4876327
+    "winRate": 50.3,
+    "games": 5398588
    },
    "aramkit": {
     "name": "Rengar",
@@ -2481,7 +2481,7 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.4,
+    "winRate": 50.3,
     "tierLevel": 1,
     "sources": 3,
     "spread": 0.43
@@ -2498,20 +2498,20 @@
    },
    "hexdata": {
     "name": "惩戒之箭（韦鲁斯）",
-    "winRate": 47.7,
-    "games": 7580313
+    "winRate": 47.8,
+    "games": 8455576
    },
    "aramkit": {
     "name": "Varus",
-    "winRate": 47.9,
-    "pickRate": 9.3,
+    "winRate": 47.8,
+    "pickRate": 9.5,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.83,
+    "winRate": 47.8,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.03
    }
   },
   "111": {
@@ -2526,11 +2526,11 @@
    "hexdata": {
     "name": "深海泰坦（诺提勒斯）",
     "winRate": 50,
-    "games": 4445594
+    "games": 4919785
    },
    "aramkit": {
     "name": "Nautilus",
-    "winRate": 50.2,
+    "winRate": 50.1,
     "pickRate": 5.5,
     "tier": "B"
    },
@@ -2538,7 +2538,7 @@
     "winRate": 50,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "112": {
@@ -2553,7 +2553,7 @@
    "hexdata": {
     "name": "奥术先驱（维克托）",
     "winRate": 52.4,
-    "games": 4455882
+    "games": 4906799
    },
    "aramkit": {
     "name": "Viktor",
@@ -2580,11 +2580,11 @@
    "hexdata": {
     "name": "北地之怒（瑟庄妮）",
     "winRate": 48.3,
-    "games": 2306624
+    "games": 2554188
    },
    "aramkit": {
     "name": "Sejuani",
-    "winRate": 48.5,
+    "winRate": 48.4,
     "pickRate": 2.9,
     "tier": "B"
    },
@@ -2592,7 +2592,7 @@
     "winRate": 48.3,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.29
+    "spread": 0.19
    }
   },
   "114": {
@@ -2606,20 +2606,20 @@
    },
    "hexdata": {
     "name": "无双剑姬（菲奥娜）",
-    "winRate": 56.5,
-    "games": 6066329
+    "winRate": 56.4,
+    "games": 6645475
    },
    "aramkit": {
     "name": "Fiora",
     "winRate": 56.2,
-    "pickRate": 7.5,
+    "pickRate": 7.4,
     "tier": "S"
    },
    "consensus": {
     "winRate": 56.2,
     "tierLevel": 3,
     "sources": 3,
-    "spread": 0.4
+    "spread": 0.3
    }
   },
   "115": {
@@ -2634,12 +2634,12 @@
    "hexdata": {
     "name": "爆破鬼才（吉格斯）",
     "winRate": 49.4,
-    "games": 5064283
+    "games": 5644064
    },
    "aramkit": {
     "name": "Ziggs",
     "winRate": 49.6,
-    "pickRate": 6.2,
+    "pickRate": 6.3,
     "tier": "B"
    },
    "consensus": {
@@ -2661,11 +2661,11 @@
    "hexdata": {
     "name": "仙灵女巫（璐璐）",
     "winRate": 49.3,
-    "games": 1270745
+    "games": 1406870
    },
    "aramkit": {
     "name": "Lulu",
-    "winRate": 49.4,
+    "winRate": 49.3,
     "pickRate": 1.7,
     "tier": "B"
    },
@@ -2673,7 +2673,7 @@
     "winRate": 49.3,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.12
+    "spread": 0.02
    }
   },
   "119": {
@@ -2688,12 +2688,12 @@
    "hexdata": {
     "name": "荣耀行刑官（德莱文）",
     "winRate": 51.5,
-    "games": 7672464
+    "games": 8501032
    },
    "aramkit": {
     "name": "Draven",
     "winRate": 51.4,
-    "pickRate": 9.4,
+    "pickRate": 9.5,
     "tier": "A"
    },
    "consensus": {
@@ -2714,8 +2714,8 @@
    },
    "hexdata": {
     "name": "战争之影（赫卡里姆）",
-    "winRate": 48.7,
-    "games": 7616024
+    "winRate": 48.6,
+    "games": 8369503
    },
    "aramkit": {
     "name": "Hecarim",
@@ -2724,7 +2724,7 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.7,
+    "winRate": 48.6,
     "tierLevel": 1,
     "sources": 3,
     "spread": 0.87
@@ -2742,7 +2742,7 @@
    "hexdata": {
     "name": "虚空掠夺者（卡兹克）",
     "winRate": 48.7,
-    "games": 4990707
+    "games": 5516805
    },
    "aramkit": {
     "name": "Kha'Zix",
@@ -2769,12 +2769,12 @@
    "hexdata": {
     "name": "诺克萨斯之手（德莱厄斯）",
     "winRate": 49.8,
-    "games": 5950229
+    "games": 6591391
    },
    "aramkit": {
     "name": "Darius",
     "winRate": 49.9,
-    "pickRate": 7.2,
+    "pickRate": 7.3,
     "tier": "B"
    },
    "consensus": {
@@ -2795,20 +2795,20 @@
    },
    "hexdata": {
     "name": "未来守护者（杰斯）",
-    "winRate": 48,
-    "games": 8171804
+    "winRate": 48.1,
+    "games": 8994096
    },
    "aramkit": {
     "name": "Jayce",
     "winRate": 48.1,
-    "pickRate": 9.9,
+    "pickRate": 9.8,
     "tier": "B"
    },
    "consensus": {
     "winRate": 48.1,
     "tierLevel": 1,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "127": {
@@ -2822,20 +2822,20 @@
    },
    "hexdata": {
     "name": "冰霜女巫（丽桑卓）",
-    "winRate": 48.2,
-    "games": 2211190
+    "winRate": 48.1,
+    "games": 2493886
    },
    "aramkit": {
     "name": "Lissandra",
-    "winRate": 48.3,
-    "pickRate": 2.9,
+    "winRate": 48.2,
+    "pickRate": 3,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.3,
+    "winRate": 48.2,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.17
+    "spread": 0.27
    }
   },
   "131": {
@@ -2849,8 +2849,8 @@
    },
    "hexdata": {
     "name": "皎月女神（黛安娜）",
-    "winRate": 46.7,
-    "games": 2607420
+    "winRate": 46.8,
+    "games": 2866635
    },
    "aramkit": {
     "name": "Diana",
@@ -2859,7 +2859,7 @@
     "tier": "C"
    },
    "consensus": {
-    "winRate": 46.7,
+    "winRate": 46.8,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.18
@@ -2877,7 +2877,7 @@
    "hexdata": {
     "name": "德玛西亚之翼（奎因）",
     "winRate": 46.8,
-    "games": 1558793
+    "games": 1727699
    },
    "aramkit": {
     "name": "Quinn",
@@ -2904,19 +2904,19 @@
    "hexdata": {
     "name": "暗黑元首（辛德拉）",
     "winRate": 50.7,
-    "games": 4532465
+    "games": 4978779
    },
    "aramkit": {
     "name": "Syndra",
-    "winRate": 50.8,
-    "pickRate": 5.6,
+    "winRate": 50.9,
+    "pickRate": 5.5,
     "tier": "A"
    },
    "consensus": {
     "winRate": 50.7,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.42
+    "spread": 0.52
    }
   },
   "136": {
@@ -2930,8 +2930,8 @@
    },
    "hexdata": {
     "name": "铸星龙王（奥瑞利安·索尔）",
-    "winRate": 50.6,
-    "games": 9048747
+    "winRate": 50.7,
+    "games": 9918350
    },
    "aramkit": {
     "name": "Aurelion Sol",
@@ -2940,7 +2940,7 @@
     "tier": "A"
    },
    "consensus": {
-    "winRate": 50.6,
+    "winRate": 50.7,
     "tierLevel": 3,
     "sources": 3,
     "spread": 0.78
@@ -2958,12 +2958,12 @@
    "hexdata": {
     "name": "影流之镰（凯隐）",
     "winRate": 52.3,
-    "games": 6288320
+    "games": 6889979
    },
    "aramkit": {
     "name": "Kayn",
     "winRate": 52.4,
-    "pickRate": 7.7,
+    "pickRate": 7.6,
     "tier": "A"
    },
    "consensus": {
@@ -2984,8 +2984,8 @@
    },
    "hexdata": {
     "name": "暮光星灵（佐伊）",
-    "winRate": 47.5,
-    "games": 2148279
+    "winRate": 47.6,
+    "games": 2349510
    },
    "aramkit": {
     "name": "Zoe",
@@ -2994,10 +2994,10 @@
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.5,
+    "winRate": 47.59,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.09
+    "spread": 0.1
    }
   },
   "143": {
@@ -3012,7 +3012,7 @@
    "hexdata": {
     "name": "荆棘之兴（婕拉）",
     "winRate": 49.8,
-    "games": 3821686
+    "games": 4226554
    },
    "aramkit": {
     "name": "Zyra",
@@ -3039,7 +3039,7 @@
    "hexdata": {
     "name": "虚空之女（卡莎）",
     "winRate": 48.7,
-    "games": 11581883
+    "games": 12750468
    },
    "aramkit": {
     "name": "Kai'Sa",
@@ -3066,7 +3066,7 @@
    "hexdata": {
     "name": "星籁歌姬（萨勒芬妮）",
     "winRate": 51.5,
-    "games": 5818610
+    "games": 6444976
    },
    "aramkit": {
     "name": "Seraphine",
@@ -3093,12 +3093,12 @@
    "hexdata": {
     "name": "迷失之牙（纳尔）",
     "winRate": 46.2,
-    "games": 2941277
+    "games": 3250616
    },
    "aramkit": {
     "name": "Gnar",
     "winRate": 46.3,
-    "pickRate": 3.8,
+    "pickRate": 3.7,
     "tier": "C"
    },
    "consensus": {
@@ -3120,11 +3120,11 @@
    "hexdata": {
     "name": "生化魔人（扎克）",
     "winRate": 46,
-    "games": 1318403
+    "games": 1465699
    },
    "aramkit": {
     "name": "Zac",
-    "winRate": 45.8,
+    "winRate": 45.9,
     "pickRate": 1.7,
     "tier": "C"
    },
@@ -3132,7 +3132,7 @@
     "winRate": 46,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.23
+    "spread": 0.13
    }
   },
   "157": {
@@ -3147,11 +3147,11 @@
    "hexdata": {
     "name": "疾风剑豪（亚索）",
     "winRate": 58.6,
-    "games": 9866110
+    "games": 10871795
    },
    "aramkit": {
     "name": "Yasuo",
-    "winRate": 58.9,
+    "winRate": 59,
     "pickRate": 11.8,
     "tier": "S"
    },
@@ -3159,7 +3159,7 @@
     "winRate": 58.6,
     "tierLevel": 4,
     "sources": 3,
-    "spread": 0.66
+    "spread": 0.76
    }
   },
   "161": {
@@ -3174,7 +3174,7 @@
    "hexdata": {
     "name": "虚空之眼（维克兹）",
     "winRate": 50.4,
-    "games": 4083604
+    "games": 4512086
    },
    "aramkit": {
     "name": "Vel'Koz",
@@ -3201,7 +3201,7 @@
    "hexdata": {
     "name": "岩雀（塔莉垭）",
     "winRate": 49.6,
-    "games": 2477115
+    "games": 2746433
    },
    "aramkit": {
     "name": "Taliyah",
@@ -3228,7 +3228,7 @@
    "hexdata": {
     "name": "青钢影（卡蜜尔）",
     "winRate": 48.2,
-    "games": 2013551
+    "games": 2247927
    },
    "aramkit": {
     "name": "Camille",
@@ -3254,17 +3254,17 @@
    },
    "hexdata": {
     "name": "影哨（阿克尚）",
-    "winRate": 44.9,
-    "games": 2393685
+    "winRate": 44.8,
+    "games": 2712324
    },
    "aramkit": {
     "name": "Akshan",
     "winRate": 44.7,
-    "pickRate": 3.1,
+    "pickRate": 3.2,
     "tier": "D"
    },
    "consensus": {
-    "winRate": 44.9,
+    "winRate": 44.8,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.39
@@ -3282,7 +3282,7 @@
    "hexdata": {
     "name": "虚空女皇（卑尔维斯）",
     "winRate": 55.4,
-    "games": 3843832
+    "games": 4254921
    },
    "aramkit": {
     "name": "Bel'Veth",
@@ -3308,8 +3308,8 @@
    },
    "hexdata": {
     "name": "弗雷尔卓德之心（布隆）",
-    "winRate": 47.4,
-    "games": 1602380
+    "winRate": 47.5,
+    "games": 1780692
    },
    "aramkit": {
     "name": "Braum",
@@ -3318,7 +3318,7 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 47.4,
+    "winRate": 47.5,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.71
@@ -3336,12 +3336,12 @@
    "hexdata": {
     "name": "戏命师（烬）",
     "winRate": 48.9,
-    "games": 10505077
+    "games": 11534309
    },
    "aramkit": {
     "name": "Jhin",
     "winRate": 49,
-    "pickRate": 12.3,
+    "pickRate": 12.2,
     "tier": "B"
    },
    "consensus": {
@@ -3363,7 +3363,7 @@
    "hexdata": {
     "name": "永猎双子（千珏）",
     "winRate": 46.5,
-    "games": 2775938
+    "games": 3070719
    },
    "aramkit": {
     "name": "Kindred",
@@ -3390,7 +3390,7 @@
    "hexdata": {
     "name": "祖安花火（泽丽）",
     "winRate": 46.4,
-    "games": 1469993
+    "games": 1625031
    },
    "aramkit": {
     "name": "Zeri",
@@ -3417,12 +3417,12 @@
    "hexdata": {
     "name": "暴走萝莉（金克丝）",
     "winRate": 47.3,
-    "games": 7443769
+    "games": 8178483
    },
    "aramkit": {
     "name": "Jinx",
     "winRate": 47.4,
-    "pickRate": 8.8,
+    "pickRate": 8.7,
     "tier": "C"
    },
    "consensus": {
@@ -3444,7 +3444,7 @@
    "hexdata": {
     "name": "河流之王（塔姆）",
     "winRate": 55,
-    "games": 11449442
+    "games": 12594423
    },
    "aramkit": {
     "name": "Tahm Kench",
@@ -3470,8 +3470,8 @@
    },
    "hexdata": {
     "name": "狂厄蔷薇（贝蕾亚）",
-    "winRate": 49.7,
-    "games": 1908010
+    "winRate": 49.6,
+    "games": 2108723
    },
    "aramkit": {
     "name": "Briar",
@@ -3480,7 +3480,7 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.7,
+    "winRate": 49.6,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.58
@@ -3498,7 +3498,7 @@
    "hexdata": {
     "name": "破败之王（佛耶戈）",
     "winRate": 52.7,
-    "games": 4155337
+    "games": 4602941
    },
    "aramkit": {
     "name": "Viego",
@@ -3525,7 +3525,7 @@
    "hexdata": {
     "name": "涤魂圣枪（赛娜）",
     "winRate": 47,
-    "games": 6726630
+    "games": 7425313
    },
    "aramkit": {
     "name": "Senna",
@@ -3552,7 +3552,7 @@
    "hexdata": {
     "name": "圣枪游侠（卢锡安）",
     "winRate": 52.2,
-    "games": 11881902
+    "games": 13082251
    },
    "aramkit": {
     "name": "Lucian",
@@ -3579,7 +3579,7 @@
    "hexdata": {
     "name": "影流之主（劫）",
     "winRate": 49.3,
-    "games": 7096940
+    "games": 7842126
    },
    "aramkit": {
     "name": "Zed",
@@ -3605,20 +3605,20 @@
    },
    "hexdata": {
     "name": "暴怒骑士（克烈）",
-    "winRate": 50.3,
-    "games": 668083
+    "winRate": 50.2,
+    "games": 759465
    },
    "aramkit": {
     "name": "Kled",
-    "winRate": 50.2,
+    "winRate": 50.1,
     "pickRate": 0.9,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.22,
+    "winRate": 50.2,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0.12
    }
   },
   "245": {
@@ -3633,7 +3633,7 @@
    "hexdata": {
     "name": "时间刺客（艾克）",
     "winRate": 53.7,
-    "games": 7209815
+    "games": 7982695
    },
    "aramkit": {
     "name": "Ekko",
@@ -3660,7 +3660,7 @@
    "hexdata": {
     "name": "元素女皇（奇亚娜）",
     "winRate": 47.9,
-    "games": 2618205
+    "games": 2885718
    },
    "aramkit": {
     "name": "Qiyana",
@@ -3687,7 +3687,7 @@
    "hexdata": {
     "name": "皮城执法官（蔚）",
     "winRate": 47.3,
-    "games": 2779965
+    "games": 3084797
    },
    "aramkit": {
     "name": "Vi",
@@ -3714,7 +3714,7 @@
    "hexdata": {
     "name": "暗裔剑魔（亚托克斯）",
     "winRate": 47.2,
-    "games": 5168829
+    "games": 5720420
    },
    "aramkit": {
     "name": "Aatrox",
@@ -3741,11 +3741,11 @@
    "hexdata": {
     "name": "唤潮鲛姬（娜美）",
     "winRate": 50.3,
-    "games": 1366338
+    "games": 1540100
    },
    "aramkit": {
     "name": "Nami",
-    "winRate": 50.5,
+    "winRate": 50.4,
     "pickRate": 1.8,
     "tier": "B"
    },
@@ -3753,7 +3753,7 @@
     "winRate": 50.33,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "268": {
@@ -3767,8 +3767,8 @@
    },
    "hexdata": {
     "name": "沙漠皇帝（阿兹尔）",
-    "winRate": 47.3,
-    "games": 2125301
+    "winRate": 47.4,
+    "games": 2374229
    },
    "aramkit": {
     "name": "Azir",
@@ -3777,7 +3777,7 @@
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.3,
+    "winRate": 47.4,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.53
@@ -3795,12 +3795,12 @@
    "hexdata": {
     "name": "魔法猫咪（悠米）",
     "winRate": 52.9,
-    "games": 2514740
+    "games": 2796554
    },
    "aramkit": {
     "name": "Yuumi",
     "winRate": 53.1,
-    "pickRate": 3.2,
+    "pickRate": 3.3,
     "tier": "A"
    },
    "consensus": {
@@ -3821,20 +3821,20 @@
    },
    "hexdata": {
     "name": "沙漠玫瑰（莎弥拉）",
-    "winRate": 48.4,
-    "games": 3679569
+    "winRate": 48.3,
+    "games": 4062845
    },
    "aramkit": {
     "name": "Samira",
-    "winRate": 48,
+    "winRate": 47.9,
     "pickRate": 4.6,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.4,
+    "winRate": 48.3,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.59
+    "spread": 0.69
    }
   },
   "412": {
@@ -3849,7 +3849,7 @@
    "hexdata": {
     "name": "魂锁典狱长（锤石）",
     "winRate": 51.3,
-    "games": 6109590
+    "games": 6727921
    },
    "aramkit": {
     "name": "Thresh",
@@ -3876,7 +3876,7 @@
    "hexdata": {
     "name": "海兽祭司（俄洛伊）",
     "winRate": 47.3,
-    "games": 2709935
+    "games": 2980594
    },
    "aramkit": {
     "name": "Illaoi",
@@ -3902,20 +3902,20 @@
    },
    "hexdata": {
     "name": "虚空遁地兽（雷克塞）",
-    "winRate": 49.4,
-    "games": 618718
+    "winRate": 49.3,
+    "games": 697333
    },
    "aramkit": {
     "name": "Rek'Sai",
     "winRate": 49.3,
-    "pickRate": 0.8,
+    "pickRate": 0.9,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.35,
+    "winRate": 49.3,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0.05
    }
   },
   "427": {
@@ -3930,7 +3930,7 @@
    "hexdata": {
     "name": "翠神（艾翁）",
     "winRate": 53,
-    "games": 592385
+    "games": 663122
    },
    "aramkit": {
     "name": "Ivern",
@@ -3956,8 +3956,8 @@
    },
    "hexdata": {
     "name": "复仇之矛（卡莉丝塔）",
-    "winRate": 48.6,
-    "games": 1837825
+    "winRate": 48.7,
+    "games": 2027471
    },
    "aramkit": {
     "name": "Kalista",
@@ -3966,7 +3966,7 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.6,
+    "winRate": 48.7,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.32
@@ -3984,7 +3984,7 @@
    "hexdata": {
     "name": "星界游神（巴德）",
     "winRate": 47.6,
-    "games": 793186
+    "games": 885994
    },
    "aramkit": {
     "name": "Bard",
@@ -4010,8 +4010,8 @@
    },
    "hexdata": {
     "name": "幻翎（洛）",
-    "winRate": 48.1,
-    "games": 813019
+    "winRate": 48.2,
+    "games": 898595
    },
    "aramkit": {
     "name": "Rakan",
@@ -4020,10 +4020,10 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.1,
+    "winRate": 48.13,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.03
+    "spread": 0.1
    }
   },
   "498": {
@@ -4038,11 +4038,11 @@
    "hexdata": {
     "name": "逆羽（霞）",
     "winRate": 48.3,
-    "games": 3396389
+    "games": 3742629
    },
    "aramkit": {
     "name": "Xayah",
-    "winRate": 48.4,
+    "winRate": 48.5,
     "pickRate": 4.3,
     "tier": "B"
    },
@@ -4050,7 +4050,7 @@
     "winRate": 48.3,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.23
+    "spread": 0.33
    }
   },
   "516": {
@@ -4065,12 +4065,12 @@
    "hexdata": {
     "name": "山隐之焰（奥恩）",
     "winRate": 47.5,
-    "games": 3114724
+    "games": 3482629
    },
    "aramkit": {
     "name": "Ornn",
     "winRate": 47.7,
-    "pickRate": 3.8,
+    "pickRate": 3.9,
     "tier": "C"
    },
    "consensus": {
@@ -4092,7 +4092,7 @@
    "hexdata": {
     "name": "解脱者（塞拉斯）",
     "winRate": 49,
-    "games": 7071768
+    "games": 7829996
    },
    "aramkit": {
     "name": "Sylas",
@@ -4119,7 +4119,7 @@
    "hexdata": {
     "name": "万花通灵（妮蔻）",
     "winRate": 45.9,
-    "games": 1991485
+    "games": 2178221
    },
    "aramkit": {
     "name": "Neeko",
@@ -4146,7 +4146,7 @@
    "hexdata": {
     "name": "残月之肃（厄斐琉斯）",
     "winRate": 49.2,
-    "games": 3022395
+    "games": 3331743
    },
    "aramkit": {
     "name": "Aphelios",
@@ -4173,7 +4173,7 @@
    "hexdata": {
     "name": "镕铁少女（芮尔）",
     "winRate": 54.1,
-    "games": 2631980
+    "games": 2919423
    },
    "aramkit": {
     "name": "Rell",
@@ -4200,11 +4200,11 @@
    "hexdata": {
     "name": "血港鬼影（派克）",
     "winRate": 47.7,
-    "games": 4419299
+    "games": 4869059
    },
    "aramkit": {
     "name": "Pyke",
-    "winRate": 47.7,
+    "winRate": 47.6,
     "pickRate": 5.5,
     "tier": "C"
    },
@@ -4212,7 +4212,7 @@
     "winRate": 47.7,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.15
+    "spread": 0.25
    }
   },
   "711": {
@@ -4227,11 +4227,11 @@
    "hexdata": {
     "name": "愁云使者（薇古丝）",
     "winRate": 49.3,
-    "games": 1719734
+    "games": 1883448
    },
    "aramkit": {
     "name": "Vex",
-    "winRate": 49.5,
+    "winRate": 49.6,
     "pickRate": 2.1,
     "tier": "B"
    },
@@ -4239,7 +4239,7 @@
     "winRate": 49.3,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.4
+    "spread": 0.5
    }
   },
   "777": {
@@ -4254,7 +4254,7 @@
    "hexdata": {
     "name": "封魔剑魂（永恩）",
     "winRate": 53.1,
-    "games": 8016459
+    "games": 8839663
    },
    "aramkit": {
     "name": "Yone",
@@ -4281,19 +4281,19 @@
    "hexdata": {
     "name": "铁血狼母（安蓓萨）",
     "winRate": 53.6,
-    "games": 3609126
+    "games": 3996008
    },
    "aramkit": {
     "name": "Ambessa",
-    "winRate": 53.6,
-    "pickRate": 4.7,
+    "winRate": 53.7,
+    "pickRate": 4.6,
     "tier": "S"
    },
    "consensus": {
     "winRate": 53.6,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.6
+    "spread": 0.7
    }
   },
   "800": {
@@ -4308,11 +4308,11 @@
    "hexdata": {
     "name": "流光镜影（梅尔）",
     "winRate": 49.3,
-    "games": 5180899
+    "games": 5716275
    },
    "aramkit": {
     "name": "Mel",
-    "winRate": 49.4,
+    "winRate": 49.5,
     "pickRate": 6.2,
     "tier": "B"
    },
@@ -4320,7 +4320,7 @@
     "winRate": 49.3,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0.2
    }
   },
   "804": {
@@ -4335,12 +4335,12 @@
    "hexdata": {
     "name": "不破之誓（芸阿娜）",
     "winRate": 49.4,
-    "games": 4406341
+    "games": 4840120
    },
    "aramkit": {
     "name": "Yunara",
     "winRate": 49.5,
-    "pickRate": 5.5,
+    "pickRate": 5.4,
     "tier": "B"
    },
    "consensus": {
@@ -4362,7 +4362,7 @@
    "hexdata": {
     "name": "洛克",
     "winRate": 45.8,
-    "games": 3313060
+    "games": 3648210
    },
    "aramkit": {
     "name": "Locke",
@@ -4389,7 +4389,7 @@
    "hexdata": {
     "name": "腕豪（瑟提）",
     "winRate": 51.1,
-    "games": 8771125
+    "games": 9670860
    },
    "aramkit": {
     "name": "Sett",
@@ -4416,7 +4416,7 @@
    "hexdata": {
     "name": "含羞蓓蕾（莉莉娅）",
     "winRate": 53.6,
-    "games": 6397526
+    "games": 7057325
    },
    "aramkit": {
     "name": "Lillia",
@@ -4443,11 +4443,11 @@
    "hexdata": {
     "name": "灵罗娃娃（格温）",
     "winRate": 54.3,
-    "games": 3760149
+    "games": 4194623
    },
    "aramkit": {
     "name": "Gwen",
-    "winRate": 54.7,
+    "winRate": 54.6,
     "pickRate": 4.8,
     "tier": "S"
    },
@@ -4455,7 +4455,7 @@
     "winRate": 54.3,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 1
+    "spread": 0.9
    }
   },
   "888": {
@@ -4470,7 +4470,7 @@
    "hexdata": {
     "name": "炼金男爵（烈娜塔 · 戈拉斯克）",
     "winRate": 50.7,
-    "games": 1460725
+    "games": 1629491
    },
    "aramkit": {
     "name": "Renata Glasc",
@@ -4497,12 +4497,12 @@
    "hexdata": {
     "name": "双界灵兔（阿萝拉）",
     "winRate": 50.5,
-    "games": 4620171
+    "games": 5050103
    },
    "aramkit": {
     "name": "Aurora",
     "winRate": 50.7,
-    "pickRate": 5.8,
+    "pickRate": 5.6,
     "tier": "B"
    },
    "consensus": {
@@ -4523,20 +4523,20 @@
    },
    "hexdata": {
     "name": "不羁之悦（尼菈）",
-    "winRate": 51,
-    "games": 892344
+    "winRate": 51.1,
+    "games": 968894
    },
    "aramkit": {
     "name": "Nilah",
-    "winRate": 51.4,
+    "winRate": 51.5,
     "pickRate": 1.1,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51,
+    "winRate": 51.1,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.66
+    "spread": 0.76
    }
   },
   "897": {
@@ -4551,7 +4551,7 @@
    "hexdata": {
     "name": "纳祖芒荣耀（奎桑提）",
     "winRate": 44.5,
-    "games": 1660046
+    "games": 1830175
    },
    "aramkit": {
     "name": "K'Sante",
@@ -4578,12 +4578,12 @@
    "hexdata": {
     "name": "炽炎雏龙（斯莫德）",
     "winRate": 49.9,
-    "games": 9970241
+    "games": 10904109
    },
    "aramkit": {
     "name": "Smolder",
     "winRate": 49.9,
-    "pickRate": 11.7,
+    "pickRate": 11.6,
     "tier": "B"
    },
    "consensus": {
@@ -4605,7 +4605,7 @@
    "hexdata": {
     "name": "明烛（米利欧）",
     "winRate": 51.2,
-    "games": 1549141
+    "games": 1719558
    },
    "aramkit": {
     "name": "Milio",
@@ -4631,8 +4631,8 @@
    },
    "hexdata": {
     "name": "不落魔锋（亚恒）",
-    "winRate": 52.6,
-    "games": 2642491
+    "winRate": 52.7,
+    "games": 2908595
    },
    "aramkit": {
     "name": "Zaahen",
@@ -4641,7 +4641,7 @@
     "tier": "A"
    },
    "consensus": {
-    "winRate": 52.6,
+    "winRate": 52.7,
     "tierLevel": 1,
     "sources": 3,
     "spread": 0.87
@@ -4659,7 +4659,7 @@
    "hexdata": {
     "name": "异画师（彗）",
     "winRate": 52.3,
-    "games": 3648537
+    "games": 4039690
    },
    "aramkit": {
     "name": "Hwei",
@@ -4686,7 +4686,7 @@
    "hexdata": {
     "name": "百裂冥犬（纳亚菲利）",
     "winRate": 45.1,
-    "games": 2832706
+    "games": 3140954
    },
    "aramkit": {
     "name": "Naafiri",
@@ -4853,15 +4853,15 @@
    },
    "aramkit": {
     "name": "Can't Touch This",
-    "winRate": 47.6,
+    "winRate": 47.7,
     "pickRate": 1.2,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.45,
+    "winRate": 47.5,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.3
+    "spread": 0.4
    }
   },
   "1013": {
@@ -4963,8 +4963,8 @@
    },
    "hexdata": {
     "name": "黎明使者的坚决",
-    "score": 50.3,
-    "winRate": 50.3
+    "score": 50.2,
+    "winRate": 50.2
    },
    "aramkit": {
     "name": "Dawnbringer's Resolve",
@@ -4973,10 +4973,10 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.25,
+    "winRate": 50.2,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "1022": {
@@ -5193,8 +5193,8 @@
    },
    "hexdata": {
     "name": "急救用具",
-    "score": 52,
-    "winRate": 52
+    "score": 52.1,
+    "winRate": 52.1
    },
    "aramkit": {
     "name": "First-Aid Kit",
@@ -5203,10 +5203,10 @@
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51.8,
+    "winRate": 51.85,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.4
+    "spread": 0.5
    }
   },
   "1038": {
@@ -5382,15 +5382,15 @@
    },
    "aramkit": {
     "name": "Light 'Em Up!",
-    "winRate": 48.3,
+    "winRate": 48.4,
     "pickRate": 0.5,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.2,
+    "winRate": 48.25,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.3
    }
   },
   "1053": {
@@ -5405,15 +5405,15 @@
    },
    "aramkit": {
     "name": "Triggered Inferno",
-    "winRate": 47.4,
+    "winRate": 47.3,
     "pickRate": 1.4,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 50.2,
+    "winRate": 50.15,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 5.6
+    "spread": 5.7
    }
   },
   "1054": {
@@ -5675,15 +5675,15 @@
    },
    "aramkit": {
     "name": "Searing Dawn",
-    "winRate": 48.2,
+    "winRate": 48.1,
     "pickRate": 0.3,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 48.4,
+    "winRate": 48.35,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.4
+    "spread": 0.5
    }
   },
   "1073": {
@@ -5992,8 +5992,8 @@
    },
    "hexdata": {
     "name": "急急小子",
-    "score": 50.5,
-    "winRate": 50.5
+    "score": 50.4,
+    "winRate": 50.4
    },
    "aramkit": {
     "name": "With Haste",
@@ -6002,10 +6002,10 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.2,
+    "winRate": 50.15,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.6
+    "spread": 0.5
    }
   },
   "1103": {
@@ -6222,8 +6222,8 @@
    },
    "hexdata": {
     "name": "魔法飞弹",
-    "score": 48.8,
-    "winRate": 48.8
+    "score": 48.9,
+    "winRate": 48.9
    },
    "aramkit": {
     "name": "Magic Missile",
@@ -6232,10 +6232,10 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.55,
+    "winRate": 48.6,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.5
+    "spread": 0.6
    }
   },
   "1134": {
@@ -6245,8 +6245,8 @@
    },
    "hexdata": {
     "name": "亮出你的剑",
-    "score": 58.4,
-    "winRate": 58.4
+    "score": 58.3,
+    "winRate": 58.3
    },
    "aramkit": {
     "name": "Draw Your Sword",
@@ -6255,10 +6255,10 @@
     "tier": "S"
    },
    "consensus": {
-    "winRate": 58.05,
+    "winRate": 58,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0.7
+    "spread": 0.6
    }
   },
   "1136": {
@@ -6394,8 +6394,8 @@
    },
    "hexdata": {
     "name": "钢化你心",
-    "score": 52.3,
-    "winRate": 52.3
+    "score": 52.2,
+    "winRate": 52.2
    },
    "aramkit": {
     "name": "Steel Your Heart",
@@ -6404,10 +6404,10 @@
     "tier": "S"
    },
    "consensus": {
-    "winRate": 52.55,
+    "winRate": 52.5,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0.5
+    "spread": 0.6
    }
   },
   "1154": {
@@ -6520,8 +6520,8 @@
    },
    "hexdata": {
     "name": "闪光弹",
-    "score": 47.4,
-    "winRate": 47.4
+    "score": 47.5,
+    "winRate": 47.5
    },
    "aramkit": {
     "name": "Flashbang",
@@ -6530,10 +6530,10 @@
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.45,
+    "winRate": 47.5,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "1194": {
@@ -6549,7 +6549,7 @@
    "aramkit": {
     "name": "Fey Magic",
     "winRate": 46.5,
-    "pickRate": 1.2,
+    "pickRate": 1.1,
     "tier": "C"
    },
    "consensus": {
@@ -6571,15 +6571,15 @@
    },
    "aramkit": {
     "name": "Giant Slayer",
-    "winRate": 51.5,
+    "winRate": 51.6,
     "pickRate": 2.8,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51.55,
+    "winRate": 51.6,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "1204": {
@@ -6727,8 +6727,8 @@
    },
    "hexdata": {
     "name": "质变：黄金阶",
-    "score": 49.1,
-    "winRate": 49.1
+    "score": 49,
+    "winRate": 49
    },
    "aramkit": {
     "name": "Transmute: Gold",
@@ -6737,10 +6737,10 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.05,
+    "winRate": 49,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "1238": {
@@ -6756,7 +6756,7 @@
    "aramkit": {
     "name": "Transmute: Prismatic",
     "winRate": 49.8,
-    "pickRate": 7.8,
+    "pickRate": 7.7,
     "tier": "B"
    },
    "consensus": {
@@ -6962,15 +6962,15 @@
    },
    "aramkit": {
     "name": "Upgrade Zhonya's",
-    "winRate": 49.1,
+    "winRate": 49,
     "pickRate": 1.6,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.25,
+    "winRate": 49.2,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.3
+    "spread": 0.4
    }
   },
   "1319": {
@@ -6980,8 +6980,8 @@
    },
    "hexdata": {
     "name": "升级：献祭",
-    "score": 52,
-    "winRate": 52
+    "score": 52.1,
+    "winRate": 52.1
    },
    "aramkit": {
     "name": "Upgrade Immolate",
@@ -6990,10 +6990,10 @@
     "tier": "A"
    },
    "consensus": {
-    "winRate": 52.15,
+    "winRate": 52.2,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.3
+    "spread": 0.2
    }
   },
   "1320": {
@@ -7077,15 +7077,15 @@
    },
    "aramkit": {
     "name": "Protein Shake",
-    "winRate": 51.6,
+    "winRate": 51.5,
     "pickRate": 0.3,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51.65,
+    "winRate": 51.6,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0.2
    }
   },
   "1325": {
@@ -7279,7 +7279,7 @@
    "aramkit": {
     "name": "Upgrade Sundered Sky",
     "winRate": 45.1,
-    "pickRate": 0.5,
+    "pickRate": 0.4,
     "tier": "D"
    },
    "consensus": {
@@ -7360,15 +7360,15 @@
    },
    "aramkit": {
     "name": "Final Form",
-    "winRate": 50.3,
+    "winRate": 50.2,
     "pickRate": 2.1,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.2,
+    "winRate": 50.15,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "1345": {
@@ -7407,12 +7407,12 @@
    },
    "hexdata": {
     "name": "闪闪现现",
-    "score": 47.1,
-    "winRate": 47.1
+    "score": 47,
+    "winRate": 47
    },
    "aramkit": {
     "name": "Flash 2",
-    "winRate": 46.6,
+    "winRate": 46.7,
     "pickRate": 0,
     "tier": "C"
    },
@@ -7420,7 +7420,7 @@
     "winRate": 46.85,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.5
+    "spread": 0.3
    }
   },
   "1349": {
@@ -7459,7 +7459,7 @@
    "aramkit": {
     "name": "Tank Engine",
     "winRate": 51.9,
-    "pickRate": 3.9,
+    "pickRate": 4,
     "tier": "A"
    },
    "consensus": {
@@ -8020,7 +8020,7 @@
    "aramkit": {
     "name": "Upgrade Sheen",
     "winRate": 48.7,
-    "pickRate": 1.3,
+    "pickRate": 1.2,
     "tier": "B"
    },
    "consensus": {
@@ -8164,8 +8164,8 @@
    },
    "hexdata": {
     "name": "纯粹主义者 - 术师",
-    "score": 48.9,
-    "winRate": 48.9
+    "score": 48.8,
+    "winRate": 48.8
    },
    "aramkit": {
     "name": "Purist - Caster",
@@ -8174,10 +8174,10 @@
     "tier": "C"
    },
    "consensus": {
-    "winRate": 48.55,
+    "winRate": 48.5,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.7
+    "spread": 0.6
    }
   },
   "2024": {
@@ -8724,8 +8724,8 @@
    },
    "hexdata": {
     "name": "高压锅",
-    "score": 50.4,
-    "winRate": 50.4
+    "score": 50.5,
+    "winRate": 50.5
    },
    "aramkit": {
     "name": "Pressure Cooker",
@@ -8734,10 +8734,10 @@
     "tier": "A"
    },
    "consensus": {
-    "winRate": 50.5,
+    "winRate": 50.55,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "2103": {
@@ -8793,8 +8793,8 @@
    },
    "hexdata": {
     "name": "濒死悟道",
-    "score": 49.4,
-    "winRate": 49.4
+    "score": 49.5,
+    "winRate": 49.5
    },
    "aramkit": {
     "name": "Hellbent",
@@ -8803,10 +8803,10 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.5,
+    "winRate": 49.55,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "2108": {
@@ -8909,12 +8909,12 @@
    },
    "hexdata": {
     "name": "过量延伸者",
-    "score": 50.3,
-    "winRate": 50.3
+    "score": 50.2,
+    "winRate": 50.2
    },
    "aramkit": {
     "name": "Get Jinxed",
-    "winRate": 48.6,
+    "winRate": 48.7,
     "pickRate": 1.8,
     "tier": "B"
    },
@@ -8922,7 +8922,7 @@
     "winRate": 49.45,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 1.7
+    "spread": 1.5
    }
   },
   "2123": {
@@ -9013,11 +9013,11 @@
    },
    "hexdata": {
     "name": "地形专家",
-    "score": 50.4,
-    "winRate": 50.4
+    "score": 50.5,
+    "winRate": 50.5
    },
    "consensus": {
-    "winRate": 50.4,
+    "winRate": 50.5,
     "tierLevel": null,
     "sources": 1,
     "spread": null
@@ -9035,15 +9035,15 @@
    },
    "aramkit": {
     "name": "Don't Change the Channel",
-    "winRate": 50.6,
+    "winRate": 50.5,
     "pickRate": 0.4,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 50.65,
+    "winRate": 50.6,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0.2
    }
   },
   "2132": {
@@ -9191,11 +9191,11 @@
    },
    "hexdata": {
     "name": "升级：贪欲九头蛇",
-    "score": 49,
-    "winRate": 49
+    "score": 48.9,
+    "winRate": 48.9
    },
    "consensus": {
-    "winRate": 49,
+    "winRate": 48.9,
     "tierLevel": null,
     "sources": 1,
     "spread": null
@@ -9208,8 +9208,8 @@
    },
    "hexdata": {
     "name": "终极九头蛇",
-    "score": 52.6,
-    "winRate": 52.6
+    "score": 52.5,
+    "winRate": 52.5
    },
    "aramkit": {
     "name": "Ultra Hydra",
@@ -9218,10 +9218,10 @@
     "tier": "S"
    },
    "consensus": {
-    "winRate": 52.6,
+    "winRate": 52.55,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0
+    "spread": 0.1
    }
   },
   "2143": {
@@ -9322,15 +9322,15 @@
    },
    "aramkit": {
     "name": "Third Times the Harm",
-    "winRate": 48.9,
+    "winRate": 49,
     "pickRate": 0.7,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.55,
+    "winRate": 48.6,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.7
+    "spread": 0.8
    }
   },
   "3018": {
@@ -9363,11 +9363,11 @@
    },
    "hexdata": {
     "name": "音之屏障",
-    "score": 52.3,
-    "winRate": 52.3
+    "score": 52.2,
+    "winRate": 52.2
    },
    "consensus": {
-    "winRate": 52.3,
+    "winRate": 52.2,
     "tierLevel": null,
     "sources": 1,
     "spread": null
@@ -9533,15 +9533,15 @@
    },
    "aramkit": {
     "name": "Tickle Monster",
-    "winRate": 46.1,
+    "winRate": 46.2,
     "pickRate": 0.8,
     "tier": "D"
    },
    "consensus": {
-    "winRate": 46,
+    "winRate": 46.05,
     "tierLevel": null,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.3
    }
   },
   "3059": {
@@ -9614,8 +9614,8 @@
    },
    "hexdata": {
     "name": "黄铜爆音",
-    "score": 44.7,
-    "winRate": 44.7
+    "score": 44.8,
+    "winRate": 44.8
    },
    "aramkit": {
     "name": "Brass Blast",
@@ -9624,10 +9624,10 @@
     "tier": "D"
    },
    "consensus": {
-    "winRate": 44.8,
+    "winRate": 44.85,
     "tierLevel": null,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "3075": {
@@ -9746,7 +9746,7 @@
    "aramkit": {
     "name": "BEES!!!",
     "winRate": 51.4,
-    "pickRate": 6.6,
+    "pickRate": 6.5,
     "tier": "A"
    },
    "consensus": {
@@ -9825,15 +9825,15 @@
    },
    "aramkit": {
     "name": "Arcane Axiom",
-    "winRate": 46.2,
+    "winRate": 46.1,
     "pickRate": 3.6,
     "tier": "D"
    },
    "consensus": {
-    "winRate": 46.3,
+    "winRate": 46.25,
     "tierLevel": null,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.3
    }
   },
   "3121": {
@@ -9843,8 +9843,8 @@
    },
    "hexdata": {
     "name": "水果化",
-    "score": 51.6,
-    "winRate": 51.6
+    "score": 51.5,
+    "winRate": 51.5
    },
    "aramkit": {
     "name": "Fruitify",
@@ -9853,10 +9853,10 @@
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51.35,
+    "winRate": 51.3,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.5
+    "spread": 0.4
    }
   },
   "3123": {
@@ -9866,11 +9866,11 @@
    },
    "hexdata": {
     "name": "珠光手镯",
-    "score": 50,
-    "winRate": 50
+    "score": 49.9,
+    "winRate": 49.9
    },
    "consensus": {
-    "winRate": 50,
+    "winRate": 49.9,
     "tierLevel": null,
     "sources": 1,
     "spread": null
@@ -9883,20 +9883,20 @@
    },
    "hexdata": {
     "name": "吸元秘术",
-    "score": 51.6,
-    "winRate": 51.6
+    "score": 51.5,
+    "winRate": 51.5
    },
    "aramkit": {
     "name": "Sap Magic",
     "winRate": 51.3,
-    "pickRate": 1.6,
+    "pickRate": 1.7,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51.45,
+    "winRate": 51.4,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.3
+    "spread": 0.2
    }
   },
   "3131": {
@@ -9923,8 +9923,8 @@
    },
    "hexdata": {
     "name": "王冠之重",
-    "score": 49.8,
-    "winRate": 49.8
+    "score": 49.7,
+    "winRate": 49.7
    },
    "aramkit": {
     "name": "Heavy Is The Crown",
@@ -9933,10 +9933,10 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.6,
+    "winRate": 49.55,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.4
+    "spread": 0.3
    }
   },
   "3134": {
@@ -10020,8 +10020,8 @@
    },
    "hexdata": {
     "name": "迷人蝴蝶",
-    "score": 54.7,
-    "winRate": 54.7
+    "score": 54.8,
+    "winRate": 54.8
    },
    "aramkit": {
     "name": "Enchanting Butterflies",
@@ -10030,10 +10030,10 @@
     "tier": "S"
    },
    "consensus": {
-    "winRate": 54.45,
+    "winRate": 54.5,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0.5
+    "spread": 0.6
    }
   },
   "3170": {
@@ -10081,8 +10081,8 @@
    },
    "hexdata": {
     "name": "超坚定风采",
-    "score": 48.4,
-    "winRate": 48.4
+    "score": 48.3,
+    "winRate": 48.3
    },
    "aramkit": {
     "name": "Steadfaster Presence",
@@ -10091,10 +10091,10 @@
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.45,
+    "winRate": 48.4,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0.2
    }
   },
   "3264": {
@@ -10318,8 +10318,8 @@
    },
    "hexdata": {
     "name": "潘朵拉的盒子",
-    "score": 45.6,
-    "winRate": 45.6
+    "score": 45.7,
+    "winRate": 45.7
    },
    "aramkit": {
     "name": "Pandora's Box",
@@ -10328,10 +10328,10 @@
     "tier": "D"
    },
    "consensus": {
-    "winRate": 45.6,
+    "winRate": 45.65,
     "tierLevel": null,
     "sources": 2,
-    "spread": 0
+    "spread": 0.1
    }
   }
  }

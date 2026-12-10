@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T14:06:36.682Z",
+    "updatedAt": "2026-12-10T08:01:27.153Z",
     "sources": [
       "aramgg",
       "aramkit"
@@ -9,7 +9,7 @@
     "averages": {
       "augmentTopRate": 0.4971,
       "comboPairRate": 0.1162,
-      "itemRate": 0.7187,
+      "itemRate": 0.7182,
       "spellRate": 0.9046
     }
   },
@@ -158,8 +158,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 7,
-        "rate": 1
+        "hits": 6,
+        "rate": 0.8571
       },
       "summonerSpells": {
         "hits": 1,
@@ -367,7 +367,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.8333
+        "rate": 1
       },
       "summonerSpells": {
         "hits": 2,
@@ -1225,7 +1225,7 @@
       },
       "items": {
         "hits": 3,
-        "rate": 0.5
+        "rate": 0.4286
       },
       "summonerSpells": {
         "hits": 2,
@@ -1926,8 +1926,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 6,
-        "rate": 0.75
+        "hits": 5,
+        "rate": 0.7143
       },
       "summonerSpells": {
         "hits": 1,
@@ -1952,8 +1952,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 4,
-        "rate": 0.8
+        "hits": 5,
+        "rate": 0.8333
       },
       "summonerSpells": {
         "hits": 1,
@@ -2759,7 +2759,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.5556
+        "rate": 0.625
       },
       "summonerSpells": {
         "hits": 1,
@@ -2837,7 +2837,7 @@
       },
       "items": {
         "hits": 6,
-        "rate": 0.75
+        "rate": 0.8571
       },
       "summonerSpells": {
         "hits": 2,
@@ -3252,8 +3252,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.7143
+        "hits": 6,
+        "rate": 0.8571
       },
       "summonerSpells": {
         "hits": 1,
@@ -3356,8 +3356,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.7143
+        "hits": 4,
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 1,
@@ -3461,7 +3461,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.7143
+        "rate": 0.625
       },
       "summonerSpells": {
         "hits": 2,
@@ -3695,7 +3695,7 @@
       },
       "items": {
         "hits": 4,
-        "rate": 0.8
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 1,
@@ -4501,7 +4501,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.7143
+        "rate": 0.625
       },
       "summonerSpells": {
         "hits": 2,
