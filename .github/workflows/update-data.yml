@@ -21,10 +21,10 @@ jobs:
 
     steps:
       - name: 检出代码
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: 安装 Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -35,7 +35,7 @@ jobs:
       # 抓取缓存体积大（约 100MB）不入库，用 Actions Cache 在每次运行之间共享。
       # 缓存命中只为失败回退；正常情况脚本仍会联网抓取最新数据。
       - name: 恢复抓取缓存
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             tools/raw
