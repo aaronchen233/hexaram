@@ -75,7 +75,9 @@ async function main() {
         cached(`ark_detail_${dataPath.split('/')[1]}_${rid}.json`),
         { offline: OFFLINE },
       )
-      const archetypes = (detail.builds?.filtered?.archetypes || detail.builds?.unfiltered?.archetypes || [])
+      // ARAMKit 页面展示的是 unfiltered 流派（如努努「坦克 + AP」）；
+      // filtered 是站点内部再过滤后的子集，会丢掉坦克等流派，不要用它。
+      const archetypes = (detail.builds?.unfiltered?.archetypes || detail.builds?.filtered?.archetypes || [])
         .filter((a) => a?.profiles?.length)
         .map((a) => {
           const core = a.profiles.map((p) => ({
@@ -102,7 +104,7 @@ async function main() {
       // 情境装备：从详情里取后排装备的 top 12（无流派区分，全英雄共用）
       const situational = []
       const seen = new Set()
-      const laterItems = detail.builds?.filtered?.archetypes?.flatMap((a) =>
+      const laterItems = (detail.builds?.unfiltered?.archetypes || detail.builds?.filtered?.archetypes || []).flatMap((a) =>
         (a.profiles || []).flatMap((p) => (p.routes || []).flatMap((r) => (r.laterItems || []).map((x) => x?.item?.id))),
       ) || []
       for (const id of laterItems) {
