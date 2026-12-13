@@ -1,24 +1,24 @@
 {
   "meta": {
-    "updatedAt": "2026-12-12T10:00:44.695Z",
+    "updatedAt": "2026-12-13T07:51:58.475Z",
     "sources": [
       "aramgg",
       "aramkit"
     ],
     "note": "更新时的深度交叉验证记录：海克斯Top20、组合二元子集、装备Top20、召唤师技能Top10；技能加点仅并列记录榜首。",
     "averages": {
-      "augmentTopRate": 0.4971,
-      "comboPairRate": 0.1162,
-      "itemRate": 0.6987,
-      "spellRate": 0.9046
+      "augmentTopRate": 0.502,
+      "comboPairRate": 0.0957,
+      "itemRate": 0.694,
+      "spellRate": 0.9075
     }
   },
   "heroes": {
     "1": {
       "name": "黑暗之女 安妮",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 112
       },
       "comboPairs": {
@@ -54,8 +54,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.5556
+        "hits": 6,
+        "rate": 0.75
       },
       "summonerSpells": {
         "hits": 2,
@@ -69,8 +69,8 @@
     "3": {
       "name": "正义巨像 加里奥",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 130
       },
       "comboPairs": {
@@ -80,8 +80,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 3,
-        "rate": 0.3
+        "hits": 2,
+        "rate": 0.2222
       },
       "summonerSpells": {
         "hits": 1,
@@ -95,8 +95,8 @@
     "4": {
       "name": "卡牌大师 崔斯特",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 128
       },
       "comboPairs": {
@@ -121,8 +121,8 @@
     "5": {
       "name": "德邦总管 赵信",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 158
       },
       "comboPairs": {
@@ -136,8 +136,8 @@
         "rate": 0.875
       },
       "summonerSpells": {
-        "hits": 2,
-        "rate": 1
+        "hits": 1,
+        "rate": 0.5
       },
       "skillOrders": {
         "aramggTop": "主 W · 副 E",
@@ -147,8 +147,8 @@
     "6": {
       "name": "无畏战车 厄加特",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 126
       },
       "comboPairs": {
@@ -162,8 +162,8 @@
         "rate": 1
       },
       "summonerSpells": {
-        "hits": 1,
-        "rate": 0.5
+        "hits": 2,
+        "rate": 1
       },
       "skillOrders": {
         "aramggTop": "主 W · 副 E",
@@ -210,8 +210,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 6,
-        "rate": 0.8571
+        "hits": 5,
+        "rate": 0.7143
       },
       "summonerSpells": {
         "hits": 2,
@@ -251,8 +251,8 @@
     "10": {
       "name": "正义天使 凯尔",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 114
       },
       "comboPairs": {
@@ -263,7 +263,7 @@
       },
       "items": {
         "hits": 6,
-        "rate": 0.75
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 1,
@@ -288,8 +288,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 2,
-        "rate": 0.2857
+        "hits": 3,
+        "rate": 0.375
       },
       "summonerSpells": {
         "hits": 2,
@@ -329,8 +329,8 @@
     "13": {
       "name": "符文法师 瑞兹",
       "augmentTop": {
-        "hits": 15,
-        "rate": 0.75,
+        "hits": 14,
+        "rate": 0.7,
         "sourceTop": 101
       },
       "comboPairs": {
@@ -381,8 +381,8 @@
     "15": {
       "name": "战争女神 希维尔",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 7,
+        "rate": 0.35,
         "sourceTop": 117
       },
       "comboPairs": {
@@ -393,7 +393,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.7143
+        "rate": 0.625
       },
       "summonerSpells": {
         "hits": 1,
@@ -433,14 +433,14 @@
     "17": {
       "name": "迅捷斥候 提莫",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 123
       },
       "comboPairs": {
-        "hits": 5,
-        "rate": 0.3846,
-        "aramggPairs": 13,
+        "hits": 2,
+        "rate": 0.2,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -485,8 +485,8 @@
     "19": {
       "name": "祖安怒兽 沃里克",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 130
       },
       "comboPairs": {
@@ -544,7 +544,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 14,
+        "aramggPairs": 7,
         "aramkitPairs": 10
       },
       "items": {
@@ -563,14 +563,14 @@
     "22": {
       "name": "寒冰射手 艾希",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 7,
+        "rate": 0.35,
         "sourceTop": 133
       },
       "comboPairs": {
-        "hits": 6,
-        "rate": 0.5,
-        "aramggPairs": 12,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
@@ -627,7 +627,7 @@
       },
       "items": {
         "hits": 4,
-        "rate": 0.4444
+        "rate": 0.5
       },
       "summonerSpells": {
         "hits": 2,
@@ -641,8 +641,8 @@
     "25": {
       "name": "堕落天使 莫甘娜",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 122
       },
       "comboPairs": {
@@ -667,8 +667,8 @@
     "26": {
       "name": "时光守护者 基兰",
       "augmentTop": {
-        "hits": 13,
-        "rate": 0.65,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 97
       },
       "comboPairs": {
@@ -771,14 +771,14 @@
     "30": {
       "name": "死亡颂唱者 卡尔萨斯",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 7,
+        "rate": 0.35,
         "sourceTop": 104
       },
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -823,8 +823,8 @@
     "32": {
       "name": "殇之木乃伊 阿木木",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 131
       },
       "comboPairs": {
@@ -875,8 +875,8 @@
     "34": {
       "name": "冰晶凤凰 艾尼维亚",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 106
       },
       "comboPairs": {
@@ -901,8 +901,8 @@
     "35": {
       "name": "恶魔小丑 萨科",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 132
       },
       "comboPairs": {
@@ -927,14 +927,14 @@
     "36": {
       "name": "祖安狂人 蒙多医生",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 13,
+        "rate": 0.65,
         "sourceTop": 121
       },
       "comboPairs": {
-        "hits": 4,
-        "rate": 0.3636,
-        "aramggPairs": 11,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 5,
         "aramkitPairs": 10
       },
       "items": {
@@ -953,19 +953,19 @@
     "37": {
       "name": "琴瑟仙女 娑娜",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 117
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1667,
-        "aramggPairs": 12,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
         "hits": 6,
-        "rate": 0.8571
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 1,
@@ -979,8 +979,8 @@
     "38": {
       "name": "虚空行者 卡萨丁",
       "augmentTop": {
-        "hits": 15,
-        "rate": 0.75,
+        "hits": 14,
+        "rate": 0.7,
         "sourceTop": 122
       },
       "comboPairs": {
@@ -1016,8 +1016,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 7,
-        "rate": 0.7778
+        "hits": 6,
+        "rate": 0.75
       },
       "summonerSpells": {
         "hits": 2,
@@ -1057,14 +1057,14 @@
     "41": {
       "name": "海洋之灾 普朗克",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 113
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1333,
-        "aramggPairs": 15,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -1088,9 +1088,9 @@
         "sourceTop": 124
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1667,
-        "aramggPairs": 12,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 7,
         "aramkitPairs": 10
       },
       "items": {
@@ -1109,8 +1109,8 @@
     "43": {
       "name": "天启者 卡尔玛",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 135
       },
       "comboPairs": {
@@ -1135,8 +1135,8 @@
     "44": {
       "name": "瓦洛兰之盾 塔里克",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 150
       },
       "comboPairs": {
@@ -1146,8 +1146,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 1,
-        "rate": 0.2
+        "hits": 4,
+        "rate": 0.5
       },
       "summonerSpells": {
         "hits": 1,
@@ -1161,8 +1161,8 @@
     "45": {
       "name": "邪恶小法师 维迦",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 112
       },
       "comboPairs": {
@@ -1198,8 +1198,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 4,
-        "rate": 0.4
+        "hits": 3,
+        "rate": 0.3
       },
       "summonerSpells": {
         "hits": 2,
@@ -1213,8 +1213,8 @@
     "50": {
       "name": "诺克萨斯统领 斯维因",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 133
       },
       "comboPairs": {
@@ -1225,7 +1225,7 @@
       },
       "items": {
         "hits": 3,
-        "rate": 0.4286
+        "rate": 0.5
       },
       "summonerSpells": {
         "hits": 2,
@@ -1244,9 +1244,9 @@
         "sourceTop": 115
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.2308,
-        "aramggPairs": 13,
+        "hits": 1,
+        "rate": 0.0833,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -1265,8 +1265,8 @@
     "53": {
       "name": "蒸汽机器人 布里茨",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 6,
+        "rate": 0.3,
         "sourceTop": 133
       },
       "comboPairs": {
@@ -1277,7 +1277,7 @@
       },
       "items": {
         "hits": 1,
-        "rate": 0.1111
+        "rate": 0.1
       },
       "summonerSpells": {
         "hits": 1,
@@ -1291,8 +1291,8 @@
     "54": {
       "name": "熔岩巨兽 墨菲特",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 13,
+        "rate": 0.65,
         "sourceTop": 137
       },
       "comboPairs": {
@@ -1306,8 +1306,8 @@
         "rate": 0.5
       },
       "summonerSpells": {
-        "hits": 2,
-        "rate": 1
+        "hits": 1,
+        "rate": 0.5
       },
       "skillOrders": {
         "aramggTop": "主 Q · 副 E",
@@ -1322,9 +1322,9 @@
         "sourceTop": 122
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.2727,
-        "aramggPairs": 11,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 7,
         "aramkitPairs": 10
       },
       "items": {
@@ -1354,8 +1354,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 7,
-        "rate": 0.7778
+        "hits": 5,
+        "rate": 0.5
       },
       "summonerSpells": {
         "hits": 1,
@@ -1369,8 +1369,8 @@
     "57": {
       "name": "扭曲树精 茂凯",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 131
       },
       "comboPairs": {
@@ -1395,8 +1395,8 @@
     "58": {
       "name": "荒漠屠夫 雷克顿",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 141
       },
       "comboPairs": {
@@ -1410,8 +1410,8 @@
         "rate": 0.5556
       },
       "summonerSpells": {
-        "hits": 2,
-        "rate": 1
+        "hits": 1,
+        "rate": 0.5
       },
       "skillOrders": {
         "aramggTop": "主 Q · 副 E",
@@ -1432,8 +1432,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.4545
+        "hits": 3,
+        "rate": 0.3333
       },
       "summonerSpells": {
         "hits": 1,
@@ -1510,8 +1510,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.5556
+        "hits": 6,
+        "rate": 0.6
       },
       "summonerSpells": {
         "hits": 1,
@@ -1525,8 +1525,8 @@
     "63": {
       "name": "复仇焰魂 布兰德",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 118
       },
       "comboPairs": {
@@ -1551,8 +1551,8 @@
     "64": {
       "name": "盲僧 李青",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 116
       },
       "comboPairs": {
@@ -1562,8 +1562,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.625
+        "hits": 4,
+        "rate": 0.4
       },
       "summonerSpells": {
         "hits": 2,
@@ -1577,8 +1577,8 @@
     "67": {
       "name": "暗夜猎手 薇恩",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 112
       },
       "comboPairs": {
@@ -1603,8 +1603,8 @@
     "68": {
       "name": "机械公敌 兰博",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 118
       },
       "comboPairs": {
@@ -1629,8 +1629,8 @@
     "69": {
       "name": "魔蛇之拥 卡西奥佩娅",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 128
       },
       "comboPairs": {
@@ -1667,7 +1667,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.625
+        "rate": 0.5556
       },
       "summonerSpells": {
         "hits": 2,
@@ -1681,8 +1681,8 @@
     "74": {
       "name": "大发明家 黑默丁格",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 7,
+        "rate": 0.35,
         "sourceTop": 105
       },
       "comboPairs": {
@@ -1707,8 +1707,8 @@
     "75": {
       "name": "沙漠死神 内瑟斯",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 149
       },
       "comboPairs": {
@@ -1733,8 +1733,8 @@
     "76": {
       "name": "狂野女猎手 奈德丽",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 133
       },
       "comboPairs": {
@@ -1785,8 +1785,8 @@
     "78": {
       "name": "圣锤之毅 波比",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 136
       },
       "comboPairs": {
@@ -1823,7 +1823,7 @@
       },
       "items": {
         "hits": 7,
-        "rate": 0.7
+        "rate": 0.7778
       },
       "summonerSpells": {
         "hits": 1,
@@ -1837,8 +1837,8 @@
     "80": {
       "name": "不屈之枪 潘森",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 13,
+        "rate": 0.65,
         "sourceTop": 132
       },
       "comboPairs": {
@@ -1889,8 +1889,8 @@
     "82": {
       "name": "铁铠冥魂 莫德凯撒",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 143
       },
       "comboPairs": {
@@ -1930,8 +1930,8 @@
         "rate": 0.7
       },
       "summonerSpells": {
-        "hits": 1,
-        "rate": 0.5
+        "hits": 2,
+        "rate": 1
       },
       "skillOrders": {
         "aramggTop": "主 Q · 副 E",
@@ -1941,8 +1941,8 @@
     "84": {
       "name": "离群之刺 阿卡丽",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 116
       },
       "comboPairs": {
@@ -1952,8 +1952,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 7,
-        "rate": 0.7
+        "hits": 6,
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 1,
@@ -1967,8 +1967,8 @@
     "85": {
       "name": "狂暴之心 凯南",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 7,
+        "rate": 0.35,
         "sourceTop": 130
       },
       "comboPairs": {
@@ -1993,8 +1993,8 @@
     "86": {
       "name": "德玛西亚之力 盖伦",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 136
       },
       "comboPairs": {
@@ -2019,8 +2019,8 @@
     "89": {
       "name": "曙光女神 蕾欧娜",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 112
       },
       "comboPairs": {
@@ -2056,7 +2056,7 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 6,
+        "hits": 7,
         "rate": 1
       },
       "summonerSpells": {
@@ -2078,7 +2078,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
@@ -2097,8 +2097,8 @@
     "92": {
       "name": "放逐之刃 锐雯",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 132
       },
       "comboPairs": {
@@ -2134,8 +2134,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.625
+        "hits": 6,
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 1,
@@ -2149,8 +2149,8 @@
     "98": {
       "name": "暮光之眼 慎",
       "augmentTop": {
-        "hits": 13,
-        "rate": 0.65,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 142
       },
       "comboPairs": {
@@ -2175,8 +2175,8 @@
     "99": {
       "name": "光辉女郎 拉克丝",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 13,
+        "rate": 0.65,
         "sourceTop": 120
       },
       "comboPairs": {
@@ -2201,8 +2201,8 @@
     "101": {
       "name": "远古巫灵 泽拉斯",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 98
       },
       "comboPairs": {
@@ -2279,13 +2279,13 @@
     "104": {
       "name": "法外狂徒 格雷福斯",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 122
       },
       "comboPairs": {
-        "hits": 5,
-        "rate": 0.4545,
+        "hits": 0,
+        "rate": 0,
         "aramggPairs": 11,
         "aramkitPairs": 10
       },
@@ -2305,8 +2305,8 @@
     "105": {
       "name": "潮汐海灵 菲兹",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 120
       },
       "comboPairs": {
@@ -2317,7 +2317,7 @@
       },
       "items": {
         "hits": 6,
-        "rate": 0.6667
+        "rate": 0.6
       },
       "summonerSpells": {
         "hits": 1,
@@ -2331,8 +2331,8 @@
     "106": {
       "name": "不灭狂雷 沃利贝尔",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 163
       },
       "comboPairs": {
@@ -2346,8 +2346,8 @@
         "rate": 0.875
       },
       "summonerSpells": {
-        "hits": 1,
-        "rate": 0.5
+        "hits": 2,
+        "rate": 1
       },
       "skillOrders": {
         "aramggTop": "主 W · 副 Q",
@@ -2357,8 +2357,8 @@
     "107": {
       "name": "傲之追猎者 雷恩加尔",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 125
       },
       "comboPairs": {
@@ -2383,8 +2383,8 @@
     "110": {
       "name": "惩戒之箭 韦鲁斯",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 13,
+        "rate": 0.65,
         "sourceTop": 125
       },
       "comboPairs": {
@@ -2487,8 +2487,8 @@
     "114": {
       "name": "无双剑姬 菲奥娜",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 130
       },
       "comboPairs": {
@@ -2513,8 +2513,8 @@
     "115": {
       "name": "爆破鬼才 吉格斯",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 98
       },
       "comboPairs": {
@@ -2565,13 +2565,13 @@
     "119": {
       "name": "荣耀行刑官 德莱文",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 109
       },
       "comboPairs": {
-        "hits": 4,
-        "rate": 0.3636,
+        "hits": 0,
+        "rate": 0,
         "aramggPairs": 11,
         "aramkitPairs": 10
       },
@@ -2597,8 +2597,8 @@
       },
       "comboPairs": {
         "hits": 2,
-        "rate": 0.1818,
-        "aramggPairs": 11,
+        "rate": 0.6667,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
@@ -2655,7 +2655,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.625
+        "rate": 0.5556
       },
       "summonerSpells": {
         "hits": 2,
@@ -2674,8 +2674,8 @@
         "sourceTop": 102
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1667,
+        "hits": 3,
+        "rate": 0.25,
         "aramggPairs": 12,
         "aramkitPairs": 10
       },
@@ -2695,8 +2695,8 @@
     "127": {
       "name": "冰霜女巫 丽桑卓",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 5,
+        "rate": 0.25,
         "sourceTop": 143
       },
       "comboPairs": {
@@ -2707,7 +2707,7 @@
       },
       "items": {
         "hits": 6,
-        "rate": 1
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 1,
@@ -2736,8 +2736,8 @@
         "rate": 1
       },
       "summonerSpells": {
-        "hits": 1,
-        "rate": 0.5
+        "hits": 2,
+        "rate": 1
       },
       "skillOrders": {
         "aramggTop": "主 Q · 副 W",
@@ -2758,8 +2758,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 4,
-        "rate": 0.5
+        "hits": 5,
+        "rate": 0.5556
       },
       "summonerSpells": {
         "hits": 1,
@@ -2773,8 +2773,8 @@
     "134": {
       "name": "暗黑元首 辛德拉",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 102
       },
       "comboPairs": {
@@ -2804,9 +2804,9 @@
         "sourceTop": 98
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.0833,
-        "aramggPairs": 12,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 6,
         "aramkitPairs": 10
       },
       "items": {
@@ -2851,8 +2851,8 @@
     "142": {
       "name": "暮光星灵 佐伊",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 109
       },
       "comboPairs": {
@@ -2903,8 +2903,8 @@
     "145": {
       "name": "虚空之女 卡莎",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 138
       },
       "comboPairs": {
@@ -2929,8 +2929,8 @@
     "147": {
       "name": "星籁歌姬 萨勒芬妮",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 7,
+        "rate": 0.35,
         "sourceTop": 126
       },
       "comboPairs": {
@@ -2955,8 +2955,8 @@
     "150": {
       "name": "迷失之牙 纳尔",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 13,
+        "rate": 0.65,
         "sourceTop": 120
       },
       "comboPairs": {
@@ -3012,9 +3012,9 @@
         "sourceTop": 119
       },
       "comboPairs": {
-        "hits": 4,
-        "rate": 0.4,
-        "aramggPairs": 10,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -3033,8 +3033,8 @@
     "161": {
       "name": "虚空之眼 维克兹",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 98
       },
       "comboPairs": {
@@ -3085,8 +3085,8 @@
     "164": {
       "name": "青钢影 卡蜜尔",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 133
       },
       "comboPairs": {
@@ -3111,8 +3111,8 @@
     "166": {
       "name": "影哨 阿克尚",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 122
       },
       "comboPairs": {
@@ -3122,8 +3122,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 3,
-        "rate": 0.375
+        "hits": 2,
+        "rate": 0.2857
       },
       "summonerSpells": {
         "hits": 1,
@@ -3137,8 +3137,8 @@
     "200": {
       "name": "虚空女皇 卑尔维斯",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 139
       },
       "comboPairs": {
@@ -3189,14 +3189,14 @@
     "202": {
       "name": "戏命师 烬",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 112
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1667,
-        "aramggPairs": 12,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 9,
         "aramkitPairs": 10
       },
       "items": {
@@ -3215,8 +3215,8 @@
     "203": {
       "name": "永猎双子 千珏",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 122
       },
       "comboPairs": {
@@ -3227,7 +3227,7 @@
       },
       "items": {
         "hits": 4,
-        "rate": 0.5714
+        "rate": 0.5
       },
       "summonerSpells": {
         "hits": 1,
@@ -3253,7 +3253,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.5556
+        "rate": 0.7143
       },
       "summonerSpells": {
         "hits": 1,
@@ -3298,9 +3298,9 @@
         "sourceTop": 130
       },
       "comboPairs": {
-        "hits": 6,
-        "rate": 0.5455,
-        "aramggPairs": 11,
+        "hits": 3,
+        "rate": 0.3,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -3330,8 +3330,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 3,
-        "rate": 0.375
+        "hits": 4,
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 2,
@@ -3345,8 +3345,8 @@
     "234": {
       "name": "破败之王 佛耶戈",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 122
       },
       "comboPairs": {
@@ -3383,7 +3383,7 @@
       },
       "items": {
         "hits": 4,
-        "rate": 0.5714
+        "rate": 0.5
       },
       "summonerSpells": {
         "hits": 1,
@@ -3402,8 +3402,8 @@
         "sourceTop": 132
       },
       "comboPairs": {
-        "hits": 7,
-        "rate": 0.5833,
+        "hits": 4,
+        "rate": 0.3333,
         "aramggPairs": 12,
         "aramkitPairs": 10
       },
@@ -3423,8 +3423,8 @@
     "238": {
       "name": "影流之主 劫",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 103
       },
       "comboPairs": {
@@ -3449,8 +3449,8 @@
     "240": {
       "name": "暴怒骑士 克烈",
       "augmentTop": {
-        "hits": 15,
-        "rate": 0.75,
+        "hits": 13,
+        "rate": 0.65,
         "sourceTop": 118
       },
       "comboPairs": {
@@ -3475,18 +3475,18 @@
     "245": {
       "name": "时间刺客 艾克",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 119
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.2143,
-        "aramggPairs": 14,
+        "hits": 1,
+        "rate": 0.3333,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 6,
+        "hits": 7,
         "rate": 1
       },
       "summonerSpells": {
@@ -3527,8 +3527,8 @@
     "254": {
       "name": "皮城执法官 蔚",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 149
       },
       "comboPairs": {
@@ -3542,8 +3542,8 @@
         "rate": 0.6
       },
       "summonerSpells": {
-        "hits": 1,
-        "rate": 0.5
+        "hits": 2,
+        "rate": 1
       },
       "skillOrders": {
         "aramggTop": "主 Q · 副 E",
@@ -3565,7 +3565,7 @@
       },
       "items": {
         "hits": 7,
-        "rate": 0.7778
+        "rate": 0.7
       },
       "summonerSpells": {
         "hits": 2,
@@ -3579,8 +3579,8 @@
     "267": {
       "name": "唤潮鲛姬 娜美",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 130
       },
       "comboPairs": {
@@ -3617,7 +3617,7 @@
       },
       "items": {
         "hits": 6,
-        "rate": 0.6667
+        "rate": 0.75
       },
       "summonerSpells": {
         "hits": 1,
@@ -3631,8 +3631,8 @@
     "350": {
       "name": "魔法猫咪 悠米",
       "augmentTop": {
-        "hits": 13,
-        "rate": 0.65,
+        "hits": 14,
+        "rate": 0.7,
         "sourceTop": 108
       },
       "comboPairs": {
@@ -3668,8 +3668,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 6,
-        "rate": 0.75
+        "hits": 7,
+        "rate": 0.7778
       },
       "summonerSpells": {
         "hits": 1,
@@ -3683,8 +3683,8 @@
     "412": {
       "name": "魂锁典狱长 锤石",
       "augmentTop": {
-        "hits": 6,
-        "rate": 0.3,
+        "hits": 7,
+        "rate": 0.35,
         "sourceTop": 142
       },
       "comboPairs": {
@@ -3709,8 +3709,8 @@
     "420": {
       "name": "海兽祭司 俄洛伊",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 127
       },
       "comboPairs": {
@@ -3735,8 +3735,8 @@
     "421": {
       "name": "虚空遁地兽 雷克塞",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 130
       },
       "comboPairs": {
@@ -3747,11 +3747,11 @@
       },
       "items": {
         "hits": 6,
-        "rate": 0.8571
+        "rate": 0.6
       },
       "summonerSpells": {
-        "hits": 2,
-        "rate": 1
+        "hits": 1,
+        "rate": 0.5
       },
       "skillOrders": {
         "aramggTop": "主 Q · 副 E",
@@ -3773,7 +3773,7 @@
       },
       "items": {
         "hits": 8,
-        "rate": 0.7273
+        "rate": 0.8889
       },
       "summonerSpells": {
         "hits": 1,
@@ -3787,8 +3787,8 @@
     "429": {
       "name": "复仇之矛 卡莉丝塔",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 127
       },
       "comboPairs": {
@@ -3813,8 +3813,8 @@
     "432": {
       "name": "星界游神 巴德",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 7,
+        "rate": 0.35,
         "sourceTop": 147
       },
       "comboPairs": {
@@ -3824,8 +3824,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.7143
+        "hits": 9,
+        "rate": 0.8182
       },
       "summonerSpells": {
         "hits": 1,
@@ -3839,8 +3839,8 @@
     "497": {
       "name": "幻翎 洛",
       "augmentTop": {
-        "hits": 6,
-        "rate": 0.3,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 149
       },
       "comboPairs": {
@@ -3850,8 +3850,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 0,
-        "rate": 0
+        "hits": 1,
+        "rate": 0.1
       },
       "summonerSpells": {
         "hits": 1,
@@ -3865,8 +3865,8 @@
     "498": {
       "name": "逆羽 霞",
       "augmentTop": {
-        "hits": 9,
-        "rate": 0.45,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 123
       },
       "comboPairs": {
@@ -3891,8 +3891,8 @@
     "516": {
       "name": "山隐之焰 奥恩",
       "augmentTop": {
-        "hits": 11,
-        "rate": 0.55,
+        "hits": 12,
+        "rate": 0.6,
         "sourceTop": 103
       },
       "comboPairs": {
@@ -3943,8 +3943,8 @@
     "518": {
       "name": "万花通灵 妮蔻",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 6,
+        "rate": 0.3,
         "sourceTop": 128
       },
       "comboPairs": {
@@ -3955,7 +3955,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.8333
+        "rate": 0.5556
       },
       "summonerSpells": {
         "hits": 1,
@@ -3969,8 +3969,8 @@
     "523": {
       "name": "残月之肃 厄斐琉斯",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 112
       },
       "comboPairs": {
@@ -3995,8 +3995,8 @@
     "526": {
       "name": "镕铁少女 芮尔",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 119
       },
       "comboPairs": {
@@ -4078,9 +4078,9 @@
         "sourceTop": 118
       },
       "comboPairs": {
-        "hits": 4,
-        "rate": 0.3333,
-        "aramggPairs": 12,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -4099,8 +4099,8 @@
     "799": {
       "name": "铁血狼母 安蓓萨",
       "augmentTop": {
-        "hits": 13,
-        "rate": 0.65,
+        "hits": 15,
+        "rate": 0.75,
         "sourceTop": 119
       },
       "comboPairs": {
@@ -4125,8 +4125,8 @@
     "800": {
       "name": "流光镜影 梅尔",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 10,
+        "rate": 0.5,
         "sourceTop": 119
       },
       "comboPairs": {
@@ -4162,8 +4162,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 6,
-        "rate": 0.75
+        "hits": 7,
+        "rate": 0.7778
       },
       "summonerSpells": {
         "hits": 1,
@@ -4255,8 +4255,8 @@
     "887": {
       "name": "灵罗娃娃 格温",
       "augmentTop": {
-        "hits": 12,
-        "rate": 0.6,
+        "hits": 11,
+        "rate": 0.55,
         "sourceTop": 132
       },
       "comboPairs": {
@@ -4281,8 +4281,8 @@
     "888": {
       "name": "炼金男爵 烈娜塔 · 戈拉斯克",
       "augmentTop": {
-        "hits": 7,
-        "rate": 0.35,
+        "hits": 8,
+        "rate": 0.4,
         "sourceTop": 138
       },
       "comboPairs": {
@@ -4333,8 +4333,8 @@
     "895": {
       "name": "不羁之悦 尼菈",
       "augmentTop": {
-        "hits": 8,
-        "rate": 0.4,
+        "hits": 9,
+        "rate": 0.45,
         "sourceTop": 146
       },
       "comboPairs": {
@@ -4359,8 +4359,8 @@
     "897": {
       "name": "纳祖芒荣耀 奎桑提",
       "augmentTop": {
-        "hits": 10,
-        "rate": 0.5,
+        "hits": 13,
+        "rate": 0.65,
         "sourceTop": 133
       },
       "comboPairs": {
@@ -4397,7 +4397,7 @@
       },
       "items": {
         "hits": 2,
-        "rate": 0.2222
+        "rate": 0.25
       },
       "summonerSpells": {
         "hits": 1,
@@ -4500,8 +4500,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.625
+        "hits": 6,
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 2,
