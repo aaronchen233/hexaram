@@ -200,7 +200,7 @@ onUnmounted(() => {
 
           <AugmentRanking :champion="champion" :aug-map="augMap" />
           <ComboList :champion="champion" :aug-map="augMap" />
-          <BuildList :champion="champion" />
+          <BuildList :key="String(champion.id)" :champion="champion" />
           <SpellList :champion="champion" />
           <SkillList :champion="champion" />
         </template>
