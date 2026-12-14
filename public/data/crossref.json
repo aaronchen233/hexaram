@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-13T07:51:56Z",
+  "updatedAt": "2026-12-14T08:27:08Z",
   "patch": "16.22 / 26.22",
   "sources": [
    {
@@ -46,7 +46,7 @@
    },
    "aramkit": {
     "name": "Annie",
-    "winRate": 49.9,
+    "winRate": 49.8,
     "pickRate": 2.2,
     "tier": "B"
    },
@@ -54,7 +54,7 @@
     "winRate": 49.8,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.26
+    "spread": 0.16
    }
   },
   "2": {
@@ -73,7 +73,7 @@
    },
    "aramkit": {
     "name": "Olaf",
-    "winRate": 47.5,
+    "winRate": 47.4,
     "pickRate": 1.9,
     "tier": "C"
    },
@@ -81,7 +81,7 @@
     "winRate": 47.5,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.09
+    "spread": 0.19
    }
   },
   "3": {
@@ -181,15 +181,15 @@
    },
    "aramkit": {
     "name": "Urgot",
-    "winRate": 45.4,
-    "pickRate": 3.1,
+    "winRate": 45.5,
+    "pickRate": 3.2,
     "tier": "C"
    },
    "consensus": {
     "winRate": 45.72,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.6
+    "spread": 0.5
    }
   },
   "7": {
@@ -235,15 +235,15 @@
    },
    "aramkit": {
     "name": "Vladimir",
-    "winRate": 48,
-    "pickRate": 7.5,
+    "winRate": 48.1,
+    "pickRate": 7.4,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48,
+    "winRate": 48.09,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.09
+    "spread": 0.1
    }
   },
   "9": {
@@ -316,15 +316,15 @@
    },
    "aramkit": {
     "name": "Master Yi",
-    "winRate": 53.5,
+    "winRate": 53.6,
     "pickRate": 10.9,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 53.5,
+    "winRate": 53.51,
     "tierLevel": 4,
     "sources": 3,
-    "spread": 0.01
+    "spread": 0.1
    }
   },
   "12": {
@@ -370,7 +370,7 @@
    },
    "aramkit": {
     "name": "Ryze",
-    "winRate": 54.5,
+    "winRate": 54.4,
     "pickRate": 9.8,
     "tier": "S"
    },
@@ -378,7 +378,7 @@
     "winRate": 54.4,
     "tierLevel": 3,
     "sources": 3,
-    "spread": 0.27
+    "spread": 0.17
    }
   },
   "14": {
@@ -397,7 +397,7 @@
    },
    "aramkit": {
     "name": "Sion",
-    "winRate": 49.9,
+    "winRate": 50,
     "pickRate": 4.8,
     "tier": "B"
    },
@@ -405,7 +405,7 @@
     "winRate": 49.9,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.04
+    "spread": 0.14
    }
   },
   "15": {
@@ -424,15 +424,15 @@
    },
    "aramkit": {
     "name": "Sivir",
-    "winRate": 47.9,
+    "winRate": 48,
     "pickRate": 5.5,
-    "tier": "C"
+    "tier": "B"
    },
    "consensus": {
-    "winRate": 47.96,
+    "winRate": 48,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0.04
    }
   },
   "16": {
@@ -505,15 +505,15 @@
    },
    "aramkit": {
     "name": "Tristana",
-    "winRate": 47.1,
-    "pickRate": 6.5,
+    "winRate": 47.2,
+    "pickRate": 6.6,
     "tier": "C"
    },
    "consensus": {
     "winRate": 47.3,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.22
+    "spread": 0.12
    }
   },
   "19": {
@@ -532,15 +532,15 @@
    },
    "aramkit": {
     "name": "Warwick",
-    "winRate": 48.3,
+    "winRate": 48.4,
     "pickRate": 2.7,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.36,
+    "winRate": 48.4,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0.04
    }
   },
   "20": {
@@ -559,7 +559,7 @@
    },
    "aramkit": {
     "name": "Nunu & Willump",
-    "winRate": 45.4,
+    "winRate": 45.5,
     "pickRate": 2.5,
     "tier": "C"
    },
@@ -567,7 +567,7 @@
     "winRate": 45.5,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "21": {
@@ -667,7 +667,7 @@
    },
    "aramkit": {
     "name": "Jax",
-    "winRate": 49.7,
+    "winRate": 49.6,
     "pickRate": 5.4,
     "tier": "B"
    },
@@ -675,7 +675,7 @@
     "winRate": 49.7,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0.2
    }
   },
   "25": {
@@ -721,7 +721,7 @@
    },
    "aramkit": {
     "name": "Zilean",
-    "winRate": 53,
+    "winRate": 52.9,
     "pickRate": 4.6,
     "tier": "A"
    },
@@ -729,7 +729,7 @@
     "winRate": 52.8,
     "tierLevel": 1,
     "sources": 3,
-    "spread": 0.78
+    "spread": 0.68
    }
   },
   "27": {
@@ -749,7 +749,7 @@
    "aramkit": {
     "name": "Singed",
     "winRate": 50,
-    "pickRate": 5.7,
+    "pickRate": 5.6,
     "tier": "B"
    },
    "consensus": {
@@ -775,7 +775,7 @@
    },
    "aramkit": {
     "name": "Evelynn",
-    "winRate": 47.7,
+    "winRate": 47.5,
     "pickRate": 0.9,
     "tier": "C"
    },
@@ -783,7 +783,7 @@
     "winRate": 47.38,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.6
+    "spread": 0.4
    }
   },
   "29": {
@@ -802,15 +802,15 @@
    },
    "aramkit": {
     "name": "Twitch",
-    "winRate": 47.3,
-    "pickRate": 8.4,
+    "winRate": 47.4,
+    "pickRate": 8.5,
     "tier": "C"
    },
    "consensus": {
     "winRate": 47.5,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.24
+    "spread": 0.14
    }
   },
   "30": {
@@ -883,15 +883,15 @@
    },
    "aramkit": {
     "name": "Amumu",
-    "winRate": 48.1,
+    "winRate": 48.2,
     "pickRate": 3.8,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.1,
+    "winRate": 48.17,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.17
+    "spread": 0.2
    }
   },
   "33": {
@@ -938,7 +938,7 @@
    "aramkit": {
     "name": "Anivia",
     "winRate": 44.4,
-    "pickRate": 2.6,
+    "pickRate": 2.7,
     "tier": "D"
    },
    "consensus": {
@@ -965,7 +965,7 @@
    "aramkit": {
     "name": "Shaco",
     "winRate": 47.8,
-    "pickRate": 10.3,
+    "pickRate": 10.2,
     "tier": "C"
    },
    "consensus": {
@@ -992,7 +992,7 @@
    "aramkit": {
     "name": "Dr. Mundo",
     "winRate": 51.5,
-    "pickRate": 9,
+    "pickRate": 9.1,
     "tier": "A"
    },
    "consensus": {
@@ -1018,7 +1018,7 @@
    },
    "aramkit": {
     "name": "Sona",
-    "winRate": 54.8,
+    "winRate": 54.7,
     "pickRate": 5,
     "tier": "S"
    },
@@ -1026,7 +1026,7 @@
     "winRate": 54.6,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.93
+    "spread": 0.83
    }
   },
   "38": {
@@ -1072,12 +1072,12 @@
    },
    "aramkit": {
     "name": "Irelia",
-    "winRate": 50.2,
-    "pickRate": 3.7,
+    "winRate": 50.3,
+    "pickRate": 3.6,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.2,
+    "winRate": 50.3,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.2
@@ -1099,7 +1099,7 @@
    },
    "aramkit": {
     "name": "Janna",
-    "winRate": 54.3,
+    "winRate": 54.2,
     "pickRate": 2.3,
     "tier": "S"
    },
@@ -1107,7 +1107,7 @@
     "winRate": 54.1,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 1.7
+    "spread": 1.6
    }
   },
   "41": {
@@ -1127,7 +1127,7 @@
    "aramkit": {
     "name": "Gangplank",
     "winRate": 47.7,
-    "pickRate": 10.5,
+    "pickRate": 10.3,
     "tier": "C"
    },
    "consensus": {
@@ -1154,7 +1154,7 @@
    "aramkit": {
     "name": "Corki",
     "winRate": 52.7,
-    "pickRate": 8.8,
+    "pickRate": 8.6,
     "tier": "A"
    },
    "consensus": {
@@ -1180,12 +1180,12 @@
    },
    "aramkit": {
     "name": "Karma",
-    "winRate": 49.2,
+    "winRate": 49.1,
     "pickRate": 3.6,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.2,
+    "winRate": 49.1,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.11
@@ -1207,12 +1207,12 @@
    },
    "aramkit": {
     "name": "Taric",
-    "winRate": 52.2,
+    "winRate": 52.1,
     "pickRate": 1.3,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 52.2,
+    "winRate": 52.1,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.49
@@ -1235,7 +1235,7 @@
    "aramkit": {
     "name": "Veigar",
     "winRate": 49.8,
-    "pickRate": 6.9,
+    "pickRate": 7,
     "tier": "B"
    },
    "consensus": {
@@ -1261,7 +1261,7 @@
    },
    "aramkit": {
     "name": "Trundle",
-    "winRate": 50.9,
+    "winRate": 51,
     "pickRate": 10.7,
     "tier": "A"
    },
@@ -1269,7 +1269,7 @@
     "winRate": 50.9,
     "tierLevel": 3,
     "sources": 3,
-    "spread": 0.19
+    "spread": 0.29
    }
   },
   "50": {
@@ -1288,7 +1288,7 @@
    },
    "aramkit": {
     "name": "Swain",
-    "winRate": 49.3,
+    "winRate": 49.4,
     "pickRate": 8.8,
     "tier": "B"
    },
@@ -1296,7 +1296,7 @@
     "winRate": 49.5,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.22
+    "spread": 0.12
    }
   },
   "51": {
@@ -1342,12 +1342,12 @@
    },
    "aramkit": {
     "name": "Blitzcrank",
-    "winRate": 46.5,
+    "winRate": 46.6,
     "pickRate": 7.2,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 46.5,
+    "winRate": 46.6,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.22
@@ -1397,7 +1397,7 @@
    "aramkit": {
     "name": "Katarina",
     "winRate": 49.7,
-    "pickRate": 8.7,
+    "pickRate": 8.8,
     "tier": "B"
    },
    "consensus": {
@@ -1504,15 +1504,15 @@
    },
    "aramkit": {
     "name": "Jarvan IV",
-    "winRate": 45.5,
-    "pickRate": 8.6,
+    "winRate": 45.6,
+    "pickRate": 8.5,
     "tier": "C"
    },
    "consensus": {
     "winRate": 45.7,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.38
+    "spread": 0.28
    }
   },
   "60": {
@@ -1531,15 +1531,15 @@
    },
    "aramkit": {
     "name": "Elise",
-    "winRate": 48,
-    "pickRate": 1.2,
+    "winRate": 47.9,
+    "pickRate": 1.1,
     "tier": "C"
    },
    "consensus": {
     "winRate": 47.9,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.24
+    "spread": 0.14
    }
   },
   "61": {
@@ -1558,7 +1558,7 @@
    },
    "aramkit": {
     "name": "Orianna",
-    "winRate": 49,
+    "winRate": 48.9,
     "pickRate": 3.5,
     "tier": "B"
    },
@@ -1566,7 +1566,7 @@
     "winRate": 49.09,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.3
    }
   },
   "62": {
@@ -1585,7 +1585,7 @@
    },
    "aramkit": {
     "name": "Wukong",
-    "winRate": 49.3,
+    "winRate": 49.2,
     "pickRate": 5.6,
     "tier": "B"
    },
@@ -1593,7 +1593,7 @@
     "winRate": 49.3,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.02
+    "spread": 0.12
    }
   },
   "63": {
@@ -1639,7 +1639,7 @@
    },
    "aramkit": {
     "name": "Lee Sin",
-    "winRate": 45.8,
+    "winRate": 45.7,
     "pickRate": 7.6,
     "tier": "C"
    },
@@ -1647,7 +1647,7 @@
     "winRate": 45.8,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.28
+    "spread": 0.38
    }
   },
   "67": {
@@ -1667,7 +1667,7 @@
    "aramkit": {
     "name": "Vayne",
     "winRate": 51.4,
-    "pickRate": 9.9,
+    "pickRate": 10,
     "tier": "A"
    },
    "consensus": {
@@ -1694,7 +1694,7 @@
    "aramkit": {
     "name": "Rumble",
     "winRate": 49.9,
-    "pickRate": 6.3,
+    "pickRate": 6.4,
     "tier": "B"
    },
    "consensus": {
@@ -1720,7 +1720,7 @@
    },
    "aramkit": {
     "name": "Cassiopeia",
-    "winRate": 45.5,
+    "winRate": 45.6,
     "pickRate": 1.9,
     "tier": "C"
    },
@@ -1728,7 +1728,7 @@
     "winRate": 45.77,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.4
+    "spread": 0.3
    }
   },
   "72": {
@@ -1748,7 +1748,7 @@
    "aramkit": {
     "name": "Skarner",
     "winRate": 47.4,
-    "pickRate": 2.3,
+    "pickRate": 2.2,
     "tier": "C"
    },
    "consensus": {
@@ -1856,7 +1856,7 @@
    "aramkit": {
     "name": "Udyr",
     "winRate": 48.1,
-    "pickRate": 4.8,
+    "pickRate": 4.7,
     "tier": "B"
    },
    "consensus": {
@@ -1882,7 +1882,7 @@
    },
    "aramkit": {
     "name": "Poppy",
-    "winRate": 54.2,
+    "winRate": 54.1,
     "pickRate": 3.8,
     "tier": "S"
    },
@@ -1890,7 +1890,7 @@
     "winRate": 53.9,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.42
+    "spread": 0.32
    }
   },
   "79": {
@@ -1963,12 +1963,12 @@
    },
    "aramkit": {
     "name": "Ezreal",
-    "winRate": 46.6,
-    "pickRate": 13.7,
+    "winRate": 46.5,
+    "pickRate": 13.6,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 46.6,
+    "winRate": 46.5,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.55
@@ -1990,7 +1990,7 @@
    },
    "aramkit": {
     "name": "Mordekaiser",
-    "winRate": 45.7,
+    "winRate": 45.8,
     "pickRate": 6,
     "tier": "C"
    },
@@ -1998,7 +1998,7 @@
     "winRate": 46.1,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.48
+    "spread": 0.38
    }
   },
   "83": {
@@ -2017,7 +2017,7 @@
    },
    "aramkit": {
     "name": "Yorick",
-    "winRate": 45.4,
+    "winRate": 45.5,
     "pickRate": 0.7,
     "tier": "C"
    },
@@ -2025,7 +2025,7 @@
     "winRate": 45.51,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "84": {
@@ -2045,7 +2045,7 @@
    "aramkit": {
     "name": "Akali",
     "winRate": 43.9,
-    "pickRate": 3.2,
+    "pickRate": 3.1,
     "tier": "D"
    },
    "consensus": {
@@ -2071,15 +2071,15 @@
    },
    "aramkit": {
     "name": "Kennen",
-    "winRate": 44.9,
-    "pickRate": 2.5,
+    "winRate": 44.8,
+    "pickRate": 2.6,
     "tier": "D"
    },
    "consensus": {
     "winRate": 45.18,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.3
+    "spread": 0.4
    }
   },
   "86": {
@@ -2125,7 +2125,7 @@
    },
    "aramkit": {
     "name": "Leona",
-    "winRate": 50.2,
+    "winRate": 50.3,
     "pickRate": 5,
     "tier": "B"
    },
@@ -2133,7 +2133,7 @@
     "winRate": 50.2,
     "tierLevel": 1,
     "sources": 3,
-    "spread": 0.14
+    "spread": 0.24
    }
   },
   "90": {
@@ -2206,7 +2206,7 @@
    },
    "aramkit": {
     "name": "Riven",
-    "winRate": 48.3,
+    "winRate": 48.2,
     "pickRate": 3.6,
     "tier": "B"
    },
@@ -2214,7 +2214,7 @@
     "winRate": 48.2,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.18
+    "spread": 0.08
    }
   },
   "96": {
@@ -2233,15 +2233,15 @@
    },
    "aramkit": {
     "name": "Kog'Maw",
-    "winRate": 47.9,
+    "winRate": 48,
     "pickRate": 4.2,
-    "tier": "C"
+    "tier": "B"
    },
    "consensus": {
     "winRate": 48.01,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "98": {
@@ -2288,7 +2288,7 @@
    "aramkit": {
     "name": "Lux",
     "winRate": 48.9,
-    "pickRate": 5.9,
+    "pickRate": 6,
     "tier": "B"
    },
    "consensus": {
@@ -2369,7 +2369,7 @@
    "aramkit": {
     "name": "Ahri",
     "winRate": 52,
-    "pickRate": 6.3,
+    "pickRate": 6.4,
     "tier": "A"
    },
    "consensus": {
@@ -2422,7 +2422,7 @@
    },
    "aramkit": {
     "name": "Fizz",
-    "winRate": 50,
+    "winRate": 49.9,
     "pickRate": 8.6,
     "tier": "B"
    },
@@ -2430,7 +2430,7 @@
     "winRate": 49.9,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.31
+    "spread": 0.21
    }
   },
   "106": {
@@ -2531,7 +2531,7 @@
    "aramkit": {
     "name": "Nautilus",
     "winRate": 50,
-    "pickRate": 5.5,
+    "pickRate": 5.6,
     "tier": "B"
    },
    "consensus": {
@@ -2611,7 +2611,7 @@
    },
    "aramkit": {
     "name": "Fiora",
-    "winRate": 56.5,
+    "winRate": 56.4,
     "pickRate": 6.7,
     "tier": "S"
    },
@@ -2619,7 +2619,7 @@
     "winRate": 56.2,
     "tierLevel": 3,
     "sources": 3,
-    "spread": 0.67
+    "spread": 0.57
    }
   },
   "115": {
@@ -2665,7 +2665,7 @@
    },
    "aramkit": {
     "name": "Lulu",
-    "winRate": 49.5,
+    "winRate": 49.4,
     "pickRate": 1.6,
     "tier": "B"
    },
@@ -2673,7 +2673,7 @@
     "winRate": 49.1,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.42
+    "spread": 0.32
    }
   },
   "119": {
@@ -2693,7 +2693,7 @@
    "aramkit": {
     "name": "Draven",
     "winRate": 51.3,
-    "pickRate": 10.7,
+    "pickRate": 10.8,
     "tier": "A"
    },
    "consensus": {
@@ -2774,7 +2774,7 @@
    "aramkit": {
     "name": "Darius",
     "winRate": 49.6,
-    "pickRate": 7.4,
+    "pickRate": 7.5,
     "tier": "B"
    },
    "consensus": {
@@ -2827,7 +2827,7 @@
    },
    "aramkit": {
     "name": "Lissandra",
-    "winRate": 47.9,
+    "winRate": 47.8,
     "pickRate": 3.4,
     "tier": "C"
    },
@@ -2835,7 +2835,7 @@
     "winRate": 47.68,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.4
+    "spread": 0.3
    }
   },
   "131": {
@@ -2882,7 +2882,7 @@
    "aramkit": {
     "name": "Quinn",
     "winRate": 46.3,
-    "pickRate": 2.3,
+    "pickRate": 2.4,
     "tier": "C"
    },
    "consensus": {
@@ -2908,7 +2908,7 @@
    },
    "aramkit": {
     "name": "Syndra",
-    "winRate": 51,
+    "winRate": 50.9,
     "pickRate": 5.2,
     "tier": "A"
    },
@@ -2916,7 +2916,7 @@
     "winRate": 50.9,
     "tierLevel": 1,
     "sources": 3,
-    "spread": 0.31
+    "spread": 0.21
    }
   },
   "136": {
@@ -2963,7 +2963,7 @@
    "aramkit": {
     "name": "Kayn",
     "winRate": 52.6,
-    "pickRate": 7.1,
+    "pickRate": 7.2,
     "tier": "A"
    },
    "consensus": {
@@ -2989,15 +2989,15 @@
    },
    "aramkit": {
     "name": "Zoe",
-    "winRate": 48.1,
+    "winRate": 48,
     "pickRate": 2.4,
-    "tier": "B"
+    "tier": "C"
    },
    "consensus": {
-    "winRate": 48.01,
+    "winRate": 48,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.11
    }
   },
   "143": {
@@ -3017,7 +3017,7 @@
    "aramkit": {
     "name": "Zyra",
     "winRate": 50.3,
-    "pickRate": 4.2,
+    "pickRate": 4.1,
     "tier": "B"
    },
    "consensus": {
@@ -3043,7 +3043,7 @@
    },
    "aramkit": {
     "name": "Kai'Sa",
-    "winRate": 48.1,
+    "winRate": 48,
     "pickRate": 13.6,
     "tier": "B"
    },
@@ -3051,7 +3051,7 @@
     "winRate": 48.2,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.31
+    "spread": 0.41
    }
   },
   "147": {
@@ -3098,7 +3098,7 @@
    "aramkit": {
     "name": "Gnar",
     "winRate": 46.3,
-    "pickRate": 3.2,
+    "pickRate": 3.1,
     "tier": "C"
    },
    "consensus": {
@@ -3232,7 +3232,7 @@
    },
    "aramkit": {
     "name": "Camille",
-    "winRate": 48.2,
+    "winRate": 48.1,
     "pickRate": 2.8,
     "tier": "B"
    },
@@ -3240,7 +3240,7 @@
     "winRate": 48.1,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.22
+    "spread": 0.12
    }
   },
   "166": {
@@ -3314,7 +3314,7 @@
    "aramkit": {
     "name": "Braum",
     "winRate": 48.2,
-    "pickRate": 1.8,
+    "pickRate": 1.7,
     "tier": "B"
    },
    "consensus": {
@@ -3367,12 +3367,12 @@
    },
    "aramkit": {
     "name": "Kindred",
-    "winRate": 46.8,
-    "pickRate": 3.1,
+    "winRate": 46.9,
+    "pickRate": 3,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 46.8,
+    "winRate": 46.9,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.12
@@ -3394,12 +3394,12 @@
    },
    "aramkit": {
     "name": "Zeri",
-    "winRate": 47,
+    "winRate": 46.9,
     "pickRate": 1.8,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47,
+    "winRate": 46.9,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.22
@@ -3421,7 +3421,7 @@
    },
    "aramkit": {
     "name": "Jinx",
-    "winRate": 46.8,
+    "winRate": 46.9,
     "pickRate": 8.6,
     "tier": "C"
    },
@@ -3429,7 +3429,7 @@
     "winRate": 47,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.33
+    "spread": 0.23
    }
   },
   "223": {
@@ -3503,7 +3503,7 @@
    "aramkit": {
     "name": "Viego",
     "winRate": 52.8,
-    "pickRate": 5.4,
+    "pickRate": 5.3,
     "tier": "A"
    },
    "consensus": {
@@ -3638,7 +3638,7 @@
    "aramkit": {
     "name": "Ekko",
     "winRate": 53.9,
-    "pickRate": 8.5,
+    "pickRate": 8.4,
     "tier": "S"
    },
    "consensus": {
@@ -3745,7 +3745,7 @@
    },
    "aramkit": {
     "name": "Nami",
-    "winRate": 50.3,
+    "winRate": 50.2,
     "pickRate": 2.1,
     "tier": "B"
    },
@@ -3753,7 +3753,7 @@
     "winRate": 49.91,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.4
+    "spread": 0.3
    }
   },
   "268": {
@@ -3880,7 +3880,7 @@
    },
    "aramkit": {
     "name": "Illaoi",
-    "winRate": 47.4,
+    "winRate": 47.5,
     "pickRate": 3.1,
     "tier": "C"
    },
@@ -3888,7 +3888,7 @@
     "winRate": 47.8,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.5
+    "spread": 0.4
    }
   },
   "421": {
@@ -3907,7 +3907,7 @@
    },
    "aramkit": {
     "name": "Rek'Sai",
-    "winRate": 49.3,
+    "winRate": 49.1,
     "pickRate": 0.9,
     "tier": "B"
    },
@@ -3915,7 +3915,7 @@
     "winRate": 49.1,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.42
+    "spread": 0.22
    }
   },
   "427": {
@@ -3934,12 +3934,12 @@
    },
    "aramkit": {
     "name": "Ivern",
-    "winRate": 52.8,
-    "pickRate": 1.1,
+    "winRate": 52.7,
+    "pickRate": 1.2,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 52.8,
+    "winRate": 52.7,
     "tierLevel": 0,
     "sources": 3,
     "spread": 1.54
@@ -4015,7 +4015,7 @@
    },
    "aramkit": {
     "name": "Rakan",
-    "winRate": 48,
+    "winRate": 47.9,
     "pickRate": 1,
     "tier": "C"
    },
@@ -4023,7 +4023,7 @@
     "winRate": 47.77,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.5
+    "spread": 0.4
    }
   },
   "498": {
@@ -4069,15 +4069,15 @@
    },
    "aramkit": {
     "name": "Ornn",
-    "winRate": 47.5,
-    "pickRate": 4.2,
+    "winRate": 47.6,
+    "pickRate": 4.3,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.52,
+    "winRate": 47.6,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.1
+    "spread": 0.08
    }
   },
   "517": {
@@ -4096,15 +4096,15 @@
    },
    "aramkit": {
     "name": "Sylas",
-    "winRate": 49.4,
-    "pickRate": 8.4,
+    "winRate": 49.3,
+    "pickRate": 8.3,
     "tier": "B"
    },
    "consensus": {
     "winRate": 49.3,
     "tierLevel": 1,
     "sources": 3,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "518": {
@@ -4123,12 +4123,12 @@
    },
    "aramkit": {
     "name": "Neeko",
-    "winRate": 46.2,
+    "winRate": 46.3,
     "pickRate": 2.2,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 46.2,
+    "winRate": 46.3,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.29
@@ -4150,12 +4150,12 @@
    },
    "aramkit": {
     "name": "Aphelios",
-    "winRate": 49.1,
+    "winRate": 49.2,
     "pickRate": 3.6,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.1,
+    "winRate": 49.2,
     "tierLevel": 0,
     "sources": 3,
     "spread": 0.13
@@ -4177,7 +4177,7 @@
    },
    "aramkit": {
     "name": "Rell",
-    "winRate": 54.3,
+    "winRate": 54.2,
     "pickRate": 3.4,
     "tier": "S"
    },
@@ -4185,7 +4185,7 @@
     "winRate": 54.1,
     "tierLevel": 1,
     "sources": 3,
-    "spread": 0.37
+    "spread": 0.27
    }
   },
   "555": {
@@ -4205,7 +4205,7 @@
    "aramkit": {
     "name": "Pyke",
     "winRate": 47.3,
-    "pickRate": 5.7,
+    "pickRate": 5.8,
     "tier": "C"
    },
    "consensus": {
@@ -4232,7 +4232,7 @@
    "aramkit": {
     "name": "Vex",
     "winRate": 49.2,
-    "pickRate": 2.2,
+    "pickRate": 2.3,
     "tier": "B"
    },
    "consensus": {
@@ -4285,12 +4285,12 @@
    },
    "aramkit": {
     "name": "Ambessa",
-    "winRate": 53.9,
+    "winRate": 53.8,
     "pickRate": 5.2,
     "tier": "S"
    },
    "consensus": {
-    "winRate": 53.9,
+    "winRate": 53.8,
     "tierLevel": 2,
     "sources": 3,
     "spread": 0.48
@@ -4420,15 +4420,15 @@
    },
    "aramkit": {
     "name": "Lillia",
-    "winRate": 53.5,
+    "winRate": 53.6,
     "pickRate": 7.8,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 53.54,
+    "winRate": 53.6,
     "tierLevel": 3,
     "sources": 3,
-    "spread": 0.3
+    "spread": 0.26
    }
   },
   "887": {
@@ -4447,15 +4447,15 @@
    },
    "aramkit": {
     "name": "Gwen",
-    "winRate": 54.7,
-    "pickRate": 5,
+    "winRate": 54.6,
+    "pickRate": 5.1,
     "tier": "S"
    },
    "consensus": {
     "winRate": 54.6,
     "tierLevel": 2,
     "sources": 3,
-    "spread": 0.41
+    "spread": 0.31
    }
   },
   "888": {
@@ -4475,7 +4475,7 @@
    "aramkit": {
     "name": "Renata Glasc",
     "winRate": 50.9,
-    "pickRate": 2.2,
+    "pickRate": 2.1,
     "tier": "A"
    },
    "consensus": {
@@ -4502,7 +4502,7 @@
    "aramkit": {
     "name": "Aurora",
     "winRate": 50.8,
-    "pickRate": 5,
+    "pickRate": 4.9,
     "tier": "A"
    },
    "consensus": {
@@ -4663,12 +4663,12 @@
    },
    "aramkit": {
     "name": "Hwei",
-    "winRate": 52.7,
+    "winRate": 52.6,
     "pickRate": 4.6,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 52.7,
+    "winRate": 52.6,
     "tierLevel": 2,
     "sources": 3,
     "spread": 0.34
@@ -4690,7 +4690,7 @@
    },
    "aramkit": {
     "name": "Naafiri",
-    "winRate": 45.1,
+    "winRate": 45,
     "pickRate": 3.6,
     "tier": "D"
    },
@@ -4698,7 +4698,7 @@
     "winRate": 45.1,
     "tierLevel": 0,
     "sources": 3,
-    "spread": 0.21
+    "spread": 0.31
    }
   }
  },
@@ -4785,7 +4785,7 @@
    "aramkit": {
     "name": "Wee Woo Wee Woo",
     "winRate": 54.2,
-    "pickRate": 0.3,
+    "pickRate": 0.2,
     "tier": "S"
    },
    "consensus": {
@@ -4991,15 +4991,15 @@
    },
    "aramkit": {
     "name": "Deft",
-    "winRate": 50.3,
-    "pickRate": 2.2,
+    "winRate": 50.4,
+    "pickRate": 2.3,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.3,
+    "winRate": 50.35,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0
+    "spread": 0.1
    }
   },
   "1025": {
@@ -5060,15 +5060,15 @@
    },
    "aramkit": {
     "name": "Earthwake",
-    "winRate": 49.8,
+    "winRate": 49.7,
     "pickRate": 0.3,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.8,
+    "winRate": 49.75,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0
+    "spread": 0.1
    }
   },
   "1028": {
@@ -5083,15 +5083,15 @@
    },
    "aramkit": {
     "name": "Erosion",
-    "winRate": 50.6,
+    "winRate": 50.7,
     "pickRate": 1.5,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 50.7,
+    "winRate": 50.75,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "1029": {
@@ -5152,15 +5152,15 @@
    },
    "aramkit": {
     "name": "Poltergeist",
-    "winRate": 47.3,
+    "winRate": 47.2,
     "pickRate": 0.2,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 48.25,
+    "winRate": 48.2,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 1.9
+    "spread": 2
    }
   },
   "1036": {
@@ -5222,7 +5222,7 @@
    "aramkit": {
     "name": "From Beginning To End",
     "winRate": 50.7,
-    "pickRate": 3.2,
+    "pickRate": 3.1,
     "tier": "A"
    },
    "consensus": {
@@ -5269,11 +5269,11 @@
     "name": "Ice Cold",
     "winRate": 48.3,
     "pickRate": 1.5,
-    "tier": "B"
+    "tier": "C"
    },
    "consensus": {
     "winRate": 48.55,
-    "tierLevel": 2,
+    "tierLevel": 1,
     "sources": 2,
     "spread": 0.5
    }
@@ -5428,15 +5428,15 @@
    },
    "aramkit": {
     "name": "Master of Duality",
-    "winRate": 49.5,
+    "winRate": 49.4,
     "pickRate": 1,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.45,
+    "winRate": 49.4,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "1056": {
@@ -5451,15 +5451,15 @@
    },
    "aramkit": {
     "name": "Mountain Soul",
-    "winRate": 48.2,
+    "winRate": 48.1,
     "pickRate": 0.2,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 50.05,
+    "winRate": 50,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 3.7
+    "spread": 3.8
    }
   },
   "1057": {
@@ -5698,15 +5698,15 @@
    },
    "aramkit": {
     "name": "Shadow Runner",
-    "winRate": 52.5,
+    "winRate": 52.4,
     "pickRate": 1.9,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 52.45,
+    "winRate": 52.4,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "1074": {
@@ -5905,15 +5905,15 @@
    },
    "aramkit": {
     "name": "Ultimate Revolution",
-    "winRate": 45.9,
+    "winRate": 46,
     "pickRate": 2,
     "tier": "D"
    },
    "consensus": {
-    "winRate": 46,
+    "winRate": 46.05,
     "tierLevel": null,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "1092": {
@@ -5929,7 +5929,7 @@
    "aramkit": {
     "name": "Vulnerability",
     "winRate": 49.7,
-    "pickRate": 2.9,
+    "pickRate": 2.8,
     "tier": "B"
    },
    "consensus": {
@@ -6020,15 +6020,15 @@
    },
    "aramkit": {
     "name": "Chain Reaction",
-    "winRate": 46.2,
+    "winRate": 46.3,
     "pickRate": 0.5,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.05,
+    "winRate": 47.1,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 1.7
+    "spread": 1.6
    }
   },
   "1104": {
@@ -6066,15 +6066,15 @@
    },
    "aramkit": {
     "name": "Homeguard",
-    "winRate": 51.5,
+    "winRate": 51.4,
     "pickRate": 2,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51.75,
+    "winRate": 51.7,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.5
+    "spread": 0.6
    }
   },
   "1112": {
@@ -6135,15 +6135,15 @@
    },
    "aramkit": {
     "name": "Scopiest Weapons",
-    "winRate": 49.4,
+    "winRate": 49.5,
     "pickRate": 1.9,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.35,
+    "winRate": 49.4,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0.2
    }
   },
   "1116": {
@@ -6204,15 +6204,15 @@
    },
    "aramkit": {
     "name": "Pursuit of Power",
-    "winRate": 47,
+    "winRate": 46.9,
     "pickRate": 2.1,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 48.45,
+    "winRate": 48.4,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 2.9
+    "spread": 3
    }
   },
   "1133": {
@@ -6296,15 +6296,15 @@
    },
    "aramkit": {
     "name": "Goredrink",
-    "winRate": 50.2,
+    "winRate": 50.3,
     "pickRate": 2.9,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.3,
+    "winRate": 50.35,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "1141": {
@@ -6344,11 +6344,11 @@
     "name": "Impassable",
     "winRate": 48.3,
     "pickRate": 0.4,
-    "tier": "C"
+    "tier": "B"
    },
    "consensus": {
     "winRate": 48.25,
-    "tierLevel": 1,
+    "tierLevel": 2,
     "sources": 2,
     "spread": 0.1
    }
@@ -6463,7 +6463,7 @@
    "aramkit": {
     "name": "Scoped Weapons",
     "winRate": 48.2,
-    "pickRate": 1.5,
+    "pickRate": 1.6,
     "tier": "C"
    },
    "consensus": {
@@ -6525,15 +6525,15 @@
    },
    "aramkit": {
     "name": "Flashbang",
-    "winRate": 47.5,
+    "winRate": 47.6,
     "pickRate": 0,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.4,
+    "winRate": 47.45,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.3
    }
   },
   "1194": {
@@ -6571,15 +6571,15 @@
    },
    "aramkit": {
     "name": "Giant Slayer",
-    "winRate": 51.6,
+    "winRate": 51.5,
     "pickRate": 2.8,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51.6,
+    "winRate": 51.55,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0
+    "spread": 0.1
    }
   },
   "1204": {
@@ -6594,15 +6594,15 @@
    },
    "aramkit": {
     "name": "Stackosaurus Rex",
-    "winRate": 53.3,
+    "winRate": 53.4,
     "pickRate": 0.5,
     "tier": "S"
    },
    "consensus": {
-    "winRate": 53.55,
+    "winRate": 53.6,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0.5
+    "spread": 0.4
    }
   },
   "1205": {
@@ -6618,7 +6618,7 @@
    "aramkit": {
     "name": "ADAPt",
     "winRate": 48.8,
-    "pickRate": 3.4,
+    "pickRate": 3.3,
     "tier": "B"
    },
    "consensus": {
@@ -6709,15 +6709,15 @@
    },
    "aramkit": {
     "name": "Double Tap",
-    "winRate": 48,
+    "winRate": 48.1,
     "pickRate": 1.3,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 49.95,
+    "winRate": 50,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 3.9
+    "spread": 3.8
    }
   },
   "1237": {
@@ -6756,7 +6756,7 @@
    "aramkit": {
     "name": "Transmute: Prismatic",
     "winRate": 49.6,
-    "pickRate": 7.8,
+    "pickRate": 7.7,
     "tier": "B"
    },
    "consensus": {
@@ -6778,15 +6778,15 @@
    },
    "aramkit": {
     "name": "Transmute: Chaos",
-    "winRate": 49.3,
+    "winRate": 49.4,
     "pickRate": 2.7,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.4,
+    "winRate": 49.45,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "1301": {
@@ -7054,15 +7054,15 @@
    },
    "aramkit": {
     "name": "Cruelty",
-    "winRate": 48.8,
+    "winRate": 48.9,
     "pickRate": 0.8,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49,
+    "winRate": 49.05,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.4
+    "spread": 0.3
    }
   },
   "1324": {
@@ -7123,15 +7123,15 @@
    },
    "aramkit": {
     "name": "Nightstalking",
-    "winRate": 46.9,
+    "winRate": 46.8,
     "pickRate": 1.4,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 46.8,
+    "winRate": 46.75,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.1
    }
   },
   "1328": {
@@ -7164,7 +7164,7 @@
    "aramkit": {
     "name": "Biggest Snowball Ever",
     "winRate": 49,
-    "pickRate": 2.7,
+    "pickRate": 2.6,
     "tier": "B"
    },
    "consensus": {
@@ -7186,15 +7186,15 @@
    },
    "aramkit": {
     "name": "Empyrean Promise",
-    "winRate": 50.9,
+    "winRate": 51,
     "pickRate": 0.1,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51.1,
+    "winRate": 51.15,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.4
+    "spread": 0.3
    }
   },
   "1332": {
@@ -7209,15 +7209,15 @@
    },
    "aramkit": {
     "name": "Ominous Pact",
-    "winRate": 48.6,
+    "winRate": 48.5,
     "pickRate": 0.8,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.75,
+    "winRate": 48.7,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.3
+    "spread": 0.4
    }
   },
   "1333": {
@@ -7412,13 +7412,13 @@
    },
    "aramkit": {
     "name": "Flash 2",
-    "winRate": 46.6,
+    "winRate": 46.4,
     "pickRate": 0,
-    "tier": "C"
+    "tier": "D"
    },
    "consensus": {
-    "winRate": 46.55,
-    "tierLevel": 1,
+    "winRate": 46.45,
+    "tierLevel": null,
     "sources": 2,
     "spread": 0.1
    }
@@ -7493,15 +7493,15 @@
    },
    "aramkit": {
     "name": "Pinball",
-    "winRate": 46.7,
+    "winRate": 46.8,
     "pickRate": 0.9,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 46.6,
+    "winRate": 46.65,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.3
    }
   },
   "1361": {
@@ -7516,15 +7516,15 @@
    },
    "aramkit": {
     "name": "Icathia's Fall",
-    "winRate": 54.6,
+    "winRate": 54.7,
     "pickRate": 0.8,
     "tier": "S"
    },
    "consensus": {
-    "winRate": 54.6,
+    "winRate": 54.65,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0
+    "spread": 0.1
    }
   },
   "1372": {
@@ -7597,15 +7597,15 @@
    },
    "aramkit": {
     "name": "Upgrade Sword of Blossoming Dawn",
-    "winRate": 49.4,
+    "winRate": 49.5,
     "pickRate": 0.1,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.35,
+    "winRate": 49.4,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0.2
    }
   },
   "1384": {
@@ -7666,15 +7666,15 @@
    },
    "aramkit": {
     "name": "Infinite Recursion",
-    "winRate": 51,
+    "winRate": 51.1,
     "pickRate": 3.9,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 51.2,
+    "winRate": 51.25,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.4
+    "spread": 0.3
    }
   },
   "1389": {
@@ -7689,15 +7689,15 @@
    },
    "aramkit": {
     "name": "Hand of Baron",
-    "winRate": 53,
+    "winRate": 53.1,
     "pickRate": 0.5,
     "tier": "S"
    },
    "consensus": {
-    "winRate": 53.5,
+    "winRate": 53.55,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 1
+    "spread": 0.9
    }
   },
   "1390": {
@@ -7713,7 +7713,7 @@
    "aramkit": {
     "name": "Double Time",
     "winRate": 49.3,
-    "pickRate": 0.9,
+    "pickRate": 0.8,
     "tier": "B"
    },
    "consensus": {
@@ -7793,15 +7793,15 @@
    },
    "aramkit": {
     "name": "Stats on Stats on Stats!",
-    "winRate": 49.2,
+    "winRate": 49.1,
     "pickRate": 0.7,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.35,
+    "winRate": 49.3,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.3
+    "spread": 0.4
    }
   },
   "1403": {
@@ -7840,7 +7840,7 @@
    "aramkit": {
     "name": "Stats!",
     "winRate": 48.4,
-    "pickRate": 0.5,
+    "pickRate": 0.6,
     "tier": "B"
    },
    "consensus": {
@@ -7961,15 +7961,15 @@
    },
    "aramkit": {
     "name": "Sonata",
-    "winRate": 53.8,
+    "winRate": 53.7,
     "pickRate": 0.4,
     "tier": "S"
    },
    "consensus": {
-    "winRate": 53.95,
+    "winRate": 53.9,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0.3
+    "spread": 0.4
    }
   },
   "1421": {
@@ -7984,15 +7984,15 @@
    },
    "aramkit": {
     "name": "Prom Queen",
-    "winRate": 48.1,
+    "winRate": 48,
     "pickRate": 0.2,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 48.05,
+    "winRate": 48,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "1424": {
@@ -8239,15 +8239,15 @@
    },
    "aramkit": {
     "name": "Shark Bait",
-    "winRate": 47.9,
+    "winRate": 48,
     "pickRate": 0.4,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 47.65,
+    "winRate": 47.7,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.5
+    "spread": 0.6
    }
   },
   "2034": {
@@ -8488,7 +8488,7 @@
    "aramkit": {
     "name": "Upgrade Stormsurge",
     "winRate": 49,
-    "pickRate": 3.6,
+    "pickRate": 3.5,
     "tier": "B"
    },
    "consensus": {
@@ -8558,7 +8558,7 @@
    "aramkit": {
     "name": "Tooth Fairy",
     "winRate": 51.2,
-    "pickRate": 5.3,
+    "pickRate": 5.2,
     "tier": "A"
    },
    "consensus": {
@@ -8729,15 +8729,15 @@
    },
    "aramkit": {
     "name": "Pressure Cooker",
-    "winRate": 50.5,
-    "pickRate": 1.1,
+    "winRate": 50.6,
+    "pickRate": 1.2,
     "tier": "A"
    },
    "consensus": {
-    "winRate": 50.65,
+    "winRate": 50.7,
     "tierLevel": 3,
     "sources": 2,
-    "spread": 0.3
+    "spread": 0.2
    }
   },
   "2103": {
@@ -8775,15 +8775,15 @@
    },
    "aramkit": {
     "name": "Spirit Bomb",
-    "winRate": 54.3,
+    "winRate": 54.2,
     "pickRate": 0.4,
     "tier": "S"
    },
    "consensus": {
-    "winRate": 54.3,
+    "winRate": 54.25,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0
+    "spread": 0.1
    }
   },
   "2107": {
@@ -9287,15 +9287,15 @@
    },
    "aramkit": {
     "name": "Upgrade Death's Dance",
-    "winRate": 50.2,
+    "winRate": 50.3,
     "pickRate": 2,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 50.15,
+    "winRate": 50.2,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0.2
    }
   },
   "3004": {
@@ -9464,15 +9464,15 @@
    },
    "aramkit": {
     "name": "Blue Barrier",
-    "winRate": 53.6,
+    "winRate": 53.5,
     "pickRate": 0.9,
     "tier": "S"
    },
    "consensus": {
-    "winRate": 53.9,
+    "winRate": 53.85,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0.6
+    "spread": 0.7
    }
   },
   "3052": {
@@ -9538,15 +9538,15 @@
    },
    "aramkit": {
     "name": "Tickle Monster",
-    "winRate": 46.4,
+    "winRate": 46.5,
     "pickRate": 0.8,
     "tier": "C"
    },
    "consensus": {
-    "winRate": 46.2,
+    "winRate": 46.25,
     "tierLevel": 1,
     "sources": 2,
-    "spread": 0.4
+    "spread": 0.5
    }
   },
   "3059": {
@@ -9665,7 +9665,7 @@
    "aramkit": {
     "name": "The Boom and the Bass",
     "winRate": 53.7,
-    "pickRate": 6,
+    "pickRate": 5.9,
     "tier": "S"
    },
    "consensus": {
@@ -9751,7 +9751,7 @@
    "aramkit": {
     "name": "BEES!!!",
     "winRate": 51.3,
-    "pickRate": 6.5,
+    "pickRate": 6.4,
     "tier": "A"
    },
    "consensus": {
@@ -9894,7 +9894,7 @@
    "aramkit": {
     "name": "Sap Magic",
     "winRate": 51.3,
-    "pickRate": 1.7,
+    "pickRate": 1.6,
     "tier": "A"
    },
    "consensus": {
@@ -10068,15 +10068,15 @@
    },
    "aramkit": {
     "name": "Slime Time",
-    "winRate": 53.2,
+    "winRate": 53.1,
     "pickRate": 0.7,
     "tier": "S"
    },
    "consensus": {
-    "winRate": 53.15,
+    "winRate": 53.1,
     "tierLevel": 4,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "3263": {
@@ -10091,15 +10091,15 @@
    },
    "aramkit": {
     "name": "Steadfaster Presence",
-    "winRate": 48.4,
+    "winRate": 48.5,
     "pickRate": 2.6,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 48.3,
+    "winRate": 48.35,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.2
+    "spread": 0.3
    }
   },
   "3264": {
@@ -10137,15 +10137,15 @@
    },
    "aramkit": {
     "name": "Fortified",
-    "winRate": 49.5,
+    "winRate": 49.4,
     "pickRate": 1.3,
     "tier": "B"
    },
    "consensus": {
-    "winRate": 49.45,
+    "winRate": 49.4,
     "tierLevel": 2,
     "sources": 2,
-    "spread": 0.1
+    "spread": 0
    }
   },
   "7001": {
@@ -10328,15 +10328,15 @@
    },
    "aramkit": {
     "name": "Pandora's Box",
-    "winRate": 45.2,
+    "winRate": 45.3,
     "pickRate": 1.6,
     "tier": "D"
    },
    "consensus": {
-    "winRate": 45.4,
+    "winRate": 45.45,
     "tierLevel": null,
     "sources": 2,
-    "spread": 0.4
+    "spread": 0.3
    }
   }
  }
