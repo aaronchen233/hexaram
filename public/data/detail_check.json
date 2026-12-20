@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-19T21:50:22.808Z",
+    "updatedAt": "2026-12-20T22:05:22.883Z",
     "sources": [
       "aramgg",
       "aramkit"
@@ -8,7 +8,7 @@
     "note": "更新时的深度交叉验证记录：海克斯Top20、组合二元子集、装备Top20、召唤师技能Top10；技能加点仅并列记录榜首。",
     "averages": {
       "augmentTopRate": 0.4997,
-      "comboPairRate": 0.0806,
+      "comboPairRate": 0.0864,
       "itemRate": 0.6877,
       "spellRate": 0.9017
     }
@@ -76,7 +76,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -100,9 +100,9 @@
         "sourceTop": 128
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.2727,
-        "aramggPairs": 11,
+        "hits": 4,
+        "rate": 0.3333,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -127,8 +127,8 @@
       },
       "comboPairs": {
         "hits": 3,
-        "rate": 0.2727,
-        "aramggPairs": 11,
+        "rate": 0.3,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -180,7 +180,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 13,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
@@ -204,9 +204,9 @@
         "sourceTop": 124
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 5,
+        "hits": 2,
+        "rate": 0.2,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -256,9 +256,9 @@
         "sourceTop": 114
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 11,
+        "hits": 1,
+        "rate": 0.0833,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -282,9 +282,9 @@
         "sourceTop": 137
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 3,
+        "hits": 1,
+        "rate": 0.1,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -360,9 +360,9 @@
         "sourceTop": 132
       },
       "comboPairs": {
-        "hits": 5,
-        "rate": 0.4545,
-        "aramggPairs": 11,
+        "hits": 2,
+        "rate": 0.2,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -388,7 +388,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 14,
+        "aramggPairs": 8,
         "aramkitPairs": 10
       },
       "items": {
@@ -414,7 +414,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 3,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -464,9 +464,9 @@
         "sourceTop": 119
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 7,
+        "hits": 2,
+        "rate": 0.1818,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -568,9 +568,9 @@
         "sourceTop": 133
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.2222,
-        "aramggPairs": 9,
+        "hits": 4,
+        "rate": 0.4,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -594,9 +594,9 @@
         "sourceTop": 159
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.2727,
-        "aramggPairs": 11,
+        "hits": 1,
+        "rate": 0.1,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -648,7 +648,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 11,
+        "aramggPairs": 13,
         "aramkitPairs": 10
       },
       "items": {
@@ -672,9 +672,9 @@
         "sourceTop": 97
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.1111,
-        "aramggPairs": 9,
+        "hits": 3,
+        "rate": 0.2727,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -750,9 +750,9 @@
         "sourceTop": 126
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 5,
+        "hits": 1,
+        "rate": 0.1,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -906,9 +906,9 @@
         "sourceTop": 132
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 3,
+        "hits": 1,
+        "rate": 0.0909,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -933,8 +933,8 @@
       },
       "comboPairs": {
         "hits": 4,
-        "rate": 0.4,
-        "aramggPairs": 10,
+        "rate": 0.3333,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -958,9 +958,9 @@
         "sourceTop": 117
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 11,
+        "hits": 1,
+        "rate": 0.0714,
+        "aramggPairs": 14,
         "aramkitPairs": 10
       },
       "items": {
@@ -1010,9 +1010,9 @@
         "sourceTop": 126
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1818,
-        "aramggPairs": 11,
+        "hits": 1,
+        "rate": 0.1429,
+        "aramggPairs": 7,
         "aramkitPairs": 10
       },
       "items": {
@@ -1064,7 +1064,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -1089,8 +1089,8 @@
       },
       "comboPairs": {
         "hits": 2,
-        "rate": 0.2,
-        "aramggPairs": 10,
+        "rate": 0.1667,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -1166,8 +1166,8 @@
         "sourceTop": 112
       },
       "comboPairs": {
-        "hits": 5,
-        "rate": 0.4545,
+        "hits": 2,
+        "rate": 0.1818,
         "aramggPairs": 11,
         "aramkitPairs": 10
       },
@@ -1218,9 +1218,9 @@
         "sourceTop": 133
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.3,
-        "aramggPairs": 10,
+        "hits": 2,
+        "rate": 0.1818,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -1244,8 +1244,8 @@
         "sourceTop": 115
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1538,
+        "hits": 4,
+        "rate": 0.3077,
         "aramggPairs": 13,
         "aramkitPairs": 10
       },
@@ -1296,8 +1296,8 @@
         "sourceTop": 137
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1667,
+        "hits": 0,
+        "rate": 0,
         "aramggPairs": 12,
         "aramkitPairs": 10
       },
@@ -1322,9 +1322,9 @@
         "sourceTop": 122
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 12,
+        "hits": 3,
+        "rate": 0.2308,
+        "aramggPairs": 13,
         "aramkitPairs": 10
       },
       "items": {
@@ -1376,7 +1376,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 9,
         "aramkitPairs": 10
       },
       "items": {
@@ -1428,7 +1428,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 3,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -1504,9 +1504,9 @@
         "sourceTop": 137
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.1,
-        "aramggPairs": 10,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
@@ -1530,9 +1530,9 @@
         "sourceTop": 118
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 10,
+        "hits": 1,
+        "rate": 0.0833,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -1556,9 +1556,9 @@
         "sourceTop": 116
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1818,
-        "aramggPairs": 11,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
@@ -1583,8 +1583,8 @@
       },
       "comboPairs": {
         "hits": 3,
-        "rate": 0.2727,
-        "aramggPairs": 11,
+        "rate": 0.25,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -1608,9 +1608,9 @@
         "sourceTop": 118
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1667,
-        "aramggPairs": 12,
+        "hits": 1,
+        "rate": 0.3333,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
@@ -1688,7 +1688,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 5,
         "aramkitPairs": 10
       },
       "items": {
@@ -1738,9 +1738,9 @@
         "sourceTop": 133
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.25,
-        "aramggPairs": 12,
+        "hits": 2,
+        "rate": 0.1818,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -1792,7 +1792,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 10,
+        "aramggPairs": 5,
         "aramkitPairs": 10
       },
       "items": {
@@ -1844,7 +1844,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 13,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -2024,9 +2024,9 @@
         "sourceTop": 112
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1333,
-        "aramggPairs": 15,
+        "hits": 1,
+        "rate": 0.0769,
+        "aramggPairs": 13,
         "aramkitPairs": 10
       },
       "items": {
@@ -2052,7 +2052,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 7,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -2078,7 +2078,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 13,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -2208,7 +2208,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 14,
         "aramkitPairs": 10
       },
       "items": {
@@ -2258,9 +2258,9 @@
         "sourceTop": 133
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1538,
-        "aramggPairs": 13,
+        "hits": 1,
+        "rate": 0.1,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -2284,9 +2284,9 @@
         "sourceTop": 122
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.0909,
-        "aramggPairs": 11,
+        "hits": 3,
+        "rate": 0.2308,
+        "aramggPairs": 13,
         "aramkitPairs": 10
       },
       "items": {
@@ -2312,7 +2312,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 14,
         "aramkitPairs": 10
       },
       "items": {
@@ -2362,9 +2362,9 @@
         "sourceTop": 125
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1538,
-        "aramggPairs": 13,
+        "hits": 1,
+        "rate": 0.0909,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -2388,9 +2388,9 @@
         "sourceTop": 125
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 5,
+        "hits": 1,
+        "rate": 0.0769,
+        "aramggPairs": 13,
         "aramkitPairs": 10
       },
       "items": {
@@ -2414,9 +2414,9 @@
         "sourceTop": 129
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.2143,
-        "aramggPairs": 14,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -2442,7 +2442,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 3,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -2493,8 +2493,8 @@
       },
       "comboPairs": {
         "hits": 1,
-        "rate": 0.2,
-        "aramggPairs": 5,
+        "rate": 0.0909,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -2518,9 +2518,9 @@
         "sourceTop": 98
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1429,
-        "aramggPairs": 14,
+        "hits": 1,
+        "rate": 0.0833,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -2570,8 +2570,8 @@
         "sourceTop": 109
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
+        "hits": 2,
+        "rate": 0.2,
         "aramggPairs": 10,
         "aramkitPairs": 10
       },
@@ -2596,8 +2596,8 @@
         "sourceTop": 122
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.3,
+        "hits": 2,
+        "rate": 0.2,
         "aramggPairs": 10,
         "aramkitPairs": 10
       },
@@ -2624,7 +2624,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 7,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -2648,9 +2648,9 @@
         "sourceTop": 132
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.0833,
-        "aramggPairs": 12,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
@@ -2675,8 +2675,8 @@
       },
       "comboPairs": {
         "hits": 3,
-        "rate": 0.2308,
-        "aramggPairs": 13,
+        "rate": 0.2143,
+        "aramggPairs": 14,
         "aramkitPairs": 10
       },
       "items": {
@@ -2778,9 +2778,9 @@
         "sourceTop": 102
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 5,
+        "hits": 1,
+        "rate": 0.0769,
+        "aramggPairs": 13,
         "aramkitPairs": 10
       },
       "items": {
@@ -2804,9 +2804,9 @@
         "sourceTop": 98
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.0769,
-        "aramggPairs": 13,
+        "hits": 2,
+        "rate": 0.1818,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -2832,7 +2832,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 8,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -2857,8 +2857,8 @@
       },
       "comboPairs": {
         "hits": 2,
-        "rate": 0.6667,
-        "aramggPairs": 3,
+        "rate": 0.3333,
+        "aramggPairs": 6,
         "aramkitPairs": 10
       },
       "items": {
@@ -2884,7 +2884,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 5,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -2909,8 +2909,8 @@
       },
       "comboPairs": {
         "hits": 2,
-        "rate": 0.1818,
-        "aramggPairs": 11,
+        "rate": 0.2,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -2934,9 +2934,9 @@
         "sourceTop": 126
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1538,
-        "aramggPairs": 13,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 6,
         "aramkitPairs": 10
       },
       "items": {
@@ -3012,9 +3012,9 @@
         "sourceTop": 119
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.0833,
-        "aramggPairs": 12,
+        "hits": 2,
+        "rate": 0.1818,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -3064,9 +3064,9 @@
         "sourceTop": 104
       },
       "comboPairs": {
-        "hits": 4,
-        "rate": 0.3077,
-        "aramggPairs": 13,
+        "hits": 3,
+        "rate": 0.5,
+        "aramggPairs": 6,
         "aramkitPairs": 10
       },
       "items": {
@@ -3116,9 +3116,9 @@
         "sourceTop": 122
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.125,
-        "aramggPairs": 8,
+        "hits": 2,
+        "rate": 0.1818,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -3144,7 +3144,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 3,
+        "aramggPairs": 8,
         "aramkitPairs": 10
       },
       "items": {
@@ -3194,8 +3194,8 @@
         "sourceTop": 112
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
+        "hits": 1,
+        "rate": 0.0769,
         "aramggPairs": 13,
         "aramkitPairs": 10
       },
@@ -3274,7 +3274,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -3298,9 +3298,9 @@
         "sourceTop": 130
       },
       "comboPairs": {
-        "hits": 4,
-        "rate": 0.3333,
-        "aramggPairs": 12,
+        "hits": 5,
+        "rate": 0.5556,
+        "aramggPairs": 9,
         "aramkitPairs": 10
       },
       "items": {
@@ -3352,7 +3352,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 14,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -3430,7 +3430,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 11,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -3480,9 +3480,9 @@
         "sourceTop": 119
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.0909,
-        "aramggPairs": 11,
+        "hits": 2,
+        "rate": 0.1667,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -3506,8 +3506,8 @@
         "sourceTop": 115
       },
       "comboPairs": {
-        "hits": 3,
-        "rate": 0.2727,
+        "hits": 1,
+        "rate": 0.0909,
         "aramggPairs": 11,
         "aramkitPairs": 10
       },
@@ -3636,9 +3636,9 @@
         "sourceTop": 108
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 10,
+        "hits": 2,
+        "rate": 0.1667,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -3662,9 +3662,9 @@
         "sourceTop": 118
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 3,
+        "hits": 3,
+        "rate": 0.2727,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -3688,9 +3688,9 @@
         "sourceTop": 142
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 10,
+        "hits": 1,
+        "rate": 0.0833,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -3872,7 +3872,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 13,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
@@ -3898,7 +3898,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 5,
+        "aramggPairs": 12,
         "aramkitPairs": 10
       },
       "items": {
@@ -3923,8 +3923,8 @@
       },
       "comboPairs": {
         "hits": 2,
-        "rate": 0.2222,
-        "aramggPairs": 9,
+        "rate": 0.2,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -3976,7 +3976,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 3,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -4002,7 +4002,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 12,
+        "aramggPairs": 7,
         "aramkitPairs": 10
       },
       "items": {
@@ -4027,8 +4027,8 @@
       },
       "comboPairs": {
         "hits": 1,
-        "rate": 0.0714,
-        "aramggPairs": 14,
+        "rate": 0.0909,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -4079,8 +4079,8 @@
       },
       "comboPairs": {
         "hits": 1,
-        "rate": 0.0833,
-        "aramggPairs": 12,
+        "rate": 0.0769,
+        "aramggPairs": 13,
         "aramkitPairs": 10
       },
       "items": {
@@ -4104,9 +4104,9 @@
         "sourceTop": 119
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.6667,
-        "aramggPairs": 3,
+        "hits": 6,
+        "rate": 0.5455,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -4158,7 +4158,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 9,
+        "aramggPairs": 14,
         "aramkitPairs": 10
       },
       "items": {
@@ -4182,9 +4182,9 @@
         "sourceTop": 116
       },
       "comboPairs": {
-        "hits": 1,
-        "rate": 0.0909,
-        "aramggPairs": 11,
+        "hits": 0,
+        "rate": 0,
+        "aramggPairs": 9,
         "aramkitPairs": 10
       },
       "items": {
@@ -4209,8 +4209,8 @@
       },
       "comboPairs": {
         "hits": 2,
-        "rate": 0.25,
-        "aramggPairs": 8,
+        "rate": 0.2,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -4260,9 +4260,9 @@
         "sourceTop": 132
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 5,
+        "hits": 1,
+        "rate": 0.125,
+        "aramggPairs": 8,
         "aramkitPairs": 10
       },
       "items": {
@@ -4312,9 +4312,9 @@
         "sourceTop": 135
       },
       "comboPairs": {
-        "hits": 0,
-        "rate": 0,
-        "aramggPairs": 3,
+        "hits": 2,
+        "rate": 0.1818,
+        "aramggPairs": 11,
         "aramkitPairs": 10
       },
       "items": {
@@ -4390,9 +4390,9 @@
         "sourceTop": 117
       },
       "comboPairs": {
-        "hits": 2,
-        "rate": 0.1667,
-        "aramggPairs": 12,
+        "hits": 3,
+        "rate": 0.3,
+        "aramggPairs": 10,
         "aramkitPairs": 10
       },
       "items": {
@@ -4470,7 +4470,7 @@
       "comboPairs": {
         "hits": 0,
         "rate": 0,
-        "aramggPairs": 13,
+        "aramggPairs": 3,
         "aramkitPairs": 10
       },
       "items": {
