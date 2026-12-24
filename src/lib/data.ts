@@ -142,14 +142,31 @@ async function fetchJson<T>(url: string): Promise<T> {
   return res.json() as Promise<T>
 }
 
+export function formatUpdatedAt(iso: string | null | undefined): string {
+  if (!iso) return '—'
+  const date = new Date(iso)
+  if (Number.isNaN(date.getTime())) return '—'
+  return new Intl.DateTimeFormat('zh-CN', {
+    timeZone: 'Asia/Shanghai',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+  }).format(date).replace(/\//g, '-')
+}
+
 export async function loadSiteData(cacheBust = 0): Promise<{
   champions: Champion[]
   augMap: AugmentMap
+  updatedAt: string | null
 }> {
   const suffix = cacheBust ? `?t=${cacheBust}` : ''
-  const [champions, augMap] = await Promise.all([
+  const [champions, augMap, meta] = await Promise.all([
     fetchJson<Champion[]>(`/data/champions.json${suffix}`),
     fetchJson<AugmentMap>(`/data/augments.json${suffix}`),
+    fetchJson<{ updatedAt?: string }>(`/data/meta.json${suffix || `?t=${Date.now()}`}`).catch(() => null),
   ])
-  return { champions, augMap }
+  return { champions, augMap, updatedAt: meta?.updatedAt ?? null }
 }

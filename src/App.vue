@@ -16,6 +16,7 @@ import {
   recognizeAugments,
 } from '@/composables/useScreenshotOcr'
 import {
+  formatUpdatedAt,
   loadSiteData,
   toAugmentOption,
   toAugmentOptions,
@@ -25,6 +26,7 @@ import type { AugmentMap, Champion, SearchOption } from '@/types'
 
 const champions = ref<Champion[]>([])
 const augMap = ref<AugmentMap>({})
+const updatedAt = shallowRef<string | null>(null)
 const loading = shallowRef(true)
 const loadError = shallowRef('')
 
@@ -61,6 +63,7 @@ async function loadData(): Promise<void> {
     const result = await loadSiteData()
     champions.value = result.champions
     augMap.value = result.augMap
+    updatedAt.value = result.updatedAt
 
     if (championOption.value) {
       const found = result.champions.find((c) => String(c.id) === String(championOption.value?.id))
@@ -151,6 +154,7 @@ onUnmounted(() => {
         </div>
         <div class="mt-[3px] flex flex-wrap items-center gap-x-3 gap-y-1 text-[10.5px] text-muted">
           <span>数据来源：{{ sourceLine }}</span>
+          <span>数据更新：{{ formatUpdatedAt(updatedAt) }}</span>
           <span class="text-accent/70">本机运行 · 截图不上传</span>
         </div>
       </div>

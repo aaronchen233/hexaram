@@ -76,6 +76,10 @@ jobs:
           if git diff --cached --quiet; then
             echo "本次更新没有数据变化，跳过提交。"
           else
+            # 仅在数据确实变化时写入更新时间，供页面展示；无变化时不提交，避免空部署
+            UPDATED_AT="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            node -e 'const fs=require("fs"); fs.writeFileSync("public/data/meta.json", JSON.stringify({updatedAt: process.argv[1], schedule: "每日 03:00（北京时间）自动校验更新"}, null, 2) + "\n")' "$UPDATED_AT"
+            git add public/data/meta.json
             git commit -m "chore: 自动更新游戏数据 $(date -u +%Y-%m-%d)"
             git push
             echo "数据已提交，Vercel 将自动重新部署。"
