@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T00:18:53.669Z",
+    "updatedAt": "2026-12-31T23:58:48.462Z",
     "sources": [
       "aramgg",
       "aramkit"
@@ -9,7 +9,7 @@
     "averages": {
       "augmentTopRate": 0.5133,
       "comboPairRate": 0.1006,
-      "itemRate": 0.684,
+      "itemRate": 0.6853,
       "spellRate": 0.9017
     }
   },
@@ -55,7 +55,7 @@
       },
       "items": {
         "hits": 6,
-        "rate": 0.75
+        "rate": 0.6667
       },
       "summonerSpells": {
         "hits": 2,
@@ -210,8 +210,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 5,
-        "rate": 0.7143
+        "hits": 6,
+        "rate": 0.75
       },
       "summonerSpells": {
         "hits": 2,
@@ -237,7 +237,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.8333
+        "rate": 0.5556
       },
       "summonerSpells": {
         "hits": 1,
@@ -1381,7 +1381,7 @@
       },
       "items": {
         "hits": 4,
-        "rate": 0.4444
+        "rate": 0.5
       },
       "summonerSpells": {
         "hits": 1,
@@ -1406,8 +1406,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 4,
-        "rate": 0.5
+        "hits": 5,
+        "rate": 0.5556
       },
       "summonerSpells": {
         "hits": 2,
@@ -1641,7 +1641,7 @@
       },
       "items": {
         "hits": 4,
-        "rate": 0.5714
+        "rate": 0.8
       },
       "summonerSpells": {
         "hits": 1,
@@ -1667,7 +1667,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.625
+        "rate": 0.5
       },
       "summonerSpells": {
         "hits": 2,
@@ -1719,7 +1719,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.5
+        "rate": 0.625
       },
       "summonerSpells": {
         "hits": 2,
@@ -2342,8 +2342,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 7,
-        "rate": 0.875
+        "hits": 8,
+        "rate": 0.8889
       },
       "summonerSpells": {
         "hits": 1,
@@ -2576,8 +2576,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 6,
-        "rate": 0.8571
+        "hits": 7,
+        "rate": 0.875
       },
       "summonerSpells": {
         "hits": 1,
@@ -2732,8 +2732,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 6,
-        "rate": 0.6
+        "hits": 7,
+        "rate": 0.7
       },
       "summonerSpells": {
         "hits": 1,
@@ -2758,8 +2758,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 4,
-        "rate": 0.5
+        "hits": 5,
+        "rate": 0.5556
       },
       "summonerSpells": {
         "hits": 1,
@@ -2992,8 +2992,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 4,
-        "rate": 0.4444
+        "hits": 5,
+        "rate": 0.5556
       },
       "summonerSpells": {
         "hits": 1,
@@ -3279,7 +3279,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.625
+        "rate": 0.7143
       },
       "summonerSpells": {
         "hits": 1,
@@ -3357,7 +3357,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.8333
+        "rate": 0.7143
       },
       "summonerSpells": {
         "hits": 1,
@@ -3695,7 +3695,7 @@
       },
       "items": {
         "hits": 4,
-        "rate": 0.3333
+        "rate": 0.4
       },
       "summonerSpells": {
         "hits": 1,
@@ -3721,7 +3721,7 @@
       },
       "items": {
         "hits": 5,
-        "rate": 0.7143
+        "rate": 0.625
       },
       "summonerSpells": {
         "hits": 1,
@@ -3772,8 +3772,8 @@
         "aramkitPairs": 10
       },
       "items": {
-        "hits": 8,
-        "rate": 0.7273
+        "hits": 7,
+        "rate": 0.7
       },
       "summonerSpells": {
         "hits": 1,
